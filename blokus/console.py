@@ -385,6 +385,10 @@ def handler(sources):
             try:
                 if url.path == '/':
                     self.respond(200, Path(__file__).with_name('console.html').read_bytes(), 'text/html; charset=utf-8')
+                elif url.path in ('/viewer', '/viewer.js', '/viewer.css'):
+                    name = 'viewer.html' if url.path == '/viewer' else url.path[1:]
+                    mime = {'viewer.html': 'text/html', 'viewer.js': 'text/javascript', 'viewer.css': 'text/css'}[name]
+                    self.respond(200, Path(__file__).with_name(name).read_bytes(), mime + '; charset=utf-8')
                 elif url.path == '/api/catalog': self.respond(200, sources.catalog())
                 elif url.path == '/api/choice': self.respond(200,choice_data())
                 elif url.path == '/api/trend': self.respond(200,trend_data())
