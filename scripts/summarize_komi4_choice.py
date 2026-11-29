@@ -7,6 +7,20 @@ from scripts.trend_paired_intervals import paired
 R=Path('artifacts/komi4-choice')
 SEEDS=[1751401,1751402,1751403]
 
+def phase_times(events):
+ # Progress reports contain cumulative stage times; summing every report overcounts.
+ stages={}
+ for e in events:
+  if 'completed' in e and 'seconds' in e:
+   stages[e['stage']]=max(stages.get(e['stage'],0),e['seconds'])
+ completed=[e for e in events if e['stage']=='computation-complete']
+ return dict(stage_wall_seconds=stages,
+  reserved_generation_seconds=stages.get('reserved-data'),
+  validation_match_seconds=sum(v for k,v in stages.items() if k.startswith('validation-')),
+  final_match_seconds=sum(v for k,v in stages.items() if k.startswith('final-')),
+  total_computation_wall_seconds=completed[-1]['at']-events[0]['at'] if completed else None,
+  meaning='Stage wall time for parallel jobs, not sum of game CPU times. Total includes preparation, prediction, and diagnostic overhead; training+validation is recorded separately.')
+
 def condition(d):
  t=d['task'];return (t['group'],t['seed'],t['seat'],t['opponent'])
 
@@ -75,6 +89,7 @@ def run(final=False):
    summaries[c]['standard']={o:summarize([row(g) for g in standard if g['task']['opponent']==o]) for o in ['gen4','prior']}
  training=[read(p) for p in sorted((R/'training').glob('*.json'))]
  out=dict(at=time.time(),split=split,complete=final,komi=4,configurations=summaries,
+   timing=phase_times([json.loads(line) for line in (R/'operations.jsonl').read_text().splitlines()]),
    training=dict(reused_unique_games=33000,positions=read(R/'source-data.json')['positions'],new_training_games=0,
     epochs=sum(t['epochs'] for t in training),updates=sum(t['updates'] for t in training),training_validation_wall_seconds=sum(t['seconds'] for t in training)),
    interpretation=['Validation comparisons are model selection data, not an unknown final test.',
