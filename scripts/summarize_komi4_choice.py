@@ -14,8 +14,10 @@ def phase_times(events):
   if 'completed' in e and 'seconds' in e:
    stages[e['stage']]=max(stages.get(e['stage'],0),e['seconds'])
  completed=[e for e in events if e['stage']=='computation-complete']
+ final_ends=[e for e in events if e['stage'].startswith('final-') and e.get('completed')==e.get('total') and 'total' in e]
  return dict(stage_wall_seconds=stages,
   reserved_generation_seconds=stages.get('reserved-data'),
+  diagnostic_and_finalization_wall_seconds=completed[-1]['at']-final_ends[-1]['at'] if completed and final_ends else None,
   validation_match_seconds=sum(v for k,v in stages.items() if k.startswith('validation-')),
   final_match_seconds=sum(v for k,v in stages.items() if k.startswith('final-')),
   total_computation_wall_seconds=completed[-1]['at']-events[0]['at'] if completed else None,
@@ -87,6 +89,14 @@ def run(final=False):
   if final:
    standard=complete_games('standard',c,tasks);assert standard is not None and len(standard)==12
    summaries[c]['standard']={o:summarize([row(g) for g in standard if g['task']['opponent']==o]) for o in ['gen4','prior']}
+ if final:
+  for c in configs:
+   width=c.split('-w')[1];family=c.split('-w')[0]
+   games=complete_games(split,c,tasks)
+   for label,reference in [('versus_same_width_margin','margin-w'+width),('versus_same_model_w4',family+'-w4')]:
+    before=complete_games(split,reference,tasks)
+    for opp in ['gen4','prior']:
+     summaries[c]['opponents'][opp][label]=paired([row(g) for g in before if g['task']['opponent']==opp],[row(g) for g in games if g['task']['opponent']==opp])
  training=[read(p) for p in sorted((R/'training').glob('*.json'))]
  out=dict(at=time.time(),split=split,complete=final,komi=4,configurations=summaries,
    timing=phase_times([json.loads(line) for line in (R/'operations.jsonl').read_text().splitlines()]),
@@ -95,7 +105,7 @@ def run(final=False):
    interpretation=['Validation comparisons are model selection data, not an unknown final test.',
     'Win rate is wins/all; point rate gives draws 0.5. Paired group-bootstrap CI is descriptive, not multiple-comparison corrected.',
     'Same 500ms caps and candidate width at both root/internal nodes; achieved depth and elapsed times are recorded.',
-    'Gen4 was trained with komi0. Standard initial board has one group, not 3 independent seed groups.'])
+    'Gen4 was trained with komi0. Standard initial board has one group, not 3 independent seed groups. Its known historical evaluation states are a separate diagnostic, not unknown held-out evidence.'])
  path=R/('results.json' if final else 'validation-summary.json');tmp=path.with_suffix('.json.tmp');tmp.write_text(json.dumps(out,ensure_ascii=False,indent=2));tmp.replace(path)
  print(json.dumps({'split':split,'complete_configs':list(summaries),'training':out['training']}))
 if __name__=='__main__':

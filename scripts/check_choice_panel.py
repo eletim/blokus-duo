@@ -10,11 +10,15 @@ async def run():
   await p.evaluate("localStorage.setItem('blokus.panel-layout.v1',JSON.stringify({version:1,panels:[]}))")
   await p.reload();await p.locator('#add').click();await p.get_by_role('button',name='手選択比較 · 10×10').click()
   panel=p.locator('[data-type=choice]');await panel.locator('tbody.rows tr').first.wait_for()
-  count=await panel.locator('tbody.rows tr').count();assert count>=8
+  count=await panel.locator('tbody.rows tr').count();assert count==9
   assert await panel.locator('.prediction-rows tr').count()==3
   await panel.locator('.opponent').select_option('prior');assert await panel.locator('tbody.rows tr').count()==count
-  await panel.locator('.phase').select_option('results');assert await panel.locator('tbody.rows tr').count()==0
-  assert '未完了' in await panel.locator('.choice-state').inner_text()
+  await panel.locator('.phase').select_option('results');assert await panel.locator('tbody.rows tr').count()==6
+  assert '独立最終評価' in await panel.locator('.choice-state').inner_text()
+  assert 'diagnostic' in await panel.locator('.details').text_content()
+  await panel.locator('.opponent').select_option('gen4')
+  assert '57.81%' in await panel.locator('tbody.rows').inner_text()
+  await p.screenshot(path=str(out/'choice-final.png'),full_page=True)
   await panel.locator('.phase').select_option('validation-summary');await p.reload();await panel.locator('tbody.rows tr').first.wait_for()
   await p.screenshot(path=str(out/'choice-desktop.png'),full_page=True)
   saved=await p.evaluate("localStorage.getItem('blokus.panel-layout.v1')")
@@ -22,6 +26,6 @@ async def run():
   assert await p.evaluate('document.documentElement.scrollWidth<=innerWidth')
   assert saved==await p.evaluate("localStorage.getItem('blokus.panel-layout.v1')")
   assert not errors,errors
-  (out/'check.json').write_text(json.dumps({'complete_validation_configs':count,'phase_switch':True,'opponent_switch':True,'restore':True,'mobile':True,'errors':errors}))
+  (out/'check.json').write_text(json.dumps({'complete_validation_configs':count,'complete_final_configs':6,'phase_switch':True,'opponent_switch':True,'restore':True,'mobile':True,'errors':errors}))
   print('PASS',count,'completed configurations');await b.close()
 asyncio.run(run())

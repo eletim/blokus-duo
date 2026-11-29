@@ -49,7 +49,7 @@ def run():
         models[p.name]=dict(sha256=sha(p),epoch=ck['epoch'])
     assert len(models)==12
     prefixes={};counts=collections.Counter();scores=collections.defaultdict(list)
-    shared={};manifest={};eval_keys=collections.defaultdict(set)
+    shared={};standard_known={};manifest={};eval_keys=collections.defaultdict(set)
     for ident,p in sorted(paths.items()):
         d=read(p);t=tasks[ident];assert d['task']==t
         family=t['config'].split('-w')[0]
@@ -70,6 +70,8 @@ def run():
         assert d['adjusted_first_margin']==s.score(0)-s.score(1)-4
         assert d['remaining']==[sum(SIZES[i] for i in range(21) if s.remaining[seat]>>i&1) for seat in [0,1]]
         assert d['trace_sha256']==hashlib.sha256(json.dumps(d['moves']).encode()).hexdigest()
+        if t['split']=='standard' and hits.get('known-evaluation'):
+            standard_known[ident]=hits.pop('known-evaluation')
         if hits:shared[ident]=dict(hits)
         counts[t['split']]+=1;manifest[p.name]=sha(p)
         if t['split']=='validation-match':
@@ -83,6 +85,8 @@ def run():
     result=dict(audit_wall_seconds=time.monotonic()-started,counts=dict(counts),models=models,
                 reused_unique_training_games=33000,source_positions=sources['positions'],
                 evaluation_shared_states=shared,validation_match_final_shared_states=intersection,
+                standard_known_evaluation_overlap=standard_known,
+                standard_evidence='Known initial-board diagnostic, NOT unknown held-out evidence. Shared historical evaluation states retained; no train/prediction-validation/test overlap allowed.',
                 meaning='Full legal replay and score/komi checks. State intersections examined after each saved prefix; universal empty initial state is not an independent sample.')
     write(R/'game-manifest.json',manifest);write(R/'audit.json',result)
     print(json.dumps(dict(counts=dict(counts),shared_games=len(shared),validation_final_shared=intersection)))
