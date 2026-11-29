@@ -115,6 +115,7 @@ def campaign_data():
 
 
 from blokus.trend_console import data as trend_data, games as trend_games
+from blokus.choice_console import data as choice_data
 
 def scale_data():
     result={}
@@ -385,6 +386,7 @@ def handler(sources):
                 if url.path == '/':
                     self.respond(200, Path(__file__).with_name('console.html').read_bytes(), 'text/html; charset=utf-8')
                 elif url.path == '/api/catalog': self.respond(200, sources.catalog())
+                elif url.path == '/api/choice': self.respond(200,choice_data())
                 elif url.path == '/api/trend': self.respond(200,trend_data())
                 elif url.path == '/api/scale': self.respond(200,scale_data())
                 elif url.path == '/api/campaign': self.respond(200,campaign_data())
