@@ -16,6 +16,7 @@ def test_missing_data_is_unknown_and_does_not_create_archive(tmp_path, monkeypat
     monkeypatch.setattr("blokus.console.CAMPAIGN", tmp_path/"missing-campaign")
     monkeypatch.setattr("blokus.console.SCALE", tmp_path/"missing-scale")
     monkeypatch.setattr("blokus.trend_console.R", tmp_path/"missing-trend")
+    monkeypatch.setattr("blokus.choice_console.R", tmp_path/"missing-choice")
     source = Sources(tmp_path/'artifacts', tmp_path/'missing/games.sqlite3')
     data = source.catalog()
     assert data['groups'] == data['evaluations'] == data['training'] == data['archive'] == []
