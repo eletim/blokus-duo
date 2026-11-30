@@ -116,6 +116,7 @@ def campaign_data():
 
 from blokus.trend_console import data as trend_data, games as trend_games
 from blokus.choice_console import data as choice_data, games as choice_games, groups as choice_groups
+from blokus.width8_console import data as width8_data, games as width8_games, groups as width8_groups
 
 def scale_data():
     result={}
@@ -238,6 +239,9 @@ class Sources:
         for group in [f'benchmark-g{g}' for g in range(5,16)]+[f'train-g{g}' for g in range(6,16)]+['final','standard']:
             files=trend_games(group)
             if files:groups.append(dict(id='trend:'+group,stage=0,phase='komi4-trend',seed='3 seeds',count=len(files),left='固定条件・追加学習',right=group))
+        for group in width8_groups():
+            files=width8_games(group)
+            if files:groups.append(dict(id='width8:'+group,stage=0,phase='komi4-width8',seed='3 seeds',count=len(files),left='幅8点差・追加学習',right=group))
         for group in choice_groups():
             files=choice_games(group)
             if files:groups.append(dict(id='choice:'+group,stage=0,phase='komi4-choice',seed='3 seeds',count=len(files),left='手選択比較',right=group))
@@ -246,6 +250,8 @@ class Sources:
                     updated=datetime.now(timezone.utc).isoformat())
 
     def game(self, group, index):
+        if group.startswith('width8:'):
+            return self.scale_game(group.removeprefix('width8:'),index,width8=True)
         if group.startswith('choice:'):
             return self.scale_game(group.removeprefix('choice:'),index,choice=True)
         if group.startswith('trend:'):
@@ -338,6 +344,8 @@ class Sources:
         for i,m in enumerate(moves):
             p=snapshots[i]['turn'];st=d['stats'][i-prefix] if i>=prefix else None
             e=recorded_evaluation(st,p,players[p],m,trusted=i>=prefix,reason='ランダム開始手順の評価は未記録' if i<prefix else None)
+            if width8 and st and st.get('exploration_override'):
+                e=recorded_evaluation(None,player,players[player],m,trusted=False,reason='探索ノイズで候補を抽選：実着手の評価は未記録')
             if st and st['agent']!='gen4':e['unit']='points'
             e['komi']=4;evaluations.append(e)
         evaluations.append(dict(value=None,reason='終局：コミ4での正確な実測点差'))
@@ -349,12 +357,15 @@ class Sources:
             predictions=dict(values=predictions,model=f'非線形点差 / 世代{generation} / seed {t["seed"]}',split=split,komi=4,recorded=True),
             komi=4,source='コミ4研究 / '+path.stem,index=index,count=len(files),kind='独立研究・後手+4点',budget_ms=500 if split=='comparison' else 100)
 
-    def scale_game(self,group,index,trend=False,choice=False):
-        files=choice_games(group) if choice else trend_games(group) if trend else scale_games(group)
+    def scale_game(self,group,index,trend=False,choice=False,width8=False):
+        files=width8_games(group) if width8 else choice_games(group) if choice else trend_games(group) if trend else scale_games(group)
         if not 0<=index<len(files):raise KeyError('拡大学習棋譜がありません')
         path=files[index];d=read_json(path);t=d['task'];moves=d['moves'];snapshots=frames(moves,d['scores']);prefix=len(d['prefix'])
         players=['',''];players[t['seat']]='拡大学習点差 / '+('最終選択モデル' if t['split'] in ('comparison','standard') else f'第{t["generation"]}世代用データ収集')
-        players[1-t['seat']]={'self':'同世代点差','prior':'前回非線形','ridge':'旧ridge','gen4':'gen4凍結評価'}[t['opponent']]
+        players[1-t['seat']]={'self':'同世代点差','past':'過去世代点差','prior':'前回非線形','ridge':'旧ridge','gen4':'gen4凍結評価'}[t['opponent']]
+        if width8:
+            players[t['seat']]='幅8点差 / '+('最終選択' if t['split'] in ('final','standard') else f'世代{t["generation"]}')
+            if t['opponent']=='prior':players[1-t['seat']]='世代0凍結点差 / 幅8'
         if trend:
             players[t['seat']]='固定条件点差 / '+('最終選択モデル' if t['split'] in ('final','standard') else f'世代{t["generation"]}')
             if t['opponent']=='prior':players[1-t['seat']]='世代5凍結点差'
@@ -365,6 +376,8 @@ class Sources:
         for i,m in enumerate(moves):
             player=snapshots[i]['turn'];st=d['stats'][i-prefix] if i>=prefix else None
             e=recorded_evaluation(st,player,players[player],m,trusted=i>=prefix,reason='多様化開始手順の評価は未記録' if i<prefix else None)
+            if width8 and st and st.get('exploration_override'):
+                e=recorded_evaluation(None,player,players[player],m,trusted=False,reason='探索ノイズで候補を抽選：実着手の評価は未記録')
             if st and st['agent']!='gen4':e['unit']='points'
             if choice and st and st['agent']=='candidate' and t['config'].startswith('dual'):
                 e['unit']='uncalibrated-score';e['meaning']='コミ4のP(win)−P(loss)による探索評価。未校正であり正確な勝率ではありません。'
@@ -400,6 +413,7 @@ def handler(sources):
                     mime = {'viewer.html': 'text/html', 'viewer.js': 'text/javascript', 'viewer.css': 'text/css'}[name]
                     self.respond(200, Path(__file__).with_name(name).read_bytes(), mime + '; charset=utf-8')
                 elif url.path == '/api/catalog': self.respond(200, sources.catalog())
+                elif url.path == '/api/width8': self.respond(200,width8_data())
                 elif url.path == '/api/choice': self.respond(200,choice_data())
                 elif url.path == '/api/trend': self.respond(200,trend_data())
                 elif url.path == '/api/scale': self.respond(200,scale_data())
