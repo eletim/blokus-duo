@@ -1,4 +1,4 @@
-"""Read-only observation server: no inference, training or archive writes."""
+"""Observation console with isolated, lease-bound spectator matches; no training."""
 import argparse
 from datetime import datetime, timezone
 from functools import lru_cache
@@ -9,6 +9,8 @@ import math
 from pathlib import Path
 import sqlite3
 from urllib.parse import urlsplit, parse_qs
+
+from .live_console import instance as live_instance, observation as training_observation
 
 from .engine import State, Move, play, cells_of, PIECES
 
@@ -403,6 +405,16 @@ def handler(sources):
             self.send_header('X-Content-Type-Options', 'nosniff')
             self.end_headers(); self.wfile.write(body)
 
+        def do_POST(self):
+            if self.path != '/api/live': return self.respond(404,dict(error='not found'))
+            origin=self.headers.get('Origin')
+            if origin and urlsplit(origin).netloc != self.headers.get('Host'):return self.respond(403,dict(error='origin mismatch'))
+            try:
+                length=int(self.headers.get('Content-Length','0'))
+                if not 0<length<=4096:raise ValueError('invalid body size')
+                self.respond(200,live_instance().action(json.loads(self.rfile.read(length))))
+            except (ValueError,KeyError,TypeError) as e:self.respond(422,dict(error=str(e)))
+
         def do_GET(self):
             url = urlsplit(self.path); query = parse_qs(url.query)
             try:
@@ -413,7 +425,8 @@ def handler(sources):
                     mime = {'viewer.html': 'text/html', 'viewer.js': 'text/javascript', 'viewer.css': 'text/css'}[name]
                     self.respond(200, Path(__file__).with_name(name).read_bytes(), mime + '; charset=utf-8')
                 elif url.path == '/api/catalog': self.respond(200, sources.catalog())
-                elif url.path == '/api/width8': self.respond(200,width8_data())
+                elif url.path == '/api/live': self.respond(200,live_instance().status())
+                elif url.path == '/api/width8': self.respond(200,{**width8_data(),'process_observation':training_observation()})
                 elif url.path == '/api/choice': self.respond(200,choice_data())
                 elif url.path == '/api/trend': self.respond(200,trend_data())
                 elif url.path == '/api/scale': self.respond(200,scale_data())
