@@ -118,6 +118,7 @@ def campaign_data():
 
 from blokus.trend_console import data as trend_data, games as trend_games
 from blokus.choice_console import data as choice_data, games as choice_games, groups as choice_groups
+from blokus.continuation_console import data as continuation_data, games as continuation_games, groups as continuation_groups, teacher_info
 from blokus.width8_console import data as width8_data, games as width8_games, groups as width8_groups
 
 def scale_data():
@@ -241,6 +242,9 @@ class Sources:
         for group in [f'benchmark-g{g}' for g in range(5,16)]+[f'train-g{g}' for g in range(6,16)]+['final','standard']:
             files=trend_games(group)
             if files:groups.append(dict(id='trend:'+group,stage=0,phase='komi4-trend',seed='3 seeds',count=len(files),left='固定条件・追加学習',right=group))
+        for group in continuation_groups():
+            files=continuation_games(group)
+            if files:groups.append(dict(id="teacher:"+group,stage=0,phase="teacher-next",seed="3 seeds",count=len(files),left="追加学習 教師棋譜",right=group))
         for group in width8_groups():
             files=width8_games(group)
             if files:groups.append(dict(id='width8:'+group,stage=0,phase='komi4-width8',seed='3 seeds',count=len(files),left='幅8点差・追加学習',right=group))
@@ -252,6 +256,8 @@ class Sources:
                     updated=datetime.now(timezone.utc).isoformat())
 
     def game(self, group, index):
+        if group.startswith('teacher:'):
+            return self.scale_game(group.removeprefix('teacher:'),index,width8=True,continuation=True)
         if group.startswith('width8:'):
             return self.scale_game(group.removeprefix('width8:'),index,width8=True)
         if group.startswith('choice:'):
@@ -359,8 +365,8 @@ class Sources:
             predictions=dict(values=predictions,model=f'非線形点差 / 世代{generation} / seed {t["seed"]}',split=split,komi=4,recorded=True),
             komi=4,source='コミ4研究 / '+path.stem,index=index,count=len(files),kind='独立研究・後手+4点',budget_ms=500 if split=='comparison' else 100)
 
-    def scale_game(self,group,index,trend=False,choice=False,width8=False):
-        files=width8_games(group) if width8 else choice_games(group) if choice else trend_games(group) if trend else scale_games(group)
+    def scale_game(self,group,index,trend=False,choice=False,width8=False,continuation=False):
+        files=continuation_games(group) if continuation else width8_games(group) if width8 else choice_games(group) if choice else trend_games(group) if trend else scale_games(group)
         if not 0<=index<len(files):raise KeyError('拡大学習棋譜がありません')
         path=files[index];d=read_json(path);t=d['task'];moves=d['moves'];snapshots=frames(moves,d['scores']);prefix=len(d['prefix'])
         players=['',''];players[t['seat']]='拡大学習点差 / '+('最終選択モデル' if t['split'] in ('comparison','standard') else f'第{t["generation"]}世代用データ収集')
@@ -374,6 +380,10 @@ class Sources:
         if choice:
             players[t['seat']]='手選択 / '+t['config']
             if t['opponent']=='prior':players[1-t['seat']]='凍結点差（seed別g13/g14/g11）'
+        if continuation:
+            players[t['seat']]=f'点差AI g{t["generation"]-1} / 教師生成g{t["generation"]}'
+            if t['opponent']=='prior':players[1-t['seat']]='凍結点差 g10 / 幅8'
+            elif t['opponent']=='past':players[1-t['seat']]=f'過去世代 g{max(10,t["generation"]-2)}'
         evaluations=[];predictions=[None]*(len(moves)+1)
         for i,m in enumerate(moves):
             player=snapshots[i]['turn'];st=d['stats'][i-prefix] if i>=prefix else None
@@ -391,7 +401,7 @@ class Sources:
         predictions[-1]=dict(player=player,adjusted=v,actual=v,exact=True)
         return dict(players=players,seed=t['seed'],prefix_plies=prefix,moves=moves,frames=snapshots,evaluations=evaluations,
             predictions=dict(values=predictions,model=('候補モデル '+t['config']+'（相手手番も同じ候補モデルで予測） / ' if choice else '拡大学習点差 / ')+d['model_sha256'][:12],split=t['split'],komi=4,recorded=True),
-            komi=4,source=('手選択比較 / ' if choice else '拡大学習 / ')+path.name,index=index,count=len(files),kind='コミ4手選択研究' if choice else 'コミ4拡大研究',budget_ms=t['budget_ms'])
+            komi=4,source=('手選択比較 / ' if choice else '拡大学習 / ')+path.name,index=index,count=len(files),kind='教師棋譜：'+teacher_info(t)['status'] if continuation else 'コミ4手選択研究' if choice else 'コミ4拡大研究',teacher=teacher_info(t) if continuation else None,budget_ms=t['budget_ms'])
 
 
 def handler(sources):
@@ -426,6 +436,8 @@ def handler(sources):
                     self.respond(200, Path(__file__).with_name(name).read_bytes(), mime + '; charset=utf-8')
                 elif url.path == '/api/catalog': self.respond(200, sources.catalog())
                 elif url.path == '/api/live': self.respond(200,live_instance().status())
+                elif url.path == '/api/learning': self.respond(200,{**continuation_data(),'process_observation':training_observation(continuation=True)} if continuation_data().get('plan') else {**width8_data(),'process_observation':training_observation()})
+                elif url.path == '/api/continuation': self.respond(200,{**continuation_data(),'process_observation':training_observation(continuation=True)})
                 elif url.path == '/api/width8': self.respond(200,{**width8_data(),'process_observation':training_observation()})
                 elif url.path == '/api/choice': self.respond(200,choice_data())
                 elif url.path == '/api/trend': self.respond(200,trend_data())

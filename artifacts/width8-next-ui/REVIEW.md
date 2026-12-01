@@ -1,0 +1,17 @@
+# 早期レビュー用
+
+URL: http://100.95.30.96:8766/viewer?view=additional
+
+1. 初回/保存済み双方で「追加学習」を開く。今回の追加0/33000、累積66000、生成中の実数・更新時刻を確認。
+2. 教師生成前は「まだありません」。基準評価後、g11の完走ファイルが15秒間隔で現れる予定。実教師再生は未到達で未検証、次回追記する。
+3. 「表示・配置→自分の配置に戻す」で保存配置が維持される。棋譜手送りの白枠、終局前に実測結果が見えないことを確認。
+4. ライブは別の参考対戦。停止/閲覧終了で学習は止まらない。
+
+画像（全てviewport）絶対パス:
+- /home/eletim/blokus-console/artifacts/width8-next-ui/390-additional-new.png
+- /home/eletim/blokus-console/artifacts/width8-next-ui/390-additional-saved.png
+- /home/eletim/blokus-console/artifacts/width8-next-ui/1440-additional-new.png
+- /home/eletim/blokus-console/artifacts/width8-next-ui/1440-additional-saved.png
+- 新規/保存の通常入口は同ディレクトリ390-new.png /390-saved.png /1440-new.png /1440-saved.png。
+
+checks.jsonに盤面bounds・実進捗・ブラウザ例外0を保存。390px通常ライブ盤面y436.39、340角、下端776.39。保存再生y440.92、下端780.92。教師未生成時の空盤面は非表示。配置のみ保存する既存仕様を維持。未生成教師・未評価曲線は作らない。

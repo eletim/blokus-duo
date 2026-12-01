@@ -49,7 +49,7 @@ class Live:
    pending=[]
    if active and state:
     generation=state['models'][state['latest_seat']]['generation']
-    pending=[p.stem for p in (ROOT/'artifacts/komi4-width8/training').glob('g*-1751401.json') if int(p.stem.split('-')[0][1:])>generation]
+    pending=[p.stem for folder in ['komi4-width8','komi4-width8-next'] for p in (ROOT/'artifacts'/folder/'training').glob('g*-1751401.json') if int(p.stem.split('-')[0][1:])>generation]
    return dict(pending_new=bool(pending),validating=bool(self.scanner and self.scanner.poll() is None),active=active,pid=self.proc.pid if active else None,reason=self.reason,subscribers=len(self.leases),registry=registry,game=state,error=read('error.json'),lease_seconds=15,at=time.time())
  def action(self,d):
   with self.lock:
@@ -85,9 +85,9 @@ def instance():
   if _instance is None:_instance=Live()
  return _instance
 
-def observation():
+def observation(continuation=False):
  try:
-  r=subprocess.run(['systemctl','--user','show','blokus-komi4-width8.service','--property=ActiveState','--property=MainPID'],capture_output=True,text=True,timeout=2,check=True)
+  r=subprocess.run(['systemctl','--user','show','blokus-komi4-width8-next.service' if continuation else 'blokus-komi4-width8.service','--property=ActiveState','--property=MainPID'],capture_output=True,text=True,timeout=2,check=True)
   data=dict(x.split('=',1) for x in r.stdout.splitlines() if '=' in x)
   return dict(at=time.time(),active=data.get('ActiveState'),pid=int(data.get('MainPID','0')),source='systemd user service')
  except (OSError,ValueError,subprocess.SubprocessError):return dict(at=time.time(),active='unknown',pid=None)

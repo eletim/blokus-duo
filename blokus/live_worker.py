@@ -15,7 +15,7 @@ def registry():
  from .margin_network import NetworkEvaluator
  from .gen4 import verify,ROOT as GROOT
  torch.set_num_threads(1);items=[];cache=R/'models';cache.mkdir(exist_ok=True)
- for report in sorted((ROOT/'artifacts/komi4-width8/training').glob('g*-1751401.json')):
+ for report in sorted(p for folder in ['komi4-width8','komi4-width8-next'] for p in (ROOT/'artifacts'/folder/'training').glob('g*-1751401.json')):
   try:
    row=read(report);src=ROOT/row['checkpoint'];digest=row['sha256'];target=cache/(digest+'.pt')
    if not target.exists():
