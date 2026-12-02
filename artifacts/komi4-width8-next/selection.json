@@ -1,0 +1,86 @@
+{
+  "generation": 10,
+  "models": {
+    "1751401": {
+      "checkpoint": "artifacts/komi4-width8-next/models/g10-1751401.pt",
+      "sha256": "87901e2564006ca70548006f628426afda11f134be4a38d0369961cd61207d7b"
+    },
+    "1751402": {
+      "checkpoint": "artifacts/komi4-width8-next/models/g10-1751402.pt",
+      "sha256": "6fcd1b0c8419d75e04e0ce8e00790b25a778c7fec57031d0f9f47b6e5d4adfcf"
+    },
+    "1751403": {
+      "checkpoint": "artifacts/komi4-width8-next/models/g10-1751403.pt",
+      "sha256": "66e2abde088fd584db9da46d07a223b689ed2489f6ab2f228068ec2aff1dff28"
+    }
+  },
+  "scores": [
+    {
+      "generation": 10,
+      "point_rate": 0.5638020833333334,
+      "games": 768,
+      "groups": 64
+    },
+    {
+      "generation": 11,
+      "point_rate": 0.5442708333333334,
+      "games": 768,
+      "groups": 64
+    },
+    {
+      "generation": 12,
+      "point_rate": 0.5592447916666666,
+      "games": 768,
+      "groups": 64
+    },
+    {
+      "generation": 13,
+      "point_rate": 0.5520833333333334,
+      "games": 768,
+      "groups": 64
+    },
+    {
+      "generation": 14,
+      "point_rate": 0.5403645833333334,
+      "games": 768,
+      "groups": 64
+    },
+    {
+      "generation": 15,
+      "point_rate": 0.560546875,
+      "games": 768,
+      "groups": 64
+    },
+    {
+      "generation": 16,
+      "point_rate": 0.5514322916666666,
+      "games": 768,
+      "groups": 64
+    },
+    {
+      "generation": 17,
+      "point_rate": 0.5286458333333334,
+      "games": 768,
+      "groups": 64
+    },
+    {
+      "generation": 18,
+      "point_rate": 0.5540364583333334,
+      "games": 768,
+      "groups": 64
+    },
+    {
+      "generation": 19,
+      "point_rate": 0.55859375,
+      "games": 768,
+      "groups": 64
+    },
+    {
+      "generation": 20,
+      "point_rate": 0.5533854166666666,
+      "games": 768,
+      "groups": 64
+    }
+  ],
+  "criterion": "single generation with largest mean point rate over dedicated selection64 groups x3seed x2seats x2opponents; ties earlier generation including g10. Benchmark not used. Never reselect on final."
+}
