@@ -25,3 +25,9 @@ checks.jsonに盤面bounds・実進捗・ブラウザ例外0を保存。390px通
 - /home/eletim/blokus-console/artifacts/width8-next-ui/teacher-checks.json
 
 盤面bounds: 390px x25/y440.92/340角（下端780.92）、1440px x192/y360.97/360角（下端720.97）。初期viewport内。
+
+## g11学習済みへの実状態遷移確認（12/2 10:05 JST）
+
+3345生成から重複軌跡45を除外し、新規一意3300局を3seedで学習。累積69300局、86414局面/85190一意局面。24 epoch/84288更新、epoch内training+validation壁時計116.178秒。2seedはvalidation規則で親checkpoint保持、1seedはepoch0採用。selected/last計6checkpointの有限値・hashと再開optimizer/scheduler/RNG保存を確認。
+
+Chrome390×844/1440×900で実manifestに対応する「採用済み・3seed学習済み」を確認。初期結果非表示、コミ4、手送り白枠、終局3秒を再確認。画像390-teacher-g11-trained.png/1440-teacher-g11-trained.png、teacher-trained-checks.json。盤面boundsは前回と同じでviewport内。固定benchmarkは進行中、改善は未判定。
