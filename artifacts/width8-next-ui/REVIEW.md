@@ -15,3 +15,13 @@ URL: http://100.95.30.96:8766/viewer?view=additional
 - 新規/保存の通常入口は同ディレクトリ390-new.png /390-saved.png /1440-new.png /1440-saved.png。
 
 checks.jsonに盤面bounds・実進捗・ブラウザ例外0を保存。390px通常ライブ盤面y436.39、340角、下端776.39。保存再生y440.92、下端780.92。教師未生成時の空盤面は非表示。配置のみ保存する既存仕様を維持。未生成教師・未評価曲線は作らない。
+
+## g11教師の実データ確認（12/2 09:40台）
+
+生成中の `teacher:train-g11` を新規Chromeで検証。候補・採否未確定、教師モデルg10／生成g11、実コミ4、予測未記録を表示。0手の結果非表示、手送り白枠、終局スコア青−17/黄−30・コミ込み青9点勝ち、終局1.8秒後保持と約3秒後次局へ遷移を確認。ページ例外0。まだ採用manifest・3seed学習完了には到達していないので、状態遷移は次回確認する。
+
+- /home/eletim/blokus-console/artifacts/width8-next-ui/390-teacher-g11.png
+- /home/eletim/blokus-console/artifacts/width8-next-ui/1440-teacher-g11.png
+- /home/eletim/blokus-console/artifacts/width8-next-ui/teacher-checks.json
+
+盤面bounds: 390px x25/y440.92/340角（下端780.92）、1440px x192/y360.97/360角（下端720.97）。初期viewport内。
