@@ -1,0 +1,86 @@
+{
+  "generation": 9,
+  "models": {
+    "1751401": {
+      "checkpoint": "artifacts/komi4-width8/models/g9-1751401.pt",
+      "sha256": "73dcb5b31bd9f46d13de8f99f3ccb59bb5d10b6c9df819885b94c66955f08fa6"
+    },
+    "1751402": {
+      "checkpoint": "artifacts/komi4-width8/models/g9-1751402.pt",
+      "sha256": "bac33fab211dec8483da3e35ed9677bf06d9a2055a323f932617b4964306dc65"
+    },
+    "1751403": {
+      "checkpoint": "artifacts/komi4-width8/models/g9-1751403.pt",
+      "sha256": "185a9ca3ee9d6764d077fc3248c0ba35f0328555b68083c25623f11d6d0c4ea0"
+    }
+  },
+  "scores": [
+    {
+      "generation": 0,
+      "point_rate": 0.5618489583333334,
+      "games": 768,
+      "groups": 64
+    },
+    {
+      "generation": 1,
+      "point_rate": 0.552734375,
+      "games": 768,
+      "groups": 64
+    },
+    {
+      "generation": 2,
+      "point_rate": 0.55078125,
+      "games": 768,
+      "groups": 64
+    },
+    {
+      "generation": 3,
+      "point_rate": 0.533203125,
+      "games": 768,
+      "groups": 64
+    },
+    {
+      "generation": 4,
+      "point_rate": 0.5416666666666666,
+      "games": 768,
+      "groups": 64
+    },
+    {
+      "generation": 5,
+      "point_rate": 0.5651041666666666,
+      "games": 768,
+      "groups": 64
+    },
+    {
+      "generation": 6,
+      "point_rate": 0.564453125,
+      "games": 768,
+      "groups": 64
+    },
+    {
+      "generation": 7,
+      "point_rate": 0.5651041666666666,
+      "games": 768,
+      "groups": 64
+    },
+    {
+      "generation": 8,
+      "point_rate": 0.5677083333333334,
+      "games": 768,
+      "groups": 64
+    },
+    {
+      "generation": 9,
+      "point_rate": 0.5859375,
+      "games": 768,
+      "groups": 64
+    },
+    {
+      "generation": 10,
+      "point_rate": 0.5716145833333334,
+      "games": 768,
+      "groups": 64
+    }
+  ],
+  "criterion": "single generation with largest mean point rate over dedicated selection64 groups x3seed x2seats x2opponents; ties earlier generation including g0. Benchmark not used. Never reselect on final."
+}
