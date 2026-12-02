@@ -31,3 +31,7 @@ checks.jsonに盤面bounds・実進捗・ブラウザ例外0を保存。390px通
 3345生成から重複軌跡45を除外し、新規一意3300局を3seedで学習。累積69300局、86414局面/85190一意局面。24 epoch/84288更新、epoch内training+validation壁時計116.178秒。2seedはvalidation規則で親checkpoint保持、1seedはepoch0採用。selected/last計6checkpointの有限値・hashと再開optimizer/scheduler/RNG保存を確認。
 
 Chrome390×844/1440×900で実manifestに対応する「採用済み・3seed学習済み」を確認。初期結果非表示、コミ4、手送り白枠、終局3秒を再確認。画像390-teacher-g11-trained.png/1440-teacher-g11-trained.png、teacher-trained-checks.json。盤面boundsは前回と同じでviewport内。固定benchmarkは進行中、改善は未判定。
+
+## 最終確認
+
+追加33,000局/累積99,000局・監査完了。Chrome390/1440でg10〜20の11点、勝率/得点率・相手・先後切替、例外0。curve-final-checks.jsonと両画面画像。final-details-check.jsonで独立最終complete、選択g10、同一モデル注意書き、監査完了表示を確認。教師観戦の採用状態・先送り・ネタバレ防止・終局3秒は上記実棋譜検証を継承。
