@@ -47,7 +47,7 @@ def run():
   assert s.done and [s.score(j) for j in [0,1]]==d['scores'];assert s.score(0)-s.score(1)-4==d['adjusted_first_margin'];assert hashlib.sha256(json.dumps(d['moves']).encode()).hexdigest()==d['trace_sha256']
   if hits:(standard if isstd else overlaps)[t['id']]=dict(hits)
   if split=='selection':
-   v=d['adjusted_first_margin']*(1 if t['seat']==0 else -1);selection_points[t['generation']].append(1 if v>0 else .5 if v==0 else 10)
+   v=d['adjusted_first_margin']*(1 if t['seat']==0 else -1);selection_points[t['generation']].append(1 if v>0 else .5 if v==0 else 0)
   counts[split]+=1;manifest[p.name]=sha(p)
   if i%2000==0:print(json.dumps(dict(audited=i,total=len(paths))),flush=True)
  for g,points in selection_points.items():assert len(points)==768 and sum(points)/len(points)==scores[g-10]['point_rate']
