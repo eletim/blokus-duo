@@ -434,6 +434,11 @@ def handler(sources):
                     name = 'viewer.html' if url.path == '/viewer' else url.path[1:]
                     mime = {'viewer.html': 'text/html', 'viewer.js': 'text/javascript', 'viewer.css': 'text/css'}[name]
                     self.respond(200, Path(__file__).with_name(name).read_bytes(), mime + '; charset=utf-8')
+                elif url.path == '/depth':
+                    self.respond(200, Path(__file__).with_name('depth.html').read_bytes(), 'text/html; charset=utf-8')
+                elif url.path == '/api/depth':
+                    from .depth_console import data
+                    self.respond(200, data())
                 elif url.path == '/api/catalog': self.respond(200, sources.catalog())
                 elif url.path == '/api/live': self.respond(200,live_instance().status())
                 elif url.path == '/api/learning': self.respond(200,{**continuation_data(),'process_observation':training_observation(continuation=True)} if continuation_data().get('plan') else {**width8_data(),'process_observation':training_observation()})

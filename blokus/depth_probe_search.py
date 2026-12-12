@@ -15,7 +15,8 @@ class DepthProbeSearch:
   if value_evaluator is None:raise ValueError('point evaluator required')
   self.value_evaluator=value_evaluator;self.policy=policy;self.budget_ms=budget_ms;self.width=width;self.max_depth=max_depth;self.prune=prune;self.stats={}
  def act(self,s,rng):
-  start=time.perf_counter();deadline=start+self.budget_ms/1000;tt={};pol={};leaves={};stats=dict(depth=0,nodes=0,nn_policy_calls=0,nn_value_calls=0,cache_hits=0,cutoffs=0,stages=[],fallback=True,forced_pass=False, timed_out=False, observation_ms=0., policy_nn_ms=0., value_ms=0., fallback_ms=0.)
+  start=time.perf_counter();deadline=start+self.budget_ms/1000;tt={};pol={};leaves={};stats=dict(depth=0,nodes=0,nn_policy_calls=0,nn_value_calls=0,cache_hits=0,cutoffs=0,stages=[],fallback=True,forced_pass=False, timed_out=False, observation_ms=0., policy_nn_ms=0., value_ms=0., fallback_ms=0., max_visited_ply=0, completed_max_visited_ply=0, terminal_visits=0, terminal_ply_hist={}, iteration_metrics=[])
+  iteration=dict(max_ply=0,terminal_visits=0,nonterminal_leaf_visits=0)
   def check():
    if time.perf_counter()>=deadline:raise TimeoutError
   def evaluate(z,leaf):
@@ -31,8 +32,12 @@ class DepthProbeSearch:
    stats['policy_nn_ms']+=(time.perf_counter()-t0)*1000;stats['nn_policy_calls']+=1;check();out=([qs[i].move for i in order[:self.width]] if qs else [None],v);pol[k]=out
    if self.value_evaluator is None:leaves[k]=v
    return out
-  def visit(z,d,alpha,beta):
-   check();k=(key(z),d,self.width);a0,b0=alpha,beta
+  def visit(z,d,alpha,beta,ply=1):
+   check();stats["max_visited_ply"]=max(stats["max_visited_ply"],ply);iteration["max_ply"]=max(iteration["max_ply"],ply)
+   if z.done:
+    stats["terminal_visits"]+=1;iteration["terminal_visits"]+=1;h=stats["terminal_ply_hist"];h[str(ply)]=h.get(str(ply),0)+1
+   elif not d:iteration["nonterminal_leaf_visits"]+=1
+   k=(key(z),d,self.width);a0,b0=alpha,beta
    if self.prune and k in tt:
     value,flag=tt[k];stats['cache_hits']+=1
     if flag=='EXACT':return value
@@ -44,7 +49,7 @@ class DepthProbeSearch:
    if d and not z.done:
     v=-float('inf')
     for m in moves:
-     q=-visit(child(z,m),d-1,-beta,-alpha) if self.prune else -visit(child(z,m),d-1,-float('inf'),float('inf'))
+     q=-visit(child(z,m),d-1,-beta,-alpha,ply+1) if self.prune else -visit(child(z,m),d-1,-float('inf'),float('inf'),ply+1)
      v=max(v,q);alpha=max(alpha,v)
      if self.prune and alpha>=beta:stats['cutoffs']+=1;break
    if self.prune:tt[k]=(v,'UPPER' if v<=a0 else 'LOWER' if v>=b0 else 'EXACT')
@@ -58,8 +63,10 @@ class DepthProbeSearch:
     stats['root_moves']=[None if m is None else [m.piece,m.orientation,m.row,m.col] for m in roots]
     stats['root_width']=len(roots);stats['internal_width']=self.width
     for d in range(2,self.max_depth+1,2):
+     iteration=dict(max_ply=0,terminal_visits=0,nonterminal_leaf_visits=0)
      scores=[-visit(child(s,m),d-1,-float('inf'),float('inf')) for m in roots];check()
-     selected=roots[max(range(len(roots)),key=scores.__getitem__)];stats.update(depth=d,root_scores=scores,fallback=False);stats['stages'].append(d)
+     selected=roots[max(range(len(roots)),key=scores.__getitem__)];stats.update(depth=d,root_scores=scores,fallback=False);stats['stages'].append(d);stats['completed_max_visited_ply']=iteration['max_ply'];stats['iteration_metrics'].append(dict(depth=d,**iteration))
    except TimeoutError:stats['timed_out']=True
   stats['selected_move']=None if selected is None else [selected.piece,selected.orientation,selected.row,selected.col]
+  stats['pass_depth_convention']='a pass consumes one ply inside search; forced root pass bypasses search'
   stats['elapsed_ms']=(time.perf_counter()-start)*1000;self.stats=stats;return selected
