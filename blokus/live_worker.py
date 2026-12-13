@@ -38,9 +38,7 @@ def registry():
  for item in items:item['policy_sha256']=row['policy']['sha256']
  items.sort(key=lambda x:x['generation']);latest=items[-1]['id'] if items else None
  items.append(dict(id='gen4',generation=-1,name='gen4凍結（符号評価）',sha256=row['value']['sha256'],policy_sha256=row['policy']['sha256'],width=4,unit='uncalibrated-score',seed=1751401))
- from .g10_frozen import verify as verify_main,info as main_info
- verify_main();items.append(main_info())
- result=dict(at=time.time(),models=items,latest=latest,main='g10-frozen',definition='メインは選択済g10 frozen・seed1751401固定。最新学習g20とは別。新世代でメインは自動変更しない。');write(R/'registry.json',result);return result
+ result=dict(at=time.time(),models=items,latest=latest,definition='完成記録とhash/形式/有限値を検証した最大世代。seed1751401固定。最強・採用済みとは限らない。');write(R/'registry.json',result);return result
 
 def run():
  import torch
@@ -48,9 +46,7 @@ def run():
  from .gen4 import load
  from .choice_search import ChoiceSearch
  from .margin_network import NetworkEvaluator,terminal_margin
- torch.set_num_threads(1);_,genvalue=load(1751401,'native')
- from .g10_frozen import load as load_main
- policy,_=load_main();number=0
+ torch.set_num_threads(1);policy,genvalue=load(1751401,'native');number=0
  class GenValue:
   def __call__(self,s):
    if s.done:
@@ -66,7 +62,7 @@ def run():
    time.sleep(.1)
   return active()
  while active():
-  reg=registry();models={m['id']:m for m in reg['models']};cmd=read(R/'command.json');latest=models[reg['main']];opponent=models[cmd['opponent']];seat=number%2;both=[latest,opponent] if seat==0 else [opponent,latest]
+  reg=registry();models={m['id']:m for m in reg['models']};cmd=read(R/'command.json');latest=models[reg['latest']];opponent=models[cmd['opponent']];seat=number%2;both=[latest,opponent] if seat==0 else [opponent,latest]
   evaluators=[GenValue() if m['id']=='gen4' else NetworkEvaluator(m['path']) for m in both];agents=[ChoiceSearch(policy,500,m['width'],6,value_evaluator=v) for m,v in zip(both,evaluators)]
   state=State();game=dict(id=cmd['session']+'-'+str(number),number=number,models=both,latest_seat=seat,same_hash=both[0]['sha256']==both[1]['sha256'],komi=4,budget_ms=500,max_depth=6,moves=[],evaluations=[],started=time.time(),status='thinking',done=False)
   def publish(status):
