@@ -52,3 +52,7 @@ export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
 追加はmargin_network/choice_search/g10_frozen、固定bundle、利用手順、専用testsと最小検証結果。mainに既存のengine/features/policy等は凍結hashと一致しているので変更しない。サービスunit、Web/Viewerコード、DB、秘密env、巨大研究アーカイブ、実験g20や大量棋譜、native生成binaryは含めない。
 
 誤解に基づき先に行ったVPN既定切替は、後着人間対局/設定変更なし・live停止を確認して元へ復帰済み。8765は `/home/eletim/blokus-gen4-frozen`、8766は切替前のViewer/live参照。旧27棋譜hash一致、研究/検証棋譜は削除なし。PR #4の `artifacts/g10-main-switch/seq64-restoration.json` に記録。GitHub workflows/hooksなし、main保護とマージ時headを確認し、force pushや保護回避を行わない。今回はGit mainのみの採用で一般公開/デプロイはしない。
+
+## 検証結果
+
+新しい完全clone（既存作業ツリーの未追跡データ/native cacheなし）でビルド・verify・合法手smoke・全3seedロード/特徴一致/終局コミ・pass・改変検出を確認。関連30tests通過、CPU検証のためCUDA2件skip。使用Python環境は既存の固定venvで、パッケージ再インストール試験ではない。旧gen4の元学習checkpoint比較テストは別の旧アーカイブ復元を要するため通過扱いにしていない。詳細は `artifacts/g10-main-release/validation.json`。
