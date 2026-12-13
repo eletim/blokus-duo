@@ -26,6 +26,9 @@ def aggregate(games):
 def summary():
  assert read(ROOT/'audit.json')['success']
  assert not (ROOT/'results.json').exists(),'Already summarized'
+ metadata=[read(ROOT/f'models/g{g}-{seed}.json') for g in range(6) for seed in [1751401,1751402,1751403]]
+ times={p.stem:read(p) for p in ROOT.glob('*-timing.json')}
+ accounting={'epochs':sum(m['epochs'] for m in metadata),'optimizer_updates':sum(m['updates'] for m in metadata),'cpu_training_plus_validation_worker_seconds':sum(m['training_plus_validation_wall_seconds'] for m in metadata),'stage_wall_times':times,'campaign_wall_seconds':read(ROOT/'status.json')['at']-read(ROOT/'campaign-start.json')['at'],'note':'Worker training+validation wall sums overlap across 3 concurrent seeds; not CPU core time or GPU time. Generation/evaluation wall times use 8 workers.'}
  records=[read(p) for p in sorted((ROOT/'games').glob('*.json.gz'))];out={}
  for g in range(6):
   games=[d for d in records if d['task']['split']=='benchmark' and d['task']['generation']==g];assert len(games)==384;out[str(g)]=aggregate(games)
@@ -40,5 +43,5 @@ def summary():
  groups=defaultdict(list)
  for k,v in matched[5].items():groups[k[0]].append(v-matched[0][k])
  a=np.asarray([np.mean(v,axis=0) for v in groups.values()]);rng=np.random.default_rng(671368);samples=a[rng.integers(len(a),size=(10000,len(a)))].mean(axis=1)
- write(ROOT/'results.json',{'benchmark':out,'final':aggregate(final),'final_details':details,'g5_minus_g0':{'mean':a.mean(axis=0).tolist(),'cluster95':np.percentile(samples,[2.5,97.5],axis=0).T.tolist(),'order':['win_rate','score_rate','mean_margin']},'selection':read(ROOT/'selection.json'),'standard_diagnostic':aggregate([d for d in records if d['task']['split']=='standard']),'new_unique_teacher_games':10000,'complete_at':time.time(),'limitations':['New validation retained29 groups after duplicate-pair exclusion, not128.','Value architecture and search tree/amount both change under equal wall-clock; no pure speed or pure depth causal claim.','g10 is a fixed comparator, not a claim against every AI.']})
+ write(ROOT/'results.json',{'accounting':accounting,'benchmark':out,'final':aggregate(final),'final_details':details,'g5_minus_g0':{'mean':a.mean(axis=0).tolist(),'cluster95':np.percentile(samples,[2.5,97.5],axis=0).T.tolist(),'order':['win_rate','score_rate','mean_margin']},'selection':read(ROOT/'selection.json'),'standard_diagnostic':aggregate([d for d in records if d['task']['split']=='standard']),'new_unique_teacher_games':10000,'complete_at':time.time(),'limitations':['New validation retained29 groups after duplicate-pair exclusion, not128.','Value architecture and search tree/amount both change under equal wall-clock; no pure speed or pure depth causal claim.','g10 is a fixed comparator, not a claim against every AI.']})
 if __name__=='__main__':summary()

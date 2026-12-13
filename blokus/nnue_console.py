@@ -1,0 +1,9 @@
+"""Read-only research dashboard data. Does not load models or start jobs."""
+import json
+from pathlib import Path
+ROOT=Path('/home/eletim/blokus-cpu-nnue/artifacts/cpu-nnue')
+def data():
+ def read(name):
+  p=ROOT/name
+  return json.loads(p.read_text()) if p.exists() else None
+ return {k:read(v) for k,v in {'status':'status.json','results':'results.json','audit':'audit.json','selection':'selection.json'}.items() if k!='audit'} | {'audit_complete':bool((read('audit.json') or {}).get('success'))}

@@ -1,6 +1,6 @@
-# CPU NNUE 型評価器の独立研究（進行中）
+# CPU NNUE 型評価器の独立研究（完了）
 
-main PR5 `9a7f688` の g10 frozen を固定比較基準とする。新方式の採用・本番置換・main merge はしない。研究ブランチは `research/cpu-nnue`。CPU 初期学習3seedが完了し、新validation生成から有限キャンペーンを実行中であり、強さの結論はまだない。
+main PR5 `9a7f688` の g10 frozen を固定比較基準とする。新方式の採用・本番置換・main merge はしない。研究ブランチは `research/cpu-nnue`。CPU実学習5世代・新規一意10,000教師局と最終評価を完了した。今回のNNUE型は軽量だが、500ms条件のg10 frozenに明確に劣る。採用しない。
 
 ## 構造と旧実験との差
 
@@ -32,6 +32,45 @@ Blokus 用に独自実装した疎入力加算蓄積層と小型非線形 head�
 
 `nnue_data.py` は旧acceptanceのgame_ids/許可状態キーだけを読み込み、元ファイルは変更しない。既存出力への再実行は拒否。`nnue_train.py` は各epochでモデル、optimizer、Python/NumPy/Torch/順序乱数、更新数、データ/計画hashを保存。`nnue_initial_run.py` は排他ロック付き有限3seed処理。初期学習完了は実験全体の完了を意味しない。
 
-初期学習開始時のservice: `blokus-nnue-initial.service` PID3854132。既存8765/8766のサービス・既定AIは変更していない。
+以下は初期学習時点の履歴（現在は全工程完了）。初期学習開始時のservice: `blokus-nnue-initial.service` PID3854132。既存8765/8766のサービス・既定AIは変更していない。
 
-初期fitは各5epoch、33.700秒の3process全経過で終了（各seedのtraining+validation時間はmodels/g0-*.json）。新一意教師局はまだ0。次段階service `blokus-nnue-campaign.service` PID3855366、23h安全上限と元絶対期限の早い方で停止。validationの256局は教師局数に含めない。
+初期fitは各5epoch、33.700秒の3process全経過で終了（各seedのtraining+validation時間はmodels/g0-*.json）。この初期時点の新一意教師局は0（最終実績10,000）。次段階service `blokus-nnue-campaign.service` PID3855366、23h安全上限と元絶対期限の早い方で停止。validationの256局は教師局数に含めない。
+
+## 最終結果（保存済み棋譜の集計）
+
+最終128開始群×3seed×先後768局で207勝23分538敗。勝率26.95%（95%開始群bootstrap区間24.09〜29.82%）、得点率28.45%（25.59〜31.25%）、平均点差−7.07点（−7.63〜−6.50点）。分母から引分を除外しない。後手コミ4適用済み、候補policyと幅8・最大6ply・500msを基準g10と共通にした。
+
+validation MAEだけでseed1751401/2/3をそれぞれg5/g0/g5に固定した。最終成績で再選択していない。新validationは元256局から重複軌跡を先後群ごと除外し29群58局1164局面に縮小しており、選択の安定性には制約がある。旧testは既知資料扱い。最終対局の開始後局面も新教師・旧教師・validationとの共有0を監査した。
+
+|世代|累積新一意教師局|勝率|得点率|平均点差|
+|---|---:|---:|---:|---:|
+|0|0|28.12%|30.34%|-5.61|
+|1|2000|28.39%|30.21%|-5.46|
+|2|4000|25.52%|27.47%|-6.17|
+|3|6000|26.04%|27.99%|-6.09|
+|4|8000|24.48%|26.30%|-6.45|
+|5|10000|24.22%|26.17%|-6.33|
+
+各世代は同64群384局の進捗benchmark。g5−g0の対応差は勝率−3.91ポイント、95%区間−7.81〜約0.00ポイント、得点率−4.17ポイント（−7.81〜−0.52）。改善を確認できず、悪化傾向を含む。g1などで重みが保持されても、wall-clock探索の実行揺らぎにより成績は同一にならない。区間は記述的で多重比較補正なし。正規初期6局は1開始状態の診断のみ。
+
+## 速度と計算量の解釈
+
+最終対戦の1着手平均探索nodesはNNUE3432.65対g10 1608.50、完成反復深さは3.64対4.19。異なる着手・探索木・終盤率なので純粋な速度比や深さの因果効果ではない。完成深さは反復上限であり実訪問plyとは異なる。評価器呼出時間は平均20.61ms対200.42ms/着手、NNUE蓄積更新は別途24.83ms。NNUE候補policyは226.98ms/着手、総elapsed316.82msの約72%で依然主要費用。g10のpolicy単独時間は今回未計測。
+
+500msは探索のソフト上限。最大実着手時間はNNUE1929.58ms、g10 1691.63msで厳密上限ではなかった。p95は500.25/500.20ms。500ms超過は5428/10030着手、5986/10209着手（微小な超過も含む）。長いpolicy呼出中は中断できない実装とOS実行揺らぎが残る。各分布とseed/先後内訳はresults.json。単にnodesが増えても弱い評価器による誤った探索を補えなかった、というのが今回の観測でありNNUE方式全体の否定ではない。
+
+## 実学習・保存・検証
+
+旧99,000局を再利用し89,696局を初期train、9,304局を旧validationへ分離。2,540,501一意局面。新規生成11,000局から重複軌跡/予約局面衝突群と未使用reserveを除外し10,000局を採用、5世代各2,000局。除外理由と全未採用棋譜も保存。各世代で全3seedを実更新し、改善しないseedは親モデルを保持しつつ更新後last/optimizer/RNGも保存。
+
+初期を含め93epoch、219,552 optimizer更新。3seedのtraining+validation壁時計合計594.428秒（並行実行の合計、純CPUコア時間ではない）。キャンペーン経過5837.360秒。生成・評価の各wall時間はresults.json/accounting。CPU8対局worker/各1thread、学習3worker/各1thread、Ryzen9 9950X3D。GPU未使用。24h上限内に終了。
+
+全14,334棋譜の合法手/pass/終局/採点/task/prefix/hash、18 selected＋18 last checkpointとoptimizer/RNG、親保持のtensor同一性を監査。最終群と教師の共有0。旧人間27棋譜raw hash一致。g10 frozen verifierで3seed/依存hash一致。5関連tests成功。390×844/1440×900の実Chromeで曲線/結果/詳細開閉と例外0を検証。
+
+結果表示: http://100.95.30.96:8766/nnue 。blokus/nnue.htmlとnnue_console.pyは読み取り専用。既存consoleへの最小route追加はintegration/nnue-console.patchに保存。反映時live inactiveを確認し8766だけ再起動、8765は同一PID3840137を維持。AI既定・採点・モデルの切替はしていない。取り消す場合はroute patchを逆適用し2表示ファイルを外してconsoleのみ再起動する。既存データは削除しない。
+
+archives/manifest.jsonの各tarを展開し、split_filesのpartsを順番に連結してpathへ保存すると全成果を復元できる。各SHA256を照合する。32MB以下のbyte分割は元npz/gzipと同一。展開hash検証結果はarchive-verification.json。旧教師の再生成不要。学習再実行はこの復元手順に含めない。固定g10モデルはmodels/g10-frozen、NNUEはartifacts/cpu-nnue/models/g5-1751401.pt、g0-1751402.pt、g5-1751403.pt。推論時SparseNetとNNUEEvaluatorを使用し、実行コードhashはcampaign-source.json。
+
+次の判断材料は候補policy費用の削減と、validation分布/評価精度の改善を分けた実験。ただし追加実験・本番採用・mainマージは今回実施していない。
+
+保存は10 tar bundle＋大容量3ファイルの32MB分割、14,457entryの展開/連結hash照合成功。保存4.584秒、検証1.412秒。

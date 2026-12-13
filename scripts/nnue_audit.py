@@ -10,6 +10,15 @@ def audit():
  assert read(ROOT/'status.json')['stage']=='computation-complete','Calculation not complete'
  assert not (ROOT/'audit.json').exists(),'Audit already exists; inspect saved result'
  start=time.perf_counter();verify()
+ from nnue_campaign import jobs
+ openings=read(ROOT/'openings.json');expected={}
+ tasks=jobs('validation',0,openings['validation'])
+ for g in range(6):tasks+=jobs('benchmark',g,openings['selection'],'g10',True)
+ for g in range(1,6):tasks+=jobs('train',g,openings[f'train-g{g}'])
+ tasks+=jobs('final',0,openings['final'],'g10',True)
+ tasks+=jobs('standard',0,[{'group':'standard','prefix':[]}],'g10',True)
+ expected={t['id']:t for t in tasks};assert len(expected)==len(tasks)
+ assert read(ROOT/'campaign-start.json')['plan_sha256']==sha(ROOT/'plan.json')
  for p,h in read(ROOT/'campaign-source.json')['files'].items():assert sha(p)==h,p
  accepted=set();trainkeys=set();traces=set();groups=set();trainmeta=[]
  for g in range(1,6):
@@ -21,7 +30,7 @@ def audit():
  historical=set(read(ROOT/'historical-keys.json.gz'));assert not trainkeys&historical
  evaluation_overlap={};counts={};records=[]
  for p in sorted((ROOT/'games').glob('*.json.gz')):
-  d=read(p);t=d['task'];s=State();ks=set();assert t['seed'] in [1751401,1751402,1751403]
+  d=read(p);t=d['task'];assert t==expected.pop(t['id']);assert d['moves'][:len(t['prefix'])]==t['prefix'];s=State();ks=set();assert t['seed'] in [1751401,1751402,1751403]
   assert d['baseline']==info(t['seed'])
   expected_generation=(t['generation']-1 if t['split']=='train' else t['generation'])
   if t['split'] in ['final','standard']:expected_generation=read(ROOT/'selection.json')['selected_generations'][str(t['seed'])]
@@ -40,6 +49,7 @@ def audit():
   if t['split'] in ['benchmark','final','standard']:
    evaluation_overlap[p.name]={'new_training_shared':len(ks&trainkeys),'historical_shared':len(ks&historical),'validation_shared':len(ks&valkeys)}
   records.append({'path':str(p),'sha256':sha(p),'split':t['split'],'teacher':str(p) in accepted})
+ assert not expected,'Missing planned tasks'
  assert len(accepted)==10000 and counts['final']==768 and counts['standard']==6
  checkpoints=[]
  for g in range(6):
@@ -51,6 +61,11 @@ def audit():
    if g and meta['parent_retained']:
     parent=torch.load(ROOT/f'models/g{g-1}-{seed}.pt',map_location='cpu',weights_only=False)
     assert all(torch.equal(v,parent['model'][k]) for k,v in ck['model'].items())
-   checkpoints.append({'path':str(p),'sha256':sha(p),'parent_retained':meta.get('parent_retained',False)})
+   last=ROOT/f'models/g{g}-{seed}-last.pt';lc=torch.load(last,map_location='cpu',weights_only=False)
+   assert all(torch.isfinite(v).all() for v in lc['model'].values())
+   assert all(k in lc for k in ['optimizer','torch_rng','numpy_rng','python_rng','shuffle_rng'])
+   for state in lc['optimizer']['state'].values():
+    assert all(not torch.is_tensor(v) or torch.isfinite(v).all() for v in state.values())
+   checkpoints.append({'last_path':str(last),'last_sha256':sha(last),'path':str(p),'sha256':sha(p),'parent_retained':meta.get('parent_retained',False)})
  write(ROOT/'audit.json',{'success':True,'seconds':time.perf_counter()-start,'counts':counts,'accepted_new_unique_games':10000,'new_unique_positions':len(trainkeys),'training':trainmeta,'evaluation_shared_states':evaluation_overlap,'checkpoints':checkpoints,'records':records,'note':'Evaluation intersections reported explicitly; standard initial diagnostic is not independent. If final intersects teachers, report contamination and do not claim independent test.'})
 if __name__=='__main__':audit()
