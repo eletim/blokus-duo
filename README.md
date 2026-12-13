@@ -1,6 +1,8 @@
 # Blokus Duo AI
 
-公開PPOの既定は **4ch gen3 / seed1751401**。`python -m blokus.ppo_play --device cpu --human-seat 0` で対戦できます。旧gen2/2048も選択可能。初期条件・固定確認結果・新学習コマンドは [PPO.md](PPO.md) を参照してください。
+Git mainで採用・凍結する点差モデルは **g10 frozen / seed1751401** です。全3seed・候補policy・特徴/推論コード・依存・hashを同梱し、`python -m blokus.g10_frozen play` から明示利用できます。セットアップと固定条件は [G10_FROZEN.md](G10_FROZEN.md)。g20は最新の実験到達モデル、gen4は旧比較基準です。新世代へ自動追従しません。この採用はGit mainへの取り込みであり、既存VPNサービスやWeb/旧CLIの既定・コミを変更しません。
+
+既存PPO CLIの既定は **4ch gen3 / seed1751401**。`python -m blokus.ppo_play --device cpu --human-seat 0` で対戦できます。旧gen2/2048も選択可能。初期条件・固定確認結果・新学習コマンドは [PPO.md](PPO.md) を参照してください。
 
 Blokus Duoのルールエンジン、CLI対戦、3系統のGPU学習・評価、およびCPUによる評価重み最適化を実装しています。開発・学習環境はE-frontierの `/home/eletim/blokus-duo-ai`。
 

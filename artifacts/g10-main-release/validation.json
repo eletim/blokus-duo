@@ -1,0 +1,177 @@
+{
+  "base_commit": "2529f5056419f70939366aa9fa105728ae4ad3bd",
+  "tested_commit": "0d8bdefa920621b04647c46bb91d48260b195433",
+  "fresh_checkout": "new full git clone using shared Git objects, no untracked models/data/native cache inherited",
+  "python_environment": "existing pinned Python3.12.14 venv reused; package installation was not repeated",
+  "native_build": {
+    "source_sha256": "fa8b7ae882360f8eab19bb390339d5505e7bc32de45106ae13b9fb2fc8c0beba",
+    "compiler": [
+      "/home/eletim/blokus-duo-ai/.venv/bin/python",
+      "-m",
+      "ziglang",
+      "cc"
+    ],
+    "seconds": 0.04227543296292424,
+    "flags": "-O3 -fPIC -shared -std=c11 -march=native; no fast-math",
+    "host_specific": true
+  },
+  "model": {
+    "id": "g10-frozen",
+    "generation": 10,
+    "seed": 1751401,
+    "sha256": "87901e2564006ca70548006f628426afda11f134be4a38d0369961cd61207d7b",
+    "policy_sha256": "5e5d66569a8690d711a4f5d04a627cb70130e055d18000a1b9ee3fd3a5cecdb7",
+    "manifest_sha256": "de637f33538f437beddf0185502fb78935f76ef9fc9adbd9c8e7922e235afccc",
+    "width": 8,
+    "max_depth": 6,
+    "komi_second": 4,
+    "unit": "komi-adjusted mover points"
+  },
+  "smoke": {
+    "model": {
+      "id": "g10-frozen",
+      "generation": 10,
+      "seed": 1751401,
+      "sha256": "87901e2564006ca70548006f628426afda11f134be4a38d0369961cd61207d7b",
+      "policy_sha256": "5e5d66569a8690d711a4f5d04a627cb70130e055d18000a1b9ee3fd3a5cecdb7",
+      "manifest_sha256": "de637f33538f437beddf0185502fb78935f76ef9fc9adbd9c8e7922e235afccc",
+      "width": 8,
+      "max_depth": 6,
+      "komi_second": 4,
+      "unit": "komi-adjusted mover points"
+    },
+    "backend": "native",
+    "point_prediction": 15.300125122070312,
+    "move": [
+      20,
+      0,
+      3,
+      4
+    ],
+    "stats": {
+      "depth": 4,
+      "nodes": 1754,
+      "nn_policy_calls": 356,
+      "nn_value_calls": 1386,
+      "cache_hits": 12,
+      "cutoffs": 189,
+      "stages": [
+        2,
+        4
+      ],
+      "fallback": false,
+      "forced_pass": false,
+      "root_moves": [
+        [
+          20,
+          0,
+          3,
+          2
+        ],
+        [
+          20,
+          0,
+          3,
+          3
+        ],
+        [
+          20,
+          0,
+          2,
+          3
+        ],
+        [
+          18,
+          2,
+          4,
+          2
+        ],
+        [
+          19,
+          2,
+          4,
+          2
+        ],
+        [
+          19,
+          3,
+          3,
+          3
+        ],
+        [
+          20,
+          0,
+          3,
+          4
+        ],
+        [
+          17,
+          2,
+          4,
+          2
+        ]
+      ],
+      "root_width": 8,
+      "internal_width": 8,
+      "root_scores": [
+        -2.3643078804016113,
+        -1.7845039367675781,
+        -1.9952170848846436,
+        -3.0219528675079346,
+        -3.4459941387176514,
+        -2.0485501289367676,
+        0.39251708984375,
+        -1.5340547561645508
+      ],
+      "selected_move": [
+        20,
+        0,
+        3,
+        4
+      ],
+      "elapsed_ms": 500.00766292214394
+    }
+  },
+  "tests": ".....................s........s.                                         [100%]\n30 passed, 2 skipped in 8.06s\n",
+  "earlier_sparse_checkout_diagnostics": "Initial broad run:29passed/4failed due unavailable legacy source checkpoint and sparse-excluded CPU fixture; full clean clone fixed fixture availability. Historical gen4 source-checkpoint comparison requires separate old archive restoration and is not claimed passed. No test edits/skips added to suppress it. CUDA disabled for CPU validation;2 CUDA tests skipped.",
+  "scope": [
+    "G10_FROZEN.md",
+    "README.md",
+    "blokus/choice_search.py",
+    "blokus/g10_frozen.py",
+    "blokus/margin_network.py",
+    "models/g10-frozen/dependencies.txt",
+    "models/g10-frozen/manifest.json",
+    "models/g10-frozen/margin-1751401.pt",
+    "models/g10-frozen/margin-1751402.pt",
+    "models/g10-frozen/margin-1751403.pt",
+    "models/g10-frozen/policy-1751401.pt",
+    "models/g10-frozen/policy-1751402.pt",
+    "models/g10-frozen/policy-1751403.pt",
+    "models/g10-frozen/snapshot/blokus/ai.py",
+    "models/g10-frozen/snapshot/blokus/choice_search.py",
+    "models/g10-frozen/snapshot/blokus/engine.py",
+    "models/g10-frozen/snapshot/blokus/g10_frozen.py",
+    "models/g10-frozen/snapshot/blokus/margin_network.py",
+    "models/g10-frozen/snapshot/blokus/placement_geometry.py",
+    "models/g10-frozen/snapshot/blokus/placement_value.py",
+    "models/g10-frozen/snapshot/blokus/ppo_native.c",
+    "models/g10-frozen/snapshot/blokus/ppo_native.py",
+    "models/g10-frozen/snapshot/blokus/ppo_policy.py",
+    "models/g10-frozen/snapshot/blokus/ppo_value_leaf.py",
+    "models/g10-frozen/snapshot/blokus/research.py",
+    "models/g10-frozen/snapshot/blokus/value_inputs.py",
+    "models/g10-frozen/snapshot/blokus/value_search.py",
+    "models/g10-frozen/snapshot/requirements.lock.txt",
+    "tests/test_g10_frozen.py"
+  ],
+  "models_bytes": 1993986,
+  "secrets_scan": "No private-key/token patterns; no env, DB, native binary or service/UI changes included. Weights hash-match approved original g10/policy copies.",
+  "automation": {
+    "workflows": [],
+    "webhooks": [],
+    "rulesets": [],
+    "main_protected": false
+  },
+  "services": "seq64 restored old settings; no deployment by this PR"
+}
