@@ -1,0 +1,124 @@
+{
+  "created_at": 1797132807.330265,
+  "deadline_utc_epoch": 1797218981.85,
+  "deadline_note": "2026-12-14 03:29:41 UTC; 24h from first formal start report, no extension",
+  "baseline": [
+    {
+      "id": "g10-frozen",
+      "generation": 10,
+      "seed": 1751401,
+      "sha256": "87901e2564006ca70548006f628426afda11f134be4a38d0369961cd61207d7b",
+      "policy_sha256": "5e5d66569a8690d711a4f5d04a627cb70130e055d18000a1b9ee3fd3a5cecdb7",
+      "manifest_sha256": "de637f33538f437beddf0185502fb78935f76ef9fc9adbd9c8e7922e235afccc",
+      "width": 8,
+      "max_depth": 6,
+      "komi_second": 4,
+      "unit": "komi-adjusted mover points"
+    },
+    {
+      "id": "g10-frozen",
+      "generation": 10,
+      "seed": 1751402,
+      "sha256": "6fcd1b0c8419d75e04e0ce8e00790b25a778c7fec57031d0f9f47b6e5d4adfcf",
+      "policy_sha256": "07988be520e729f8da64f5ef884b3b9515ad19ce0b02ee5e4338b3e60a688c44",
+      "manifest_sha256": "de637f33538f437beddf0185502fb78935f76ef9fc9adbd9c8e7922e235afccc",
+      "width": 8,
+      "max_depth": 6,
+      "komi_second": 4,
+      "unit": "komi-adjusted mover points"
+    },
+    {
+      "id": "g10-frozen",
+      "generation": 10,
+      "seed": 1751403,
+      "sha256": "66e2abde088fd584db9da46d07a223b689ed2489f6ab2f228068ec2aff1dff28",
+      "policy_sha256": "d8f49048eca64a6d7954b97f9cd657dce2696c7030b1bada9a13f8e312a8df9a",
+      "manifest_sha256": "de637f33538f437beddf0185502fb78935f76ef9fc9adbd9c8e7922e235afccc",
+      "width": 8,
+      "max_depth": 6,
+      "komi_second": 4,
+      "unit": "komi-adjusted mover points"
+    }
+  ],
+  "model": {
+    "features": 483,
+    "accumulator": 128,
+    "head": 32,
+    "parameters": 66113,
+    "weight_bytes_float32": 264452,
+    "dtype": "float32",
+    "quantization": false
+  },
+  "generation": {
+    "generations": 5,
+    "new_unique_teacher_games_per_generation": 2000,
+    "target": 10000,
+    "maximum_attempts_per_generation": 2200,
+    "workers": 8,
+    "budget_ms": 100,
+    "max_depth": 4,
+    "width": 8,
+    "noise_root_probability": 0.15,
+    "selfplay": "current model same seed both sides; paired openings/seat assignments; separate RNG per task",
+    "opening": "uniform legal 8/10/12 ply, all fixed beforehand"
+  },
+  "training": {
+    "device": "cpu",
+    "threads": 1,
+    "seeds": [
+      1751401,
+      1751402,
+      1751403
+    ],
+    "max_epochs": 20,
+    "min_epochs": 5,
+    "patience": 3,
+    "batch": 1024,
+    "learning_rate": 0.001,
+    "target": "real terminal komi-adjusted mover points; MSE divided by32 squared",
+    "initial": "historical accepted training trajectories only, group-based10% validation; shared positions unique",
+    "continuation": "equal mixture old and new accumulated games by per-game mass; validation MAE checkpoint; parent retention allowed",
+    "model_selection": "minimum fixed new validation MAE independently perseed over g0..g5; never use final scores to select"
+  },
+  "evaluation": {
+    "primary_budget_ms": 500,
+    "additional_2s": false,
+    "depth": 6,
+    "width": 8,
+    "final_groups": 128,
+    "games": 768,
+    "standard_diagnostic_games": 6,
+    "selection_groups": 64,
+    "benchmark_games_per_generation": 384,
+    "opponent": "same-seed frozen g10, same500ms,width8,depth6",
+    "ci": "resample opening groups, preserve all3seeds and bothseats; win/all and draw.5 separate"
+  },
+  "old_sources": [
+    {
+      "path": "/home/eletim/blokus-console/artifacts/komi4-depth/forbidden-start-keys.json.gz",
+      "sha256": "7eb1f79e573fe158904af3e47760ac80ed0ff132df78ce199170f6bb2de9a8f2"
+    }
+  ],
+  "old_forbidden_states": 3857566,
+  "openings_sha256": "849db8f9c2f27f9e149ed3b892910c18224114a9d8cae8c2edeb931792aebe95",
+  "start_overlap_old": 0,
+  "start_overlap_between_splits": 0,
+  "probe_generation": {
+    "games": [
+      {
+        "seconds": 2.1914249816909432,
+        "plies": 31,
+        "path": "artifacts/cpu-nnue/probe-game-0.json.gz"
+      },
+      {
+        "seconds": 1.9422133998014033,
+        "plies": 34,
+        "path": "artifacts/cpu-nnue/probe-game-1.json.gz"
+      }
+    ],
+    "teacher_games": 0,
+    "untrained": true
+  },
+  "estimate": "8 workers; generation upper bound ~1.6h at40moves x100ms x11000 /8; CPU fit and evaluation plus audits planned within24h; prediction depends on throughput, no outcome-driven sample changes",
+  "stop": "absolute deadline, nonfinite update, invalid move, hash mismatch or split leakage; preserve checkpoints, no automatic restart or indefinite reserve"
+}
