@@ -439,6 +439,9 @@ def handler(sources):
                 elif url.path == '/api/depth':
                     from .depth_console import data
                     self.respond(200, data())
+                elif url.path == '/api/depth-game':
+                    from .depth_console import game
+                    self.respond(200, game(query['id'][0]))
                 elif url.path == '/api/catalog': self.respond(200, sources.catalog())
                 elif url.path == '/api/live': self.respond(200,live_instance().status())
                 elif url.path == '/api/learning': self.respond(200,{**continuation_data(),'process_observation':training_observation(continuation=True)} if continuation_data().get('plan') else {**width8_data(),'process_observation':training_observation()})
