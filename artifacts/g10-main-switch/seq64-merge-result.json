@@ -11,7 +11,7 @@
   "old_rows_unchanged": 27,
   "services": "ActiveState=active\nMainPID=3840137\nWorkingDirectory=/home/eletim/blokus-gen4-frozen\n\nActiveState=active\nMainPID=3840133\nWorkingDirectory=/home/eletim/blokus-console\n",
   "web_default": "gen4",
-  "live_default_restored": false,
+  "live_default_restored": true,
   "live_latest": "g20",
   "merged_manifest_verification": {
     "id": "g10-frozen",
@@ -24,5 +24,7 @@
     "max_depth": 6,
     "komi_second": 4,
     "unit": "komi-adjusted mover points"
-  }
+  },
+  "initial_registry_cache_note": "First read still had previous main field while the restored scanner refreshed it; final read below confirms restoration.",
+  "final_registry_main": null
 }
