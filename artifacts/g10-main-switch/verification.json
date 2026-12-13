@@ -1,0 +1,137 @@
+{
+  "inference": {
+    "depth": 4,
+    "nodes": 1852,
+    "nn_policy_calls": 377,
+    "nn_value_calls": 1462,
+    "cache_hits": 13,
+    "cutoffs": 202,
+    "stages": [
+      2,
+      4
+    ],
+    "fallback": false,
+    "forced_pass": false,
+    "root_moves": [
+      [
+        20,
+        0,
+        3,
+        2
+      ],
+      [
+        20,
+        0,
+        3,
+        3
+      ],
+      [
+        20,
+        0,
+        2,
+        3
+      ],
+      [
+        18,
+        2,
+        4,
+        2
+      ],
+      [
+        19,
+        2,
+        4,
+        2
+      ],
+      [
+        19,
+        3,
+        3,
+        3
+      ],
+      [
+        20,
+        0,
+        3,
+        4
+      ],
+      [
+        17,
+        2,
+        4,
+        2
+      ]
+    ],
+    "root_width": 8,
+    "internal_width": 8,
+    "root_scores": [
+      -2.3643078804016113,
+      -1.7845039367675781,
+      -1.9952170848846436,
+      -3.0219528675079346,
+      -3.4459941387176514,
+      -2.0485501289367676,
+      0.39251708984375,
+      -1.5340547561645508
+    ],
+    "selected_move": [
+      20,
+      0,
+      3,
+      4
+    ],
+    "elapsed_ms": 500.30062487348914
+  },
+  "models": [
+    {
+      "seed": 1751401,
+      "initial_point_prediction": 15.300125122070312
+    },
+    {
+      "seed": 1751402,
+      "initial_point_prediction": 12.252851486206055
+    },
+    {
+      "seed": 1751403,
+      "initial_point_prediction": 12.379964828491211
+    }
+  ],
+  "replay": [
+    {
+      "id": "2iTN-saovRY4-9itpI0kFpFwNy9EK32W",
+      "valid": true,
+      "status": "finished",
+      "plies": 38,
+      "scores": [
+        -45,
+        -9
+      ]
+    },
+    {
+      "id": "IwvXZbY2ISNA13CxIpGNaLSNd5G3G7R6",
+      "valid": true,
+      "status": "finished",
+      "plies": 43,
+      "scores": [
+        20,
+        -68
+      ]
+    }
+  ],
+  "legacy_restore": {
+    "id": "i4N1RbVCe9q6BxP70vmQtFBgi5qG3qNn",
+    "mode": "policy",
+    "komi": 0,
+    "record_unchanged": true
+  },
+  "legacy_files": {
+    "blokus/engine.py": "b7ee646d45cfeba355f60b37ec927accde4ad859b91567c4b0b8db3715a8827b",
+    "blokus/gen4.py": "4b2f753792d1f206364e41c8ff4c98b2d508b9817d398617ce03681bde3ebac6",
+    "blokus/ppo_policy.py": "aa507b1595586263d6a25a9469951a09b22a0f26cdcfe520f1ff8d58a6fd9084",
+    "blokus/ppo_search.py": "556bd8efe0c21d6d990ef53842f22bde2542dbed56d724b78fcd0949a0afdf4e",
+    "blokus/ppo_search_deeper.py": "aba11390a8da75a94203bd40e9bd58667e3d2abdfc1f94d8a1908c3423808f31",
+    "models/gen4/value-1751401.pt": "1658d365175e4eae3a7bf5a710ac86dbcbc94ceab4770940e37c9d31c4935d7d",
+    "models/gen4/manifest.json": "d93c00bccc195849880a0a104ce1d04bbc07f4100f2b92116b759a6cd9a9206a",
+    "artifacts/ppo-gen3/seed-1751401.pt": "5e5d66569a8690d711a4f5d04a627cb70130e055d18000a1b9ee3fd3a5cecdb7"
+  }
+}

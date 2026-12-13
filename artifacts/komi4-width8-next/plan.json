@@ -1,0 +1,63 @@
+{
+  "created_at": 1796168446.5419838,
+  "komi": 4,
+  "generations": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "baseline_generation": 10,
+  "additional_unique_train_target": 33000,
+  "cumulative_unique_train_target": 99000,
+  "generated_train_slots": 36300,
+  "train_target_per_generation": 3300,
+  "spare_slots": "330 per generation bounded reserve for duplicates/exclusions, never counted as teachers unless retained; unneeded slots not generated",
+  "model_seeds": [
+    1751401,
+    1751402,
+    1751403
+  ],
+  "workers": 8,
+  "max_wall_seconds": 86400,
+  "max_epochs": 50,
+  "min_epochs": 8,
+  "patience": 6,
+  "batch_size": 512,
+  "learning_rate": 0.0003,
+  "checkpoint_selection": "new prediction validation MAE minimum, parent retention allowed; max50/min8/patience6",
+  "selection": "single generation with largest mean point rate over dedicated selection64 groups x3seed x2seats x2opponents; ties earlier generation including g10. Benchmark not used. Never reselect on final.",
+  "benchmark": "same128 starts x3seed x2seats x2opponents=1536/generation10..20; repeated progress benchmark; 12 standard-start diagnostic games separately each generation",
+  "opening": "frozen seed1751401 policy; 25% uniform legal and75% policy-top16-uniform,8/10/12 plies. Training10% standard initial,90% prefixes. Shared standard states excluded from teacher features, not independent samples.",
+  "final": "selected and frozen baseline each on same new fixed128 groups1536 games +12 standard-start diagnostic games (3096 total after selection);  candidate/prior width8,gen4 width4,all500ms depth6",
+  "training": "50% width8 current selfplay,25% older generation(max10,g-2),25% frozen g10. generation200ms depth4. 15% random root choice first16 plies,3% later. Current new data50%loss mass,old66k25%,earlier new25%; first generation old66k50%. Equal per-game base mass.",
+  "tasks_sha256": "8e9e19dbd0d53a92bf2e034776e6088cc6ff320a334fc0cfad75ea398ff7af2a",
+  "baseline_models": {
+    "1751401": "87901e2564006ca70548006f628426afda11f134be4a38d0369961cd61207d7b",
+    "1751402": "6fcd1b0c8419d75e04e0ce8e00790b25a778c7fec57031d0f9f47b6e5d4adfcf",
+    "1751403": "66e2abde088fd584db9da46d07a223b689ed2489f6ab2f228068ec2aff1dff28"
+  },
+  "source_models": {
+    "1751401": {
+      "checkpoint": "artifacts/komi4-width8/models/g10-1751401.pt",
+      "sha256": "87901e2564006ca70548006f628426afda11f134be4a38d0369961cd61207d7b"
+    },
+    "1751402": {
+      "checkpoint": "artifacts/komi4-width8/models/g10-1751402.pt",
+      "sha256": "6fcd1b0c8419d75e04e0ce8e00790b25a778c7fec57031d0f9f47b6e5d4adfcf"
+    },
+    "1751403": {
+      "checkpoint": "artifacts/komi4-width8/models/g10-1751403.pt",
+      "sha256": "66e2abde088fd584db9da46d07a223b689ed2489f6ab2f228068ec2aff1dff28"
+    }
+  },
+  "forecast": "10-16h initial estimate; hard24h local limit",
+  "timing": "training seconds are epoch training+validation wall, not GPU utilization; generation/evaluation/archive/audit separated",
+  "stop": "24h/resources/nonfinite/unexpected leakage/insufficient unique data; retain all checkpoints, no success-driven retries"
+}

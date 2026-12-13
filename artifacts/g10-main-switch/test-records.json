@@ -1,0 +1,1164 @@
+[
+  {
+    "schema_version": 1,
+    "id": "2iTN-saovRY4-9itpI0kFpFwNy9EK32W",
+    "started_at": "2026-12-13T03:05:46.428112+00:00",
+    "updated_at": "2026-12-13T03:05:53.161432+00:00",
+    "kind": "test",
+    "rules": {
+      "name": "Blokus Duo",
+      "board": [
+        14,
+        14
+      ],
+      "starts": [
+        [
+          4,
+          4
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "coordinates": "zero-based",
+      "all_placed_bonus": 15,
+      "last_monomino_bonus": 20,
+      "komi_second": 4
+    },
+    "human_seat": 0,
+    "mode": "g10-frozen",
+    "model_seed": 1751401,
+    "generation": "g10-frozen",
+    "model_sha256": "87901e2564006ca70548006f628426afda11f134be4a38d0369961cd61207d7b",
+    "model_components": null,
+    "code_version": "ae57c4ff75c31023de0efdf559438b1b59925127",
+    "budget_ms": 500,
+    "revision": 38,
+    "moves": [
+      {
+        "ply": 1,
+        "turn": 0,
+        "move": [
+          0,
+          0,
+          4,
+          4
+        ],
+        "actor": "human",
+        "stats": null
+      },
+      {
+        "ply": 2,
+        "turn": 1,
+        "move": [
+          20,
+          0,
+          9,
+          8
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 500.0864020548761
+        }
+      },
+      {
+        "ply": 3,
+        "turn": 0,
+        "move": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "actor": "human",
+        "stats": null
+      },
+      {
+        "ply": 4,
+        "turn": 1,
+        "move": [
+          17,
+          4,
+          11,
+          6
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 500.18606102094054
+        }
+      },
+      {
+        "ply": 5,
+        "turn": 0,
+        "move": [
+          2,
+          0,
+          2,
+          4
+        ],
+        "actor": "human",
+        "stats": null
+      },
+      {
+        "ply": 6,
+        "turn": 1,
+        "move": [
+          11,
+          7,
+          12,
+          2
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 500.17777225002646
+        }
+      },
+      {
+        "ply": 7,
+        "turn": 0,
+        "move": [
+          3,
+          0,
+          0,
+          3
+        ],
+        "actor": "human",
+        "stats": null
+      },
+      {
+        "ply": 8,
+        "turn": 1,
+        "move": [
+          19,
+          2,
+          6,
+          10
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 500.12420071288943
+        }
+      },
+      {
+        "ply": 9,
+        "turn": 0,
+        "move": [
+          4,
+          0,
+          1,
+          7
+        ],
+        "actor": "human",
+        "stats": null
+      },
+      {
+        "ply": 10,
+        "turn": 1,
+        "move": [
+          12,
+          4,
+          3,
+          12
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 500.0655213370919
+        }
+      },
+      {
+        "ply": 11,
+        "turn": 0,
+        "move": [
+          5,
+          0,
+          2,
+          11
+        ],
+        "actor": "human",
+        "stats": null
+      },
+      {
+        "ply": 12,
+        "turn": 1,
+        "move": [
+          16,
+          0,
+          4,
+          7
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 500.02599228173494
+        }
+      },
+      {
+        "ply": 13,
+        "turn": 0,
+        "move": [
+          6,
+          0,
+          5,
+          1
+        ],
+        "actor": "human",
+        "stats": null
+      },
+      {
+        "ply": 14,
+        "turn": 1,
+        "move": [
+          15,
+          2,
+          3,
+          4
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 500.1172819174826
+        }
+      },
+      {
+        "ply": 15,
+        "turn": 0,
+        "move": [
+          7,
+          0,
+          1,
+          0
+        ],
+        "actor": "human",
+        "stats": null
+      },
+      {
+        "ply": 16,
+        "turn": 1,
+        "move": [
+          8,
+          3,
+          6,
+          2
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 500.0307923182845
+        }
+      },
+      {
+        "ply": 17,
+        "turn": 0,
+        "move": [
+          8,
+          0,
+          6,
+          4
+        ],
+        "actor": "human",
+        "stats": null
+      },
+      {
+        "ply": 18,
+        "turn": 1,
+        "move": [
+          10,
+          5,
+          6,
+          0
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 539.6028943359852
+        }
+      },
+      {
+        "ply": 19,
+        "turn": 0,
+        "move": [
+          10,
+          1,
+          6,
+          7
+        ],
+        "actor": "human",
+        "stats": null
+      },
+      {
+        "ply": 20,
+        "turn": 1,
+        "move": [
+          18,
+          2,
+          9,
+          5
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 500.24483213201165
+        }
+      },
+      {
+        "ply": 21,
+        "turn": 0,
+        "move": [
+          11,
+          2,
+          8,
+          4
+        ],
+        "actor": "human",
+        "stats": null
+      },
+      {
+        "ply": 22,
+        "turn": 1,
+        "move": [
+          9,
+          1,
+          7,
+          13
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 500.081620644778
+        }
+      },
+      {
+        "ply": 23,
+        "turn": 0,
+        "move": [
+          12,
+          2,
+          11,
+          1
+        ],
+        "actor": "human",
+        "stats": null
+      },
+      {
+        "ply": 24,
+        "turn": 1,
+        "move": [
+          4,
+          0,
+          4,
+          0
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 189.7559780627489
+        }
+      },
+      {
+        "ply": 25,
+        "turn": 0,
+        "move": null,
+        "actor": "human",
+        "stats": {
+          "forced_pass": true,
+          "elapsed_ms": 0
+        }
+      },
+      {
+        "ply": 26,
+        "turn": 1,
+        "move": [
+          6,
+          0,
+          7,
+          7
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 205.60816768556833
+        }
+      },
+      {
+        "ply": 27,
+        "turn": 0,
+        "move": null,
+        "actor": "human",
+        "stats": {
+          "forced_pass": true,
+          "elapsed_ms": 0
+        }
+      },
+      {
+        "ply": 28,
+        "turn": 1,
+        "move": [
+          5,
+          1,
+          2,
+          8
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 175.26734387502074
+        }
+      },
+      {
+        "ply": 29,
+        "turn": 0,
+        "move": null,
+        "actor": "human",
+        "stats": {
+          "forced_pass": true,
+          "elapsed_ms": 0
+        }
+      },
+      {
+        "ply": 30,
+        "turn": 1,
+        "move": [
+          13,
+          3,
+          0,
+          11
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 201.50690525770187
+        }
+      },
+      {
+        "ply": 31,
+        "turn": 0,
+        "move": null,
+        "actor": "human",
+        "stats": {
+          "forced_pass": true,
+          "elapsed_ms": 0
+        }
+      },
+      {
+        "ply": 32,
+        "turn": 1,
+        "move": [
+          2,
+          1,
+          9,
+          3
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 75.17081312835217
+        }
+      },
+      {
+        "ply": 33,
+        "turn": 0,
+        "move": null,
+        "actor": "human",
+        "stats": {
+          "forced_pass": true,
+          "elapsed_ms": 0
+        }
+      },
+      {
+        "ply": 34,
+        "turn": 1,
+        "move": [
+          0,
+          0,
+          8,
+          5
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 23.42111198231578
+        }
+      },
+      {
+        "ply": 35,
+        "turn": 0,
+        "move": null,
+        "actor": "human",
+        "stats": {
+          "forced_pass": true,
+          "elapsed_ms": 0
+        }
+      },
+      {
+        "ply": 36,
+        "turn": 1,
+        "move": [
+          14,
+          2,
+          11,
+          11
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 6.621051114052534
+        }
+      },
+      {
+        "ply": 37,
+        "turn": 0,
+        "move": null,
+        "actor": "human",
+        "stats": {
+          "forced_pass": true,
+          "elapsed_ms": 0
+        }
+      },
+      {
+        "ply": 38,
+        "turn": 1,
+        "move": null,
+        "actor": "ai",
+        "stats": {
+          "forced_pass": true,
+          "elapsed_ms": 0
+        }
+      }
+    ],
+    "status": "finished",
+    "scores": [
+      -45,
+      -9
+    ],
+    "adjusted_scores": [
+      -45,
+      -5
+    ],
+    "frozen_model": {
+      "id": "g10-frozen",
+      "generation": 10,
+      "name": "メイン g10 frozen",
+      "seed": 1751401,
+      "sha256": "87901e2564006ca70548006f628426afda11f134be4a38d0369961cd61207d7b",
+      "policy_sha256": "5e5d66569a8690d711a4f5d04a627cb70130e055d18000a1b9ee3fd3a5cecdb7",
+      "manifest_sha256": "12a23891c43adbf339952abcfce6753d31e9f37aa237b9980e9440d7d9a241eb",
+      "path": "/home/eletim/blokus-console/models/g10-frozen/margin-1751401.pt",
+      "width": 8,
+      "komi": 4,
+      "unit": "points"
+    },
+    "winner": 1,
+    "result": "ai_win",
+    "state": {
+      "boards": [
+        5238524281686617227085543408878819547034553550028824,
+        89817438759231714116284173073004501964836928627012953712640
+      ],
+      "remaining": [
+        2089472,
+        138
+      ],
+      "last": [
+        12,
+        14
+      ],
+      "turn": 0,
+      "passes": 2
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "IwvXZbY2ISNA13CxIpGNaLSNd5G3G7R6",
+    "started_at": "2026-12-13T03:05:53.169898+00:00",
+    "updated_at": "2026-12-13T03:05:59.311938+00:00",
+    "kind": "test",
+    "rules": {
+      "name": "Blokus Duo",
+      "board": [
+        14,
+        14
+      ],
+      "starts": [
+        [
+          4,
+          4
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "coordinates": "zero-based",
+      "all_placed_bonus": 15,
+      "last_monomino_bonus": 20,
+      "komi_second": 4
+    },
+    "human_seat": 1,
+    "mode": "g10-frozen",
+    "model_seed": 1751401,
+    "generation": "g10-frozen",
+    "model_sha256": "87901e2564006ca70548006f628426afda11f134be4a38d0369961cd61207d7b",
+    "model_components": null,
+    "code_version": "ae57c4ff75c31023de0efdf559438b1b59925127",
+    "budget_ms": 500,
+    "revision": 43,
+    "moves": [
+      {
+        "ply": 1,
+        "turn": 0,
+        "move": [
+          20,
+          0,
+          3,
+          4
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 500.17586117610335
+        }
+      },
+      {
+        "ply": 2,
+        "turn": 1,
+        "move": [
+          0,
+          0,
+          9,
+          9
+        ],
+        "actor": "human",
+        "stats": null
+      },
+      {
+        "ply": 3,
+        "turn": 0,
+        "move": [
+          17,
+          3,
+          5,
+          2
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 500.0080708414316
+        }
+      },
+      {
+        "ply": 4,
+        "turn": 1,
+        "move": [
+          1,
+          0,
+          8,
+          7
+        ],
+        "actor": "human",
+        "stats": null
+      },
+      {
+        "ply": 5,
+        "turn": 0,
+        "move": [
+          16,
+          5,
+          5,
+          6
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 500.06597209721804
+        }
+      },
+      {
+        "ply": 6,
+        "turn": 1,
+        "move": [
+          2,
+          0,
+          7,
+          9
+        ],
+        "actor": "human",
+        "stats": null
+      },
+      {
+        "ply": 7,
+        "turn": 0,
+        "move": [
+          10,
+          4,
+          9,
+          7
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 500.1798220910132
+        }
+      },
+      {
+        "ply": 8,
+        "turn": 1,
+        "move": [
+          3,
+          0,
+          5,
+          8
+        ],
+        "actor": "human",
+        "stats": null
+      },
+      {
+        "ply": 9,
+        "turn": 0,
+        "move": [
+          15,
+          2,
+          7,
+          11
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 500.08569099009037
+        }
+      },
+      {
+        "ply": 10,
+        "turn": 1,
+        "move": [
+          4,
+          0,
+          4,
+          10
+        ],
+        "actor": "human",
+        "stats": null
+      },
+      {
+        "ply": 11,
+        "turn": 0,
+        "move": [
+          19,
+          0,
+          9,
+          4
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 500.10711094364524
+        }
+      },
+      {
+        "ply": 12,
+        "turn": 1,
+        "move": [
+          5,
+          0,
+          2,
+          9
+        ],
+        "actor": "human",
+        "stats": null
+      },
+      {
+        "ply": 13,
+        "turn": 0,
+        "move": [
+          18,
+          3,
+          0,
+          6
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 500.071972142905
+        }
+      },
+      {
+        "ply": 14,
+        "turn": 1,
+        "move": [
+          6,
+          0,
+          0,
+          11
+        ],
+        "actor": "human",
+        "stats": null
+      },
+      {
+        "ply": 15,
+        "turn": 0,
+        "move": [
+          11,
+          2,
+          7,
+          0
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 247.1464672125876
+        }
+      },
+      {
+        "ply": 16,
+        "turn": 1,
+        "move": null,
+        "actor": "human",
+        "stats": {
+          "forced_pass": true,
+          "elapsed_ms": 0
+        }
+      },
+      {
+        "ply": 17,
+        "turn": 0,
+        "move": [
+          12,
+          1,
+          12,
+          7
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 304.0489130653441
+        }
+      },
+      {
+        "ply": 18,
+        "turn": 1,
+        "move": null,
+        "actor": "human",
+        "stats": {
+          "forced_pass": true,
+          "elapsed_ms": 0
+        }
+      },
+      {
+        "ply": 19,
+        "turn": 0,
+        "move": [
+          4,
+          0,
+          13,
+          3
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 206.21803030371666
+        }
+      },
+      {
+        "ply": 20,
+        "turn": 1,
+        "move": null,
+        "actor": "human",
+        "stats": {
+          "forced_pass": true,
+          "elapsed_ms": 0
+        }
+      },
+      {
+        "ply": 21,
+        "turn": 0,
+        "move": [
+          14,
+          2,
+          11,
+          11
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 221.17985598742962
+        }
+      },
+      {
+        "ply": 22,
+        "turn": 1,
+        "move": null,
+        "actor": "human",
+        "stats": {
+          "forced_pass": true,
+          "elapsed_ms": 0
+        }
+      },
+      {
+        "ply": 23,
+        "turn": 0,
+        "move": [
+          9,
+          0,
+          0,
+          2
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 195.49476727843285
+        }
+      },
+      {
+        "ply": 24,
+        "turn": 1,
+        "move": null,
+        "actor": "human",
+        "stats": {
+          "forced_pass": true,
+          "elapsed_ms": 0
+        }
+      },
+      {
+        "ply": 25,
+        "turn": 0,
+        "move": [
+          13,
+          0,
+          5,
+          11
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 192.13643483817577
+        }
+      },
+      {
+        "ply": 26,
+        "turn": 1,
+        "move": null,
+        "actor": "human",
+        "stats": {
+          "forced_pass": true,
+          "elapsed_ms": 0
+        }
+      },
+      {
+        "ply": 27,
+        "turn": 0,
+        "move": [
+          3,
+          2,
+          3,
+          8
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 198.11664521694183
+        }
+      },
+      {
+        "ply": 28,
+        "turn": 1,
+        "move": null,
+        "actor": "human",
+        "stats": {
+          "forced_pass": true,
+          "elapsed_ms": 0
+        }
+      },
+      {
+        "ply": 29,
+        "turn": 0,
+        "move": [
+          5,
+          7,
+          2,
+          10
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 201.92377595230937
+        }
+      },
+      {
+        "ply": 30,
+        "turn": 1,
+        "move": null,
+        "actor": "human",
+        "stats": {
+          "forced_pass": true,
+          "elapsed_ms": 0
+        }
+      },
+      {
+        "ply": 31,
+        "turn": 0,
+        "move": [
+          6,
+          1,
+          0,
+          0
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 199.19239776208997
+        }
+      },
+      {
+        "ply": 32,
+        "turn": 1,
+        "move": null,
+        "actor": "human",
+        "stats": {
+          "forced_pass": true,
+          "elapsed_ms": 0
+        }
+      },
+      {
+        "ply": 33,
+        "turn": 0,
+        "move": [
+          8,
+          3,
+          11,
+          0
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 220.0981928035617
+        }
+      },
+      {
+        "ply": 34,
+        "turn": 1,
+        "move": null,
+        "actor": "human",
+        "stats": {
+          "forced_pass": true,
+          "elapsed_ms": 0
+        }
+      },
+      {
+        "ply": 35,
+        "turn": 0,
+        "move": [
+          2,
+          0,
+          2,
+          2
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 160.69162776693702
+        }
+      },
+      {
+        "ply": 36,
+        "turn": 1,
+        "move": null,
+        "actor": "human",
+        "stats": {
+          "forced_pass": true,
+          "elapsed_ms": 0
+        }
+      },
+      {
+        "ply": 37,
+        "turn": 0,
+        "move": [
+          7,
+          0,
+          4,
+          0
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 59.841285925358534
+        }
+      },
+      {
+        "ply": 38,
+        "turn": 1,
+        "move": null,
+        "actor": "human",
+        "stats": {
+          "forced_pass": true,
+          "elapsed_ms": 0
+        }
+      },
+      {
+        "ply": 39,
+        "turn": 0,
+        "move": [
+          1,
+          1,
+          9,
+          2
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 25.63198981806636
+        }
+      },
+      {
+        "ply": 40,
+        "turn": 1,
+        "move": null,
+        "actor": "human",
+        "stats": {
+          "forced_pass": true,
+          "elapsed_ms": 0
+        }
+      },
+      {
+        "ply": 41,
+        "turn": 0,
+        "move": [
+          0,
+          0,
+          8,
+          3
+        ],
+        "actor": "ai",
+        "stats": {
+          "elapsed_ms": 4.019562620669603
+        }
+      },
+      {
+        "ply": 42,
+        "turn": 1,
+        "move": null,
+        "actor": "human",
+        "stats": {
+          "forced_pass": true,
+          "elapsed_ms": 0
+        }
+      },
+      {
+        "ply": 43,
+        "turn": 0,
+        "move": null,
+        "actor": "ai",
+        "stats": {
+          "forced_pass": true,
+          "elapsed_ms": 0
+        }
+      }
+    ],
+    "status": "finished",
+    "scores": [
+      20,
+      -68
+    ],
+    "adjusted_scores": [
+      20,
+      -64
+    ],
+    "frozen_model": {
+      "id": "g10-frozen",
+      "generation": 10,
+      "name": "メイン g10 frozen",
+      "seed": 1751401,
+      "sha256": "87901e2564006ca70548006f628426afda11f134be4a38d0369961cd61207d7b",
+      "policy_sha256": "5e5d66569a8690d711a4f5d04a627cb70130e055d18000a1b9ee3fd3a5cecdb7",
+      "manifest_sha256": "12a23891c43adbf339952abcfce6753d31e9f37aa237b9980e9440d7d9a241eb",
+      "path": "/home/eletim/blokus-console/models/g10-frozen/margin-1751401.pt",
+      "width": 8,
+      "komi": 4,
+      "unit": "points"
+    },
+    "winner": 0,
+    "result": "ai_win",
+    "state": {
+      "boards": [
+        93330081091344591973414092486826248957983150676106218094973,
+        43558137943693691169573162332158827706368
+      ],
+      "remaining": [
+        0,
+        2097024
+      ],
+      "last": [
+        0,
+        6
+      ],
+      "turn": 1,
+      "passes": 2
+    }
+  }
+]

@@ -1,0 +1,67 @@
+{
+  "created_at": 1797109078.853069,
+  "hard_stop_utc": "2026-12-13T20:50:00Z",
+  "conditions": [
+    {
+      "id": "legacy500",
+      "ms": 500,
+      "cap": 6
+    },
+    {
+      "id": "time500",
+      "ms": 500,
+      "cap": 48
+    },
+    {
+      "id": "time2000",
+      "ms": 2000,
+      "cap": 48
+    },
+    {
+      "id": "time5000",
+      "ms": 5000,
+      "cap": 48
+    }
+  ],
+  "seeds": [
+    1751401,
+    1751402,
+    1751403
+  ],
+  "width": 8,
+  "komi": 4,
+  "groups": 128,
+  "seats": [
+    0,
+    1
+  ],
+  "opponents": [
+    {
+      "id": "gen4",
+      "ms": 500,
+      "width": 4,
+      "cap": 6
+    },
+    {
+      "id": "g10",
+      "ms": 500,
+      "width": 8,
+      "cap": 6
+    }
+  ],
+  "games_per_condition_opponent": 768,
+  "main_games": 6144,
+  "standard_diagnostic_games": 48,
+  "forecast_hours": [
+    10,
+    16
+  ],
+  "selection": "none; all conditions reported; do not change sample size based on outcomes",
+  "prefix": "new frozen common128 groups, audit against previous teacher/evaluation keys before game execution",
+  "scope": "additional compute time comparison, not equal compute superiority; no training",
+  "models": {
+    "1751401": "87901e2564006ca70548006f628426afda11f134be4a38d0369961cd61207d7b",
+    "1751402": "6fcd1b0c8419d75e04e0ce8e00790b25a778c7fec57031d0f9f47b6e5d4adfcf",
+    "1751403": "66e2abde088fd584db9da46d07a223b689ed2489f6ab2f228068ec2aff1dff28"
+  }
+}

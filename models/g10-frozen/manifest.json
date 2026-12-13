@@ -1,0 +1,156 @@
+{
+  "id": "g10-frozen",
+  "generation": 10,
+  "latest_training_generation": 20,
+  "representative_seed": 1751401,
+  "seed_reason": "Existing Viewer representative seed 1751401; no performance-based seed selection",
+  "models": {
+    "1751401": {
+      "margin": "margin-1751401.pt",
+      "sha256": "87901e2564006ca70548006f628426afda11f134be4a38d0369961cd61207d7b",
+      "policy": "policy-1751401.pt",
+      "policy_sha256": "5e5d66569a8690d711a4f5d04a627cb70130e055d18000a1b9ee3fd3a5cecdb7"
+    },
+    "1751402": {
+      "margin": "margin-1751402.pt",
+      "sha256": "6fcd1b0c8419d75e04e0ce8e00790b25a778c7fec57031d0f9f47b6e5d4adfcf",
+      "policy": "policy-1751402.pt",
+      "policy_sha256": "07988be520e729f8da64f5ef884b3b9515ad19ce0b02ee5e4338b3e60a688c44"
+    },
+    "1751403": {
+      "margin": "margin-1751403.pt",
+      "sha256": "66e2abde088fd584db9da46d07a223b689ed2489f6ab2f228068ec2aff1dff28",
+      "policy": "policy-1751403.pt",
+      "policy_sha256": "d8f49048eca64a6d7954b97f9cd657dce2696c7030b1bada9a13f8e312a8df9a"
+    }
+  },
+  "runtime_files": {
+    "blokus/ppo_native.py": "8a132853a44ebb596118bd74268293ea23a346f3eb6b9f616bca46649f009b60",
+    "blokus/ppo_value_leaf.py": "030cea7a3d2abeb05f3fdd4d3d4a1f53b36bd3203485e572ae3a36d136f9bc45",
+    "blokus/ppo_policy.py": "aa507b1595586263d6a25a9469951a09b22a0f26cdcfe520f1ff8d58a6fd9084",
+    "blokus/value_search.py": "2f0d021f702d8776ae676a23e45d1f108f02b0afee0bdce4c346db8d208719ac",
+    "blokus/research.py": "ebb9f20786882e6b408cb5655b5500ac0488992300e20e3689968b9d8dee85dc",
+    "blokus/placement_value.py": "2ffd362929658034a52350b945d1daf27d9a33260ecd16ef788379d3625ede00",
+    "blokus/value_inputs.py": "a4445acb488dc29f123f35478f7ae527885c4d6b976fe674e236e7656ad18692",
+    "blokus/margin_network.py": "029f56d122053ac5b2f5af6404d98f0324f616a55e199c51736aa0e78b5f6683",
+    "blokus/choice_search.py": "c6692c78c74328c07a468fa17e2f6e45779b0651d02604a59dc8b8a6f0c4700d",
+    "blokus/placement_geometry.py": "dd648b24f52e40acfb5c7e23e9fc79d0647681d598c655355d6346c0e3dae09a",
+    "blokus/engine.py": "b7ee646d45cfeba355f60b37ec927accde4ad859b91567c4b0b8db3715a8827b",
+    "blokus/ai.py": "18e36d1163a8918845897acb9bf61a62e022523f49a3fd4a998141a861a623f2",
+    "blokus/ppo_native.c": "fa8b7ae882360f8eab19bb390339d5505e7bc32de45106ae13b9fb2fc8c0beba",
+    ".native/ppo/backend.so": "18d868e26c4be25ed2def2d9b0b523d940bc65251056b342f1a8c0c58858e06d",
+    ".native/ppo/build.json": "9b430bfed260da5d191a2bda086e3b6664074d5f0c637a93acb7e64815db78b8",
+    "requirements.lock.txt": "fb135936a7b325cf35cdae12a63d185222f42302ee0c45e2fa507e8ab50afcd9",
+    "blokus/g10_frozen.py": "0fcd0fb4911927c67f3a1e7bed2b18d9f9efd2fdc79b402b27c8b0285473d15d"
+  },
+  "dependencies": {
+    "python": "3.12.14",
+    "torch": "2.7.1+cu128",
+    "numpy": "2.5.4",
+    "freeze_sha256": "2e69a1474ddf682b6abe204a6dbd928ad5ba9364b86d128f6a06778684e20be1"
+  },
+  "inference": {
+    "backend": "native",
+    "unit": "mover terminal point margin",
+    "features": "value_inputs.encode first4 board channels; 49 state features + mover sign; 252 mobility features",
+    "normalization": "current score /89; residual output *32; KOMI4 applied in margin_network",
+    "policy": "frozen gen3 all-legal policy; ChoiceSearch top8 plus fallback",
+    "komi_second": 4,
+    "width": 8,
+    "max_depth": 6,
+    "default_budget_ms": 500,
+    "allowed_web_budget_ms": [
+      100,
+      500,
+      2000
+    ],
+    "live_budget_ms": 500
+  },
+  "source_commit": "ae57c4ff75c31023de0efdf559438b1b59925127",
+  "selection": {
+    "generation": 10,
+    "models": {
+      "1751401": {
+        "checkpoint": "artifacts/komi4-width8-next/models/g10-1751401.pt",
+        "sha256": "87901e2564006ca70548006f628426afda11f134be4a38d0369961cd61207d7b"
+      },
+      "1751402": {
+        "checkpoint": "artifacts/komi4-width8-next/models/g10-1751402.pt",
+        "sha256": "6fcd1b0c8419d75e04e0ce8e00790b25a778c7fec57031d0f9f47b6e5d4adfcf"
+      },
+      "1751403": {
+        "checkpoint": "artifacts/komi4-width8-next/models/g10-1751403.pt",
+        "sha256": "66e2abde088fd584db9da46d07a223b689ed2489f6ab2f228068ec2aff1dff28"
+      }
+    },
+    "scores": [
+      {
+        "generation": 10,
+        "point_rate": 0.5638020833333334,
+        "games": 768,
+        "groups": 64
+      },
+      {
+        "generation": 11,
+        "point_rate": 0.5442708333333334,
+        "games": 768,
+        "groups": 64
+      },
+      {
+        "generation": 12,
+        "point_rate": 0.5592447916666666,
+        "games": 768,
+        "groups": 64
+      },
+      {
+        "generation": 13,
+        "point_rate": 0.5520833333333334,
+        "games": 768,
+        "groups": 64
+      },
+      {
+        "generation": 14,
+        "point_rate": 0.5403645833333334,
+        "games": 768,
+        "groups": 64
+      },
+      {
+        "generation": 15,
+        "point_rate": 0.560546875,
+        "games": 768,
+        "groups": 64
+      },
+      {
+        "generation": 16,
+        "point_rate": 0.5514322916666666,
+        "games": 768,
+        "groups": 64
+      },
+      {
+        "generation": 17,
+        "point_rate": 0.5286458333333334,
+        "games": 768,
+        "groups": 64
+      },
+      {
+        "generation": 18,
+        "point_rate": 0.5540364583333334,
+        "games": 768,
+        "groups": 64
+      },
+      {
+        "generation": 19,
+        "point_rate": 0.55859375,
+        "games": 768,
+        "groups": 64
+      },
+      {
+        "generation": 20,
+        "point_rate": 0.5533854166666666,
+        "games": 768,
+        "groups": 64
+      }
+    ],
+    "criterion": "single generation with largest mean point rate over dedicated selection64 groups x3seed x2seats x2opponents; ties earlier generation including g10. Benchmark not used. Never reselect on final."
+  }
+}

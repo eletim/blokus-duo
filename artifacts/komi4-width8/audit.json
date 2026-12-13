@@ -1,0 +1,665 @@
+{
+  "at": 1796168173.8762662,
+  "success": true,
+  "games": 62856,
+  "counts": {
+    "benchmark": 16896,
+    "benchmark-standard": 132,
+    "final-baseline": 1536,
+    "final": 1536,
+    "selection": 8448,
+    "standard-baseline": 12,
+    "standard": 12,
+    "test": 512,
+    "train": 33260,
+    "validation": 512
+  },
+  "models": {
+    "g0-1751401.pt": "f4fce7a3e2888d8f5cbe71ba8e929fed788b818c1beb32c1b04089b1bda858e8",
+    "g0-1751402.pt": "d032463320958bdceb292b6e07fd954d23841c41a0fc1caba38459374583d131",
+    "g0-1751403.pt": "487a7458689574fde906c534dd1c1c30b2bf84c42475f1c059614686eb3bd739",
+    "g1-1751401-last.pt": "dd6a697910eacf0dfb7fad500a4f70bccafb5c54661f2816118ada2693000376",
+    "g1-1751401.pt": "005f1985183e881a74c943db81dc2fdb071a50716d72d596fd158314c79037d7",
+    "g1-1751402-last.pt": "5f8a2c21a65af8380dc6ed0935c996444a5558ba7aa66eb9934e2f4a2ae430a6",
+    "g1-1751402.pt": "984b973419af200c273aaebf943917a6389ff7afe32ebc005fdfb4cbda35a055",
+    "g1-1751403-last.pt": "ce7e740b4a406f155956c434271d08c41dbce4daadde172c5966d13642d389a1",
+    "g1-1751403.pt": "b4719fc33dde2044ad80986b45eb89ba9630ba76b39da0fc7b85114b7dac3133",
+    "g10-1751401-last.pt": "9cd8a369b2080432d289b514380f5eba4c39b2326c76481f32b436c059a7338c",
+    "g10-1751401.pt": "87901e2564006ca70548006f628426afda11f134be4a38d0369961cd61207d7b",
+    "g10-1751402-last.pt": "c21b404b052b5d97d890af273819e446142bf7b55952dfdb7333c76c8e308cfc",
+    "g10-1751402.pt": "6fcd1b0c8419d75e04e0ce8e00790b25a778c7fec57031d0f9f47b6e5d4adfcf",
+    "g10-1751403-last.pt": "76c6c275615b5145ef4b1508a7a9fd35c360f331ca40017d139b3f52459f8e69",
+    "g10-1751403.pt": "66e2abde088fd584db9da46d07a223b689ed2489f6ab2f228068ec2aff1dff28",
+    "g2-1751401-last.pt": "ca79d15f7f37f33db17d2e14df959ba5ec8100c4a3a1a59ba6ab700720597f21",
+    "g2-1751401.pt": "529eb22f26d781b70db30230a0191528382e316dd2c12374fedeab053f525d4a",
+    "g2-1751402-last.pt": "eb9ef57ef3d7094742d02b42f039daacde9cab37d90f4673fcb1052f1ad313c1",
+    "g2-1751402.pt": "fce20ff144f06233c572103d891750af3b6b6aacc0e690fbfc5ee6a85f6a8458",
+    "g2-1751403-last.pt": "2c064ec2d2bd1ea9f6a2c8805986c79b4e20e1c26be64f70ec503276cf14627a",
+    "g2-1751403.pt": "696cc9df66b773e33ee74a2dced59574835e5a9c9ddb34c6fe907908d0e3edb7",
+    "g3-1751401-last.pt": "ba71ebe1d14fb860e7eeb62edd33a26728cea0f6afe1deffcf9db52b2b654e85",
+    "g3-1751401.pt": "bc01c23c85ab89809746f9fa16a600c32bceb42529239925fea546c9c39d6cae",
+    "g3-1751402-last.pt": "6ab567a52cee7908c49850c643fc622644c04168fd93bf13454560b3142ac228",
+    "g3-1751402.pt": "9d5b900b715c668b9d497e18e9f7132754fe0583a18c666f7e8aa94df9779218",
+    "g3-1751403-last.pt": "5737ecdd47c61e0ba1045c9d3179c3ab5be98b84c4bf01183f223d71399e92ca",
+    "g3-1751403.pt": "d4761d25c045beae5aafd3c96abb0b1a36eef62414e8ca78b294e189ae0b3c8e",
+    "g4-1751401-last.pt": "5fd4d4c218a93fc967488d50109edfde8f58c30b06292879589846214923e3e0",
+    "g4-1751401.pt": "ec6555131f086c1348162ef68605db775b5d4c700297db178c719d69e7a74de8",
+    "g4-1751402-last.pt": "1b5c54316ed7c05a855dbb20d6d8e496908adc683f524643a04d3ba534b1b7d5",
+    "g4-1751402.pt": "8babc18b098e547f08699d77f27f8bd3b5b0cd2057435c84156b78422ce2b94d",
+    "g4-1751403-last.pt": "114663ed7329337182699f47648795a92b62d09c44c328c8db85cbb4c49f9fe7",
+    "g4-1751403.pt": "e4c572a5089ea2c448dc51cec85110cf36f482f015ae57aa64873d9d08aef5b6",
+    "g5-1751401-last.pt": "a578eddec45c7f6d16c6b8f6b8892a397bedfa07765fdc5f83b8e1c6a7e53f61",
+    "g5-1751401.pt": "9c3c48a32ece20aa52cacd82314698fbd154a583d09c57169f789cfdad526388",
+    "g5-1751402-last.pt": "b836bf7f14f5ad378862b4ec13b11252b7b77b745aadcfe36a130dabd5b4cba5",
+    "g5-1751402.pt": "439cfa29eb66a21301547d0a86773ceaabe42221488a55f8e02b3a2159c3c547",
+    "g5-1751403-last.pt": "a72e49b842864a7581e56942330c338aa397c4dd17b61dafcd80225cdb3e4979",
+    "g5-1751403.pt": "0e0457a4762dcf52259d759a23d8e8f2093ed1823f4898a1b802de21abc8d05c",
+    "g6-1751401-last.pt": "fafd1d8317e1efbd72f88ca1315afe2293c9994217ac7b402600459755cbe1ab",
+    "g6-1751401.pt": "ccf58f66d4a31f75ae65e2eafee17a8653aa0709857c55b72d9d8859ea3d1af2",
+    "g6-1751402-last.pt": "431eac50f6d90f033a090cf4a2166034b95f96284b16e319779be7282b5f841e",
+    "g6-1751402.pt": "c5951eff810f419fcb9fbecbff730beb0c6c0fff927b6ca84d42076beb9f84b7",
+    "g6-1751403-last.pt": "33cf2a5f149017e4b69fce1454d7d52c433aa7aaf35e22330967f5225d80eac0",
+    "g6-1751403.pt": "a21ca5ed93a548dafaa2e832d761708d53cb668175d4100dc4c20d99cfcee202",
+    "g7-1751401-last.pt": "c1f9c7b8acba3b2e3c7eb07a1ad575a7797619ad1dc49f891234052bd23891c3",
+    "g7-1751401.pt": "72212c0fd43ec5246b02f506787596ff37b596c6f6407d6f8b4fbc786e37e47d",
+    "g7-1751402-last.pt": "d8661c4a9a031aaf746d75c54f81273965e7c52e4c00e722c616173090853abf",
+    "g7-1751402.pt": "b810c9799f6e6eaaf039dbd59bc9b9c4f3c1481ea45808eb06d6a227ad6f1e3e",
+    "g7-1751403-last.pt": "b9491d601d1f42f8982756f778bcdeeb37c5b2b3b82429098ff1baf8784e112b",
+    "g7-1751403.pt": "50490f8684022cbd72cf2284b7b40abcd16ebae0f717ba4cf52226fcb9b829dc",
+    "g8-1751401-last.pt": "6ab20d1d3a7e4d0044ebdd8a12a32212d9ccc4b420c0b7b58738fd389bda4ac5",
+    "g8-1751401.pt": "761a82a8c7870e02aa31c3087ee170f6bd5363d42360a0b53c51f4cff4d37614",
+    "g8-1751402-last.pt": "bced49d45178e3dbeb35323560be60f6c0371212b97fa113034c58811aa67060",
+    "g8-1751402.pt": "9ddfd8c59a063cb2eed603b9e6a96f2b0b9d270e4885534188ce9bcaa8cba0bc",
+    "g8-1751403-last.pt": "988c6d07c393bb13489827ce9fecd0241c8b70556cf3607a3d2b551cb6d88ea7",
+    "g8-1751403.pt": "d9d51e3bc0a76d3e544375b4847e9b0becb4a3278fe75d38e6ea05b66a06b588",
+    "g9-1751401-last.pt": "04a1643bd87bb11e4d4ea898a6ace0d2058c56b9b234f8f1558660663bcb332e",
+    "g9-1751401.pt": "73dcb5b31bd9f46d13de8f99f3ccb59bb5d10b6c9df819885b94c66955f08fa6",
+    "g9-1751402-last.pt": "4e0aab98521e19b082bd67dd768f8faf436f362f78a41bf3a48daaa9d5473776",
+    "g9-1751402.pt": "bac33fab211dec8483da3e35ed9677bf06d9a2055a323f932617b4964306dc65",
+    "g9-1751403-last.pt": "26f36682d1ba3b998e2d31fc45b37b8d0e745b9d89276941d770f32934dbd239",
+    "g9-1751403.pt": "185a9ca3ee9d6764d077fc3248c0ba35f0328555b68083c25623f11d6d0c4ea0"
+  },
+  "unique_teacher_games": 66000,
+  "teacher_unique_positions": 1692611,
+  "nonstandard_overlaps": {},
+  "between_evaluation_splits": {
+    "benchmark/selection": 0,
+    "benchmark/final": 0,
+    "selection/final": 0
+  },
+  "standard_known_diagnostics": {
+    "benchmark-standard-g0-00000-gen4-0-1751401": {
+      "known-evaluation": 30
+    },
+    "benchmark-standard-g0-00000-gen4-0-1751402": {
+      "known-evaluation": 7
+    },
+    "benchmark-standard-g0-00000-gen4-0-1751403": {
+      "known-evaluation": 37
+    },
+    "benchmark-standard-g0-00000-gen4-1-1751401": {
+      "known-evaluation": 12
+    },
+    "benchmark-standard-g0-00000-gen4-1-1751402": {
+      "known-evaluation": 37
+    },
+    "benchmark-standard-g0-00000-gen4-1-1751403": {
+      "known-evaluation": 34
+    },
+    "benchmark-standard-g0-00000-prior-0-1751401": {
+      "known-evaluation": 4,
+      "teacher": 5
+    },
+    "benchmark-standard-g0-00000-prior-0-1751402": {
+      "known-evaluation": 2,
+      "teacher": 4
+    },
+    "benchmark-standard-g0-00000-prior-0-1751403": {
+      "known-evaluation": 4,
+      "teacher": 4
+    },
+    "benchmark-standard-g0-00000-prior-1-1751401": {
+      "known-evaluation": 4,
+      "teacher": 5
+    },
+    "benchmark-standard-g0-00000-prior-1-1751402": {
+      "known-evaluation": 2,
+      "teacher": 4
+    },
+    "benchmark-standard-g0-00000-prior-1-1751403": {
+      "known-evaluation": 3,
+      "teacher": 1
+    },
+    "benchmark-standard-g1-00000-gen4-0-1751401": {
+      "known-evaluation": 3,
+      "teacher": 1
+    },
+    "benchmark-standard-g1-00000-gen4-0-1751402": {
+      "known-evaluation": 3,
+      "teacher": 1
+    },
+    "benchmark-standard-g1-00000-gen4-0-1751403": {
+      "known-evaluation": 2,
+      "teacher": 2
+    },
+    "benchmark-standard-g1-00000-gen4-1-1751401": {
+      "known-evaluation": 8
+    },
+    "benchmark-standard-g1-00000-gen4-1-1751402": {
+      "known-evaluation": 3,
+      "teacher": 3
+    },
+    "benchmark-standard-g1-00000-gen4-1-1751403": {
+      "known-evaluation": 4,
+      "teacher": 2
+    },
+    "benchmark-standard-g1-00000-prior-0-1751401": {
+      "known-evaluation": 3,
+      "teacher": 5
+    },
+    "benchmark-standard-g1-00000-prior-0-1751402": {
+      "known-evaluation": 2,
+      "teacher": 2
+    },
+    "benchmark-standard-g1-00000-prior-0-1751403": {
+      "known-evaluation": 2,
+      "teacher": 4
+    },
+    "benchmark-standard-g1-00000-prior-1-1751401": {
+      "known-evaluation": 3,
+      "teacher": 2
+    },
+    "benchmark-standard-g1-00000-prior-1-1751402": {
+      "known-evaluation": 2,
+      "teacher": 3
+    },
+    "benchmark-standard-g1-00000-prior-1-1751403": {
+      "known-evaluation": 3,
+      "teacher": 3
+    },
+    "benchmark-standard-g10-00000-gen4-0-1751401": {
+      "known-evaluation": 2,
+      "teacher": 1
+    },
+    "benchmark-standard-g10-00000-gen4-0-1751402": {
+      "known-evaluation": 7
+    },
+    "benchmark-standard-g10-00000-gen4-0-1751403": {
+      "known-evaluation": 5
+    },
+    "benchmark-standard-g10-00000-gen4-1-1751401": {
+      "known-evaluation": 4
+    },
+    "benchmark-standard-g10-00000-gen4-1-1751402": {
+      "known-evaluation": 10
+    },
+    "benchmark-standard-g10-00000-gen4-1-1751403": {
+      "known-evaluation": 2,
+      "teacher": 2
+    },
+    "benchmark-standard-g10-00000-prior-0-1751401": {
+      "known-evaluation": 3,
+      "teacher": 2
+    },
+    "benchmark-standard-g10-00000-prior-0-1751402": {
+      "known-evaluation": 3,
+      "teacher": 4
+    },
+    "benchmark-standard-g10-00000-prior-0-1751403": {
+      "known-evaluation": 6
+    },
+    "benchmark-standard-g10-00000-prior-1-1751401": {
+      "known-evaluation": 4,
+      "teacher": 2
+    },
+    "benchmark-standard-g10-00000-prior-1-1751402": {
+      "known-evaluation": 2,
+      "teacher": 3
+    },
+    "benchmark-standard-g10-00000-prior-1-1751403": {
+      "known-evaluation": 2,
+      "teacher": 4
+    },
+    "benchmark-standard-g2-00000-gen4-0-1751401": {
+      "known-evaluation": 3,
+      "teacher": 1
+    },
+    "benchmark-standard-g2-00000-gen4-0-1751402": {
+      "known-evaluation": 3,
+      "teacher": 1
+    },
+    "benchmark-standard-g2-00000-gen4-0-1751403": {
+      "known-evaluation": 5
+    },
+    "benchmark-standard-g2-00000-gen4-1-1751401": {
+      "known-evaluation": 8
+    },
+    "benchmark-standard-g2-00000-gen4-1-1751402": {
+      "known-evaluation": 3,
+      "teacher": 3
+    },
+    "benchmark-standard-g2-00000-gen4-1-1751403": {
+      "known-evaluation": 4,
+      "teacher": 3
+    },
+    "benchmark-standard-g2-00000-prior-0-1751401": {
+      "known-evaluation": 3,
+      "teacher": 5
+    },
+    "benchmark-standard-g2-00000-prior-0-1751402": {
+      "known-evaluation": 2,
+      "teacher": 2
+    },
+    "benchmark-standard-g2-00000-prior-0-1751403": {
+      "known-evaluation": 4,
+      "teacher": 5
+    },
+    "benchmark-standard-g2-00000-prior-1-1751401": {
+      "known-evaluation": 3,
+      "teacher": 2
+    },
+    "benchmark-standard-g2-00000-prior-1-1751402": {
+      "known-evaluation": 2,
+      "teacher": 5
+    },
+    "benchmark-standard-g2-00000-prior-1-1751403": {
+      "known-evaluation": 2,
+      "teacher": 2
+    },
+    "benchmark-standard-g3-00000-gen4-0-1751401": {
+      "known-evaluation": 1,
+      "teacher": 3
+    },
+    "benchmark-standard-g3-00000-gen4-0-1751402": {
+      "known-evaluation": 3,
+      "teacher": 2
+    },
+    "benchmark-standard-g3-00000-gen4-0-1751403": {
+      "known-evaluation": 7
+    },
+    "benchmark-standard-g3-00000-gen4-1-1751401": {
+      "known-evaluation": 10
+    },
+    "benchmark-standard-g3-00000-gen4-1-1751402": {
+      "known-evaluation": 3,
+      "teacher": 1
+    },
+    "benchmark-standard-g3-00000-gen4-1-1751403": {
+      "known-evaluation": 10
+    },
+    "benchmark-standard-g3-00000-prior-0-1751401": {
+      "known-evaluation": 1,
+      "teacher": 7
+    },
+    "benchmark-standard-g3-00000-prior-0-1751402": {
+      "known-evaluation": 3,
+      "teacher": 5
+    },
+    "benchmark-standard-g3-00000-prior-0-1751403": {
+      "known-evaluation": 3,
+      "teacher": 3
+    },
+    "benchmark-standard-g3-00000-prior-1-1751401": {
+      "known-evaluation": 3,
+      "teacher": 3
+    },
+    "benchmark-standard-g3-00000-prior-1-1751402": {
+      "known-evaluation": 2,
+      "teacher": 3
+    },
+    "benchmark-standard-g3-00000-prior-1-1751403": {
+      "known-evaluation": 4,
+      "teacher": 5
+    },
+    "benchmark-standard-g4-00000-gen4-0-1751401": {
+      "known-evaluation": 5
+    },
+    "benchmark-standard-g4-00000-gen4-0-1751402": {
+      "known-evaluation": 7
+    },
+    "benchmark-standard-g4-00000-gen4-0-1751403": {
+      "known-evaluation": 3,
+      "teacher": 1
+    },
+    "benchmark-standard-g4-00000-gen4-1-1751401": {
+      "known-evaluation": 6
+    },
+    "benchmark-standard-g4-00000-gen4-1-1751402": {
+      "known-evaluation": 10
+    },
+    "benchmark-standard-g4-00000-gen4-1-1751403": {
+      "known-evaluation": 10
+    },
+    "benchmark-standard-g4-00000-prior-0-1751401": {
+      "known-evaluation": 4,
+      "teacher": 2
+    },
+    "benchmark-standard-g4-00000-prior-0-1751402": {
+      "known-evaluation": 3,
+      "teacher": 4
+    },
+    "benchmark-standard-g4-00000-prior-0-1751403": {
+      "known-evaluation": 3,
+      "teacher": 3
+    },
+    "benchmark-standard-g4-00000-prior-1-1751401": {
+      "known-evaluation": 4,
+      "teacher": 4
+    },
+    "benchmark-standard-g4-00000-prior-1-1751402": {
+      "known-evaluation": 2,
+      "teacher": 3
+    },
+    "benchmark-standard-g4-00000-prior-1-1751403": {
+      "known-evaluation": 4,
+      "teacher": 5
+    },
+    "benchmark-standard-g5-00000-gen4-0-1751401": {
+      "known-evaluation": 3,
+      "teacher": 1
+    },
+    "benchmark-standard-g5-00000-gen4-0-1751402": {
+      "known-evaluation": 7
+    },
+    "benchmark-standard-g5-00000-gen4-0-1751403": {
+      "known-evaluation": 3,
+      "teacher": 1
+    },
+    "benchmark-standard-g5-00000-gen4-1-1751401": {
+      "known-evaluation": 4
+    },
+    "benchmark-standard-g5-00000-gen4-1-1751402": {
+      "known-evaluation": 10
+    },
+    "benchmark-standard-g5-00000-gen4-1-1751403": {
+      "known-evaluation": 4,
+      "teacher": 5
+    },
+    "benchmark-standard-g5-00000-prior-0-1751401": {
+      "known-evaluation": 4,
+      "teacher": 5
+    },
+    "benchmark-standard-g5-00000-prior-0-1751402": {
+      "known-evaluation": 3,
+      "teacher": 5
+    },
+    "benchmark-standard-g5-00000-prior-0-1751403": {
+      "known-evaluation": 1,
+      "teacher": 4
+    },
+    "benchmark-standard-g5-00000-prior-1-1751401": {
+      "known-evaluation": 3,
+      "teacher": 2
+    },
+    "benchmark-standard-g5-00000-prior-1-1751402": {
+      "known-evaluation": 2,
+      "teacher": 3
+    },
+    "benchmark-standard-g5-00000-prior-1-1751403": {
+      "known-evaluation": 2,
+      "teacher": 4
+    },
+    "benchmark-standard-g6-00000-gen4-0-1751401": {
+      "known-evaluation": 3,
+      "teacher": 1
+    },
+    "benchmark-standard-g6-00000-gen4-0-1751402": {
+      "known-evaluation": 7
+    },
+    "benchmark-standard-g6-00000-gen4-0-1751403": {
+      "known-evaluation": 3,
+      "teacher": 1
+    },
+    "benchmark-standard-g6-00000-gen4-1-1751401": {
+      "known-evaluation": 4
+    },
+    "benchmark-standard-g6-00000-gen4-1-1751402": {
+      "known-evaluation": 10
+    },
+    "benchmark-standard-g6-00000-gen4-1-1751403": {
+      "known-evaluation": 4,
+      "teacher": 5
+    },
+    "benchmark-standard-g6-00000-prior-0-1751401": {
+      "known-evaluation": 4,
+      "teacher": 5
+    },
+    "benchmark-standard-g6-00000-prior-0-1751402": {
+      "known-evaluation": 3,
+      "teacher": 2
+    },
+    "benchmark-standard-g6-00000-prior-0-1751403": {
+      "known-evaluation": 3,
+      "teacher": 3
+    },
+    "benchmark-standard-g6-00000-prior-1-1751401": {
+      "known-evaluation": 3,
+      "teacher": 2
+    },
+    "benchmark-standard-g6-00000-prior-1-1751402": {
+      "known-evaluation": 2,
+      "teacher": 3
+    },
+    "benchmark-standard-g6-00000-prior-1-1751403": {
+      "known-evaluation": 6
+    },
+    "benchmark-standard-g7-00000-gen4-0-1751401": {
+      "known-evaluation": 3,
+      "teacher": 1
+    },
+    "benchmark-standard-g7-00000-gen4-0-1751402": {
+      "known-evaluation": 7
+    },
+    "benchmark-standard-g7-00000-gen4-0-1751403": {
+      "known-evaluation": 7
+    },
+    "benchmark-standard-g7-00000-gen4-1-1751401": {
+      "known-evaluation": 4
+    },
+    "benchmark-standard-g7-00000-gen4-1-1751402": {
+      "known-evaluation": 10
+    },
+    "benchmark-standard-g7-00000-gen4-1-1751403": {
+      "known-evaluation": 6
+    },
+    "benchmark-standard-g7-00000-prior-0-1751401": {
+      "known-evaluation": 3,
+      "teacher": 4
+    },
+    "benchmark-standard-g7-00000-prior-0-1751402": {
+      "known-evaluation": 3,
+      "teacher": 2
+    },
+    "benchmark-standard-g7-00000-prior-0-1751403": {
+      "known-evaluation": 3,
+      "teacher": 3
+    },
+    "benchmark-standard-g7-00000-prior-1-1751401": {
+      "known-evaluation": 3,
+      "teacher": 2
+    },
+    "benchmark-standard-g7-00000-prior-1-1751402": {
+      "known-evaluation": 2,
+      "teacher": 3
+    },
+    "benchmark-standard-g7-00000-prior-1-1751403": {
+      "known-evaluation": 6
+    },
+    "benchmark-standard-g8-00000-gen4-0-1751401": {
+      "known-evaluation": 2,
+      "teacher": 3
+    },
+    "benchmark-standard-g8-00000-gen4-0-1751402": {
+      "known-evaluation": 7
+    },
+    "benchmark-standard-g8-00000-gen4-0-1751403": {
+      "known-evaluation": 7
+    },
+    "benchmark-standard-g8-00000-gen4-1-1751401": {
+      "known-evaluation": 4
+    },
+    "benchmark-standard-g8-00000-gen4-1-1751402": {
+      "known-evaluation": 10
+    },
+    "benchmark-standard-g8-00000-gen4-1-1751403": {
+      "known-evaluation": 4,
+      "teacher": 5
+    },
+    "benchmark-standard-g8-00000-prior-0-1751401": {
+      "known-evaluation": 3,
+      "teacher": 5
+    },
+    "benchmark-standard-g8-00000-prior-0-1751402": {
+      "known-evaluation": 3,
+      "teacher": 2
+    },
+    "benchmark-standard-g8-00000-prior-0-1751403": {
+      "known-evaluation": 3,
+      "teacher": 3
+    },
+    "benchmark-standard-g8-00000-prior-1-1751401": {
+      "known-evaluation": 3,
+      "teacher": 1
+    },
+    "benchmark-standard-g8-00000-prior-1-1751402": {
+      "known-evaluation": 2,
+      "teacher": 3
+    },
+    "benchmark-standard-g8-00000-prior-1-1751403": {
+      "known-evaluation": 6
+    },
+    "benchmark-standard-g9-00000-gen4-0-1751401": {
+      "known-evaluation": 2,
+      "teacher": 3
+    },
+    "benchmark-standard-g9-00000-gen4-0-1751402": {
+      "known-evaluation": 7
+    },
+    "benchmark-standard-g9-00000-gen4-0-1751403": {
+      "known-evaluation": 3,
+      "teacher": 1
+    },
+    "benchmark-standard-g9-00000-gen4-1-1751401": {
+      "known-evaluation": 4
+    },
+    "benchmark-standard-g9-00000-gen4-1-1751402": {
+      "known-evaluation": 10
+    },
+    "benchmark-standard-g9-00000-gen4-1-1751403": {
+      "known-evaluation": 6
+    },
+    "benchmark-standard-g9-00000-prior-0-1751401": {
+      "known-evaluation": 3,
+      "teacher": 5
+    },
+    "benchmark-standard-g9-00000-prior-0-1751402": {
+      "known-evaluation": 3,
+      "teacher": 2
+    },
+    "benchmark-standard-g9-00000-prior-0-1751403": {
+      "known-evaluation": 3,
+      "teacher": 3
+    },
+    "benchmark-standard-g9-00000-prior-1-1751401": {
+      "known-evaluation": 3,
+      "teacher": 1
+    },
+    "benchmark-standard-g9-00000-prior-1-1751402": {
+      "known-evaluation": 2,
+      "teacher": 3
+    },
+    "benchmark-standard-g9-00000-prior-1-1751403": {
+      "known-evaluation": 2,
+      "teacher": 3
+    },
+    "standard-baseline-g0-00000-gen4-0-1751401": {
+      "known-evaluation": 30
+    },
+    "standard-baseline-g0-00000-gen4-0-1751402": {
+      "known-evaluation": 7
+    },
+    "standard-baseline-g0-00000-gen4-0-1751403": {
+      "known-evaluation": 3,
+      "teacher": 1
+    },
+    "standard-baseline-g0-00000-gen4-1-1751401": {
+      "known-evaluation": 32
+    },
+    "standard-baseline-g0-00000-gen4-1-1751402": {
+      "known-evaluation": 37
+    },
+    "standard-baseline-g0-00000-gen4-1-1751403": {
+      "known-evaluation": 10
+    },
+    "standard-baseline-g0-00000-prior-0-1751401": {
+      "known-evaluation": 4,
+      "teacher": 5
+    },
+    "standard-baseline-g0-00000-prior-0-1751402": {
+      "known-evaluation": 2,
+      "teacher": 4
+    },
+    "standard-baseline-g0-00000-prior-0-1751403": {
+      "known-evaluation": 4,
+      "teacher": 4
+    },
+    "standard-baseline-g0-00000-prior-1-1751401": {
+      "known-evaluation": 4,
+      "teacher": 3
+    },
+    "standard-baseline-g0-00000-prior-1-1751402": {
+      "known-evaluation": 2,
+      "teacher": 3
+    },
+    "standard-baseline-g0-00000-prior-1-1751403": {
+      "known-evaluation": 4,
+      "teacher": 4
+    },
+    "standard-g0-00000-gen4-0-1751401": {
+      "known-evaluation": 1,
+      "teacher": 2
+    },
+    "standard-g0-00000-gen4-0-1751402": {
+      "known-evaluation": 7
+    },
+    "standard-g0-00000-gen4-0-1751403": {
+      "known-evaluation": 3,
+      "teacher": 1
+    },
+    "standard-g0-00000-gen4-1-1751401": {
+      "known-evaluation": 4
+    },
+    "standard-g0-00000-gen4-1-1751402": {
+      "known-evaluation": 10
+    },
+    "standard-g0-00000-gen4-1-1751403": {
+      "known-evaluation": 6
+    },
+    "standard-g0-00000-prior-0-1751401": {
+      "known-evaluation": 3,
+      "teacher": 2
+    },
+    "standard-g0-00000-prior-0-1751402": {
+      "known-evaluation": 3,
+      "teacher": 4
+    },
+    "standard-g0-00000-prior-0-1751403": {
+      "known-evaluation": 3,
+      "teacher": 3
+    },
+    "standard-g0-00000-prior-1-1751401": {
+      "known-evaluation": 3,
+      "teacher": 2
+    },
+    "standard-g0-00000-prior-1-1751402": {
+      "known-evaluation": 2,
+      "teacher": 3
+    },
+    "standard-g0-00000-prior-1-1751403": {
+      "known-evaluation": 2,
+      "teacher": 3
+    }
+  },
+  "seconds": 74.68828366696835,
+  "meaning": "All saved moves legally replayed; standard initial-board overlap retained as known diagnostic, never independent held-out evidence."
+}

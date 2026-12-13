@@ -1,0 +1,45 @@
+{
+  "main": {
+    "main": {
+      "id": "g10-frozen",
+      "generation": 10,
+      "name": "メイン g10 frozen",
+      "seed": 1751401,
+      "sha256": "87901e2564006ca70548006f628426afda11f134be4a38d0369961cd61207d7b",
+      "policy_sha256": "5e5d66569a8690d711a4f5d04a627cb70130e055d18000a1b9ee3fd3a5cecdb7",
+      "manifest_sha256": "fd3182db5f3ad6288ef02e4fd46195bdab74eeca98aac3e0c19b42bace2a65c0",
+      "path": "/home/eletim/blokus-console/models/g10-frozen/margin-1751401.pt",
+      "width": 8,
+      "komi": 4,
+      "unit": "points"
+    },
+    "latest_training": "g20",
+    "comparison": "gen4",
+    "budget_ms": 500,
+    "allowed_budget_ms": [
+      100,
+      500,
+      2000
+    ],
+    "width": 8,
+    "max_depth": 6,
+    "komi_second": 4
+  },
+  "processes": "ActiveState=active\nMainPID=3837113\nExecStart={ path=/home/eletim/blokus-duo-ai/.venv/bin/python ; argv[]=/home/eletim/blokus-duo-ai/.venv/bin/python -m blokus.web_play --host 100.95.30.96 --port 8765 --device cpu ; ignore_errors=no ; start_time=[Sun 2026-12-13 12:13:40 JST] ; stop_time=[n/a] ; pid=3837113 ; code=(null) ; status=0/0 }\nWorkingDirectory=/home/eletim/blokus-console\n\nActiveState=active\nMainPID=3837105\nExecStart={ path=/usr/bin/python3 ; argv[]=/usr/bin/python3 -m blokus.console --host 100.95.30.96 --port 8766 --artifacts /home/eletim/blokus-value-placement/artifacts --archive /home/eletim/.local/share/blokus-web/games.sqlite3 ; ignore_errors=no ; start_time=[Sun 2026-12-13 12:13:40 JST] ; stop_time=[n/a] ; pid=3837105 ; code=(null) ; status=0/0 }\nWorkingDirectory=/home/eletim/blokus-console\n",
+  "old_rows_unchanged": 27,
+  "new_test_rows": 2,
+  "production_replay": {
+    "id": "VTbN56LSP5DBEisEPnbGgtSeKptHbTXB",
+    "valid": true,
+    "status": "finished",
+    "plies": 42,
+    "scores": [
+      -45,
+      -4
+    ]
+  },
+  "live_main": "g10-frozen",
+  "live_latest": "g20",
+  "live_stopped": true,
+  "deployed_code_commit": "2545f0a47f5ab709788b0f16be50836f9fcb0dc1"
+}

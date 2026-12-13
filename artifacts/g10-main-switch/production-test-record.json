@@ -1,0 +1,2216 @@
+{
+  "schema_version": 1,
+  "id": "VTbN56LSP5DBEisEPnbGgtSeKptHbTXB",
+  "started_at": "2026-12-13T03:10:50.668115+00:00",
+  "updated_at": "2026-12-13T03:10:58.090900+00:00",
+  "kind": "test",
+  "rules": {
+    "name": "Blokus Duo",
+    "board": [
+      14,
+      14
+    ],
+    "starts": [
+      [
+        4,
+        4
+      ],
+      [
+        9,
+        9
+      ]
+    ],
+    "coordinates": "zero-based",
+    "all_placed_bonus": 15,
+    "last_monomino_bonus": 20,
+    "komi_second": 4
+  },
+  "human_seat": 0,
+  "mode": "g10-frozen",
+  "model_seed": 1751401,
+  "generation": "g10-frozen",
+  "model_sha256": "87901e2564006ca70548006f628426afda11f134be4a38d0369961cd61207d7b",
+  "model_components": null,
+  "code_version": "ae57c4ff75c31023de0efdf559438b1b59925127",
+  "budget_ms": 500,
+  "revision": 42,
+  "moves": [
+    {
+      "ply": 1,
+      "turn": 0,
+      "move": [
+        0,
+        0,
+        4,
+        4
+      ],
+      "actor": "human",
+      "stats": null
+    },
+    {
+      "ply": 2,
+      "turn": 1,
+      "move": [
+        20,
+        0,
+        8,
+        9
+      ],
+      "actor": "ai",
+      "stats": {
+        "depth": 4,
+        "nodes": 1895,
+        "nn_policy_calls": 335,
+        "nn_value_calls": 1549,
+        "cache_hits": 11,
+        "cutoffs": 186,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            20,
+            0,
+            9,
+            8
+          ],
+          [
+            20,
+            0,
+            8,
+            9
+          ],
+          [
+            20,
+            0,
+            8,
+            8
+          ],
+          [
+            20,
+            0,
+            7,
+            8
+          ],
+          [
+            20,
+            0,
+            8,
+            7
+          ],
+          [
+            19,
+            2,
+            9,
+            7
+          ],
+          [
+            17,
+            3,
+            9,
+            8
+          ],
+          [
+            18,
+            3,
+            9,
+            7
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          5.365293502807617,
+          6.266023635864258,
+          5.659177780151367,
+          5.168427467346191,
+          2.363001823425293,
+          3.47967529296875,
+          5.012001991271973,
+          3.8939318656921387
+        ],
+        "selected_move": [
+          20,
+          0,
+          8,
+          9
+        ],
+        "elapsed_ms": 500.2756351605058,
+        "player": 1,
+        "unit": "points"
+      }
+    },
+    {
+      "ply": 3,
+      "turn": 0,
+      "move": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "actor": "human",
+      "stats": null
+    },
+    {
+      "ply": 4,
+      "turn": 1,
+      "move": [
+        17,
+        5,
+        6,
+        11
+      ],
+      "actor": "ai",
+      "stats": {
+        "depth": 4,
+        "nodes": 1804,
+        "nn_policy_calls": 368,
+        "nn_value_calls": 1425,
+        "cache_hits": 11,
+        "cutoffs": 210,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            17,
+            7,
+            6,
+            11
+          ],
+          [
+            17,
+            6,
+            10,
+            7
+          ],
+          [
+            17,
+            0,
+            10,
+            7
+          ],
+          [
+            18,
+            0,
+            10,
+            7
+          ],
+          [
+            17,
+            3,
+            10,
+            7
+          ],
+          [
+            17,
+            4,
+            10,
+            7
+          ],
+          [
+            16,
+            6,
+            5,
+            12
+          ],
+          [
+            17,
+            5,
+            6,
+            11
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          10.234784126281738,
+          9.719791412353516,
+          9.14263916015625,
+          9.0613431930542,
+          10.08926010131836,
+          9.191823959350586,
+          9.598740577697754,
+          10.760808944702148
+        ],
+        "selected_move": [
+          17,
+          5,
+          6,
+          11
+        ],
+        "elapsed_ms": 500.0222926028073,
+        "player": 1,
+        "unit": "points"
+      }
+    },
+    {
+      "ply": 5,
+      "turn": 0,
+      "move": [
+        2,
+        0,
+        2,
+        4
+      ],
+      "actor": "human",
+      "stats": null
+    },
+    {
+      "ply": 6,
+      "turn": 1,
+      "move": [
+        11,
+        6,
+        2,
+        12
+      ],
+      "actor": "ai",
+      "stats": {
+        "depth": 2,
+        "nodes": 1894,
+        "nn_policy_calls": 351,
+        "nn_value_calls": 1535,
+        "cache_hits": 8,
+        "cutoffs": 187,
+        "stages": [
+          2
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            18,
+            0,
+            10,
+            7
+          ],
+          [
+            11,
+            6,
+            2,
+            12
+          ],
+          [
+            11,
+            5,
+            2,
+            12
+          ],
+          [
+            18,
+            1,
+            10,
+            8
+          ],
+          [
+            9,
+            1,
+            1,
+            13
+          ],
+          [
+            18,
+            1,
+            9,
+            7
+          ],
+          [
+            10,
+            3,
+            2,
+            12
+          ],
+          [
+            16,
+            0,
+            10,
+            6
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          15.699722290039062,
+          19.833629608154297,
+          19.482158660888672,
+          14.913273811340332,
+          16.797767639160156,
+          15.196120262145996,
+          16.831218719482422,
+          14.677125930786133
+        ],
+        "selected_move": [
+          11,
+          6,
+          2,
+          12
+        ],
+        "elapsed_ms": 500.1427228562534,
+        "player": 1,
+        "unit": "points"
+      }
+    },
+    {
+      "ply": 7,
+      "turn": 0,
+      "move": [
+        3,
+        0,
+        0,
+        3
+      ],
+      "actor": "human",
+      "stats": null
+    },
+    {
+      "ply": 8,
+      "turn": 1,
+      "move": [
+        16,
+        2,
+        10,
+        8
+      ],
+      "actor": "ai",
+      "stats": {
+        "depth": 4,
+        "nodes": 2024,
+        "nn_policy_calls": 373,
+        "nn_value_calls": 1640,
+        "cache_hits": 11,
+        "cutoffs": 192,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            18,
+            0,
+            10,
+            7
+          ],
+          [
+            18,
+            1,
+            10,
+            8
+          ],
+          [
+            18,
+            1,
+            9,
+            7
+          ],
+          [
+            16,
+            2,
+            10,
+            8
+          ],
+          [
+            16,
+            0,
+            10,
+            6
+          ],
+          [
+            19,
+            2,
+            11,
+            7
+          ],
+          [
+            19,
+            3,
+            10,
+            6
+          ],
+          [
+            18,
+            3,
+            10,
+            6
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          20.305145263671875,
+          20.286415100097656,
+          19.413227081298828,
+          22.908424377441406,
+          20.624061584472656,
+          20.54372215270996,
+          21.011890411376953,
+          21.783123016357422
+        ],
+        "selected_move": [
+          16,
+          2,
+          10,
+          8
+        ],
+        "elapsed_ms": 500.0959630124271,
+        "player": 1,
+        "unit": "points"
+      }
+    },
+    {
+      "ply": 9,
+      "turn": 0,
+      "move": [
+        4,
+        0,
+        1,
+        7
+      ],
+      "actor": "human",
+      "stats": null
+    },
+    {
+      "ply": 10,
+      "turn": 1,
+      "move": [
+        10,
+        3,
+        0,
+        10
+      ],
+      "actor": "ai",
+      "stats": {
+        "depth": 4,
+        "nodes": 2203,
+        "nn_policy_calls": 439,
+        "nn_value_calls": 1752,
+        "cache_hits": 12,
+        "cutoffs": 242,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            19,
+            2,
+            1,
+            10
+          ],
+          [
+            12,
+            1,
+            0,
+            10
+          ],
+          [
+            10,
+            1,
+            0,
+            9
+          ],
+          [
+            10,
+            3,
+            0,
+            10
+          ],
+          [
+            12,
+            0,
+            0,
+            11
+          ],
+          [
+            8,
+            0,
+            0,
+            10
+          ],
+          [
+            10,
+            7,
+            12,
+            4
+          ],
+          [
+            10,
+            2,
+            0,
+            11
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          22.468116760253906,
+          22.056550979614258,
+          20.512165069580078,
+          22.949466705322266,
+          22.078845977783203,
+          22.179706573486328,
+          22.699317932128906,
+          22.748828887939453
+        ],
+        "selected_move": [
+          10,
+          3,
+          0,
+          10
+        ],
+        "elapsed_ms": 500.0208942219615,
+        "player": 1,
+        "unit": "points"
+      }
+    },
+    {
+      "ply": 11,
+      "turn": 0,
+      "move": [
+        5,
+        0,
+        3,
+        7
+      ],
+      "actor": "human",
+      "stats": null
+    },
+    {
+      "ply": 12,
+      "turn": 1,
+      "move": [
+        13,
+        3,
+        12,
+        5
+      ],
+      "actor": "ai",
+      "stats": {
+        "depth": 4,
+        "nodes": 2228,
+        "nn_policy_calls": 456,
+        "nn_value_calls": 1760,
+        "cache_hits": 12,
+        "cutoffs": 260,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            18,
+            2,
+            5,
+            9
+          ],
+          [
+            6,
+            1,
+            4,
+            10
+          ],
+          [
+            12,
+            6,
+            12,
+            5
+          ],
+          [
+            14,
+            1,
+            4,
+            8
+          ],
+          [
+            18,
+            0,
+            11,
+            5
+          ],
+          [
+            19,
+            1,
+            11,
+            5
+          ],
+          [
+            13,
+            3,
+            12,
+            5
+          ],
+          [
+            8,
+            0,
+            4,
+            9
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          24.551883697509766,
+          20.253904342651367,
+          28.78243064880371,
+          19.330156326293945,
+          25.800498962402344,
+          25.33822250366211,
+          29.307451248168945,
+          22.514530181884766
+        ],
+        "selected_move": [
+          13,
+          3,
+          12,
+          5
+        ],
+        "elapsed_ms": 500.0903643667698,
+        "player": 1,
+        "unit": "points"
+      }
+    },
+    {
+      "ply": 13,
+      "turn": 0,
+      "move": [
+        6,
+        0,
+        5,
+        1
+      ],
+      "actor": "human",
+      "stats": null
+    },
+    {
+      "ply": 14,
+      "turn": 1,
+      "move": [
+        19,
+        2,
+        11,
+        2
+      ],
+      "actor": "ai",
+      "stats": {
+        "depth": 4,
+        "nodes": 2209,
+        "nn_policy_calls": 451,
+        "nn_value_calls": 1743,
+        "cache_hits": 15,
+        "cutoffs": 262,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            6,
+            1,
+            4,
+            10
+          ],
+          [
+            19,
+            2,
+            11,
+            2
+          ],
+          [
+            18,
+            2,
+            5,
+            9
+          ],
+          [
+            14,
+            1,
+            4,
+            8
+          ],
+          [
+            8,
+            0,
+            4,
+            9
+          ],
+          [
+            19,
+            0,
+            9,
+            2
+          ],
+          [
+            18,
+            2,
+            10,
+            11
+          ],
+          [
+            18,
+            1,
+            9,
+            2
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          20.764541625976562,
+          29.068233489990234,
+          24.56905746459961,
+          20.213537216186523,
+          24.30512046813965,
+          23.247543334960938,
+          24.816102981567383,
+          23.366661071777344
+        ],
+        "selected_move": [
+          19,
+          2,
+          11,
+          2
+        ],
+        "elapsed_ms": 500.3492250107229,
+        "player": 1,
+        "unit": "points"
+      }
+    },
+    {
+      "ply": 15,
+      "turn": 0,
+      "move": [
+        7,
+        0,
+        1,
+        0
+      ],
+      "actor": "human",
+      "stats": null
+    },
+    {
+      "ply": 16,
+      "turn": 1,
+      "move": [
+        18,
+        0,
+        8,
+        0
+      ],
+      "actor": "ai",
+      "stats": {
+        "depth": 4,
+        "nodes": 2339,
+        "nn_policy_calls": 467,
+        "nn_value_calls": 1852,
+        "cache_hits": 20,
+        "cutoffs": 256,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            6,
+            1,
+            4,
+            10
+          ],
+          [
+            15,
+            0,
+            8,
+            1
+          ],
+          [
+            18,
+            2,
+            5,
+            9
+          ],
+          [
+            18,
+            0,
+            8,
+            0
+          ],
+          [
+            18,
+            1,
+            8,
+            0
+          ],
+          [
+            14,
+            1,
+            4,
+            8
+          ],
+          [
+            15,
+            3,
+            8,
+            0
+          ],
+          [
+            12,
+            4,
+            8,
+            1
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          21.386539459228516,
+          27.596927642822266,
+          24.18015480041504,
+          28.43740463256836,
+          25.59014320373535,
+          21.503498077392578,
+          28.42278289794922,
+          27.96973419189453
+        ],
+        "selected_move": [
+          18,
+          0,
+          8,
+          0
+        ],
+        "elapsed_ms": 500.07648300379515,
+        "player": 1,
+        "unit": "points"
+      }
+    },
+    {
+      "ply": 17,
+      "turn": 0,
+      "move": [
+        8,
+        0,
+        4,
+        10
+      ],
+      "actor": "human",
+      "stats": null
+    },
+    {
+      "ply": 18,
+      "turn": 1,
+      "move": [
+        14,
+        0,
+        6,
+        3
+      ],
+      "actor": "ai",
+      "stats": {
+        "depth": 4,
+        "nodes": 2174,
+        "nn_policy_calls": 475,
+        "nn_value_calls": 1684,
+        "cache_hits": 15,
+        "cutoffs": 283,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            6,
+            3,
+            6,
+            2
+          ],
+          [
+            12,
+            1,
+            7,
+            2
+          ],
+          [
+            8,
+            0,
+            7,
+            2
+          ],
+          [
+            14,
+            3,
+            5,
+            2
+          ],
+          [
+            6,
+            0,
+            7,
+            2
+          ],
+          [
+            15,
+            1,
+            6,
+            3
+          ],
+          [
+            14,
+            0,
+            6,
+            3
+          ],
+          [
+            12,
+            6,
+            6,
+            2
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          30.521137237548828,
+          30.31783676147461,
+          30.89319610595703,
+          31.790138244628906,
+          30.025718688964844,
+          29.541227340698242,
+          32.274879455566406,
+          30.464584350585938
+        ],
+        "selected_move": [
+          14,
+          0,
+          6,
+          3
+        ],
+        "elapsed_ms": 500.1050331629813,
+        "player": 1,
+        "unit": "points"
+      }
+    },
+    {
+      "ply": 19,
+      "turn": 0,
+      "move": [
+        9,
+        0,
+        6,
+        6
+      ],
+      "actor": "human",
+      "stats": null
+    },
+    {
+      "ply": 20,
+      "turn": 1,
+      "move": [
+        15,
+        3,
+        10,
+        11
+      ],
+      "actor": "ai",
+      "stats": {
+        "depth": 4,
+        "nodes": 2518,
+        "nn_policy_calls": 1015,
+        "nn_value_calls": 1448,
+        "cache_hits": 55,
+        "cutoffs": 689,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            8,
+            1,
+            10,
+            0
+          ],
+          [
+            12,
+            5,
+            10,
+            0
+          ],
+          [
+            12,
+            6,
+            10,
+            11
+          ],
+          [
+            8,
+            2,
+            10,
+            11
+          ],
+          [
+            12,
+            3,
+            11,
+            0
+          ],
+          [
+            12,
+            4,
+            3,
+            5
+          ],
+          [
+            8,
+            0,
+            4,
+            5
+          ],
+          [
+            15,
+            3,
+            10,
+            11
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          34.138092041015625,
+          40.26493835449219,
+          41.22972106933594,
+          38.30803680419922,
+          40.03297424316406,
+          39.372474670410156,
+          33.90745544433594,
+          41.69053268432617
+        ],
+        "selected_move": [
+          15,
+          3,
+          10,
+          11
+        ],
+        "elapsed_ms": 500.0451928935945,
+        "player": 1,
+        "unit": "points"
+      }
+    },
+    {
+      "ply": 21,
+      "turn": 0,
+      "move": [
+        10,
+        2,
+        0,
+        12
+      ],
+      "actor": "human",
+      "stats": null
+    },
+    {
+      "ply": 22,
+      "turn": 1,
+      "move": [
+        9,
+        0,
+        5,
+        6
+      ],
+      "actor": "ai",
+      "stats": {
+        "depth": 4,
+        "nodes": 2728,
+        "nn_policy_calls": 1334,
+        "nn_value_calls": 1246,
+        "cache_hits": 166,
+        "cutoffs": 1024,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            8,
+            1,
+            10,
+            0
+          ],
+          [
+            12,
+            5,
+            10,
+            0
+          ],
+          [
+            12,
+            4,
+            3,
+            5
+          ],
+          [
+            12,
+            3,
+            11,
+            0
+          ],
+          [
+            8,
+            0,
+            4,
+            5
+          ],
+          [
+            5,
+            5,
+            3,
+            6
+          ],
+          [
+            9,
+            0,
+            5,
+            6
+          ],
+          [
+            6,
+            1,
+            10,
+            0
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          39.69801330566406,
+          41.54572296142578,
+          40.7325325012207,
+          41.456695556640625,
+          38.119781494140625,
+          39.55543899536133,
+          44.129154205322266,
+          40.93763732910156
+        ],
+        "selected_move": [
+          9,
+          0,
+          5,
+          6
+        ],
+        "elapsed_ms": 500.0101327896118,
+        "player": 1,
+        "unit": "points"
+      }
+    },
+    {
+      "ply": 23,
+      "turn": 0,
+      "move": [
+        11,
+        2,
+        7,
+        5
+      ],
+      "actor": "human",
+      "stats": null
+    },
+    {
+      "ply": 24,
+      "turn": 1,
+      "move": [
+        5,
+        2,
+        9,
+        6
+      ],
+      "actor": "ai",
+      "stats": {
+        "depth": 6,
+        "nodes": 1802,
+        "nn_policy_calls": 869,
+        "nn_value_calls": 757,
+        "cache_hits": 249,
+        "cutoffs": 739,
+        "stages": [
+          2,
+          4,
+          6
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            12,
+            5,
+            10,
+            0
+          ],
+          [
+            8,
+            1,
+            10,
+            0
+          ],
+          [
+            6,
+            0,
+            3,
+            4
+          ],
+          [
+            12,
+            3,
+            11,
+            0
+          ],
+          [
+            5,
+            2,
+            9,
+            6
+          ],
+          [
+            6,
+            1,
+            10,
+            0
+          ],
+          [
+            8,
+            3,
+            11,
+            0
+          ],
+          [
+            7,
+            0,
+            11,
+            0
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          39.52735900878906,
+          38.73949432373047,
+          40.65676498413086,
+          39.64046859741211,
+          47.283851623535156,
+          35.01176452636719,
+          38.94795227050781,
+          39.751014709472656
+        ],
+        "selected_move": [
+          5,
+          2,
+          9,
+          6
+        ],
+        "elapsed_ms": 310.5956632643938,
+        "player": 1,
+        "unit": "points"
+      }
+    },
+    {
+      "ply": 25,
+      "turn": 0,
+      "move": null,
+      "actor": "human",
+      "stats": {
+        "forced_pass": true,
+        "elapsed_ms": 0
+      }
+    },
+    {
+      "ply": 26,
+      "turn": 1,
+      "move": [
+        6,
+        0,
+        3,
+        4
+      ],
+      "actor": "ai",
+      "stats": {
+        "depth": 6,
+        "nodes": 1129,
+        "nn_policy_calls": 549,
+        "nn_value_calls": 476,
+        "cache_hits": 200,
+        "cutoffs": 492,
+        "stages": [
+          2,
+          4,
+          6
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            12,
+            5,
+            10,
+            0
+          ],
+          [
+            8,
+            1,
+            10,
+            0
+          ],
+          [
+            6,
+            0,
+            3,
+            4
+          ],
+          [
+            12,
+            3,
+            11,
+            0
+          ],
+          [
+            6,
+            1,
+            10,
+            0
+          ],
+          [
+            8,
+            3,
+            11,
+            0
+          ],
+          [
+            7,
+            0,
+            11,
+            0
+          ],
+          [
+            3,
+            1,
+            3,
+            4
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          45.718971252441406,
+          45.16154479980469,
+          47.84771728515625,
+          45.888572692871094,
+          42.50944519042969,
+          45.11600112915039,
+          46.18873596191406,
+          44.4928092956543
+        ],
+        "selected_move": [
+          6,
+          0,
+          3,
+          4
+        ],
+        "elapsed_ms": 198.2496459968388,
+        "player": 1,
+        "unit": "points"
+      }
+    },
+    {
+      "ply": 27,
+      "turn": 0,
+      "move": null,
+      "actor": "human",
+      "stats": {
+        "forced_pass": true,
+        "elapsed_ms": 0
+      }
+    },
+    {
+      "ply": 28,
+      "turn": 1,
+      "move": [
+        4,
+        0,
+        4,
+        0
+      ],
+      "actor": "ai",
+      "stats": {
+        "depth": 6,
+        "nodes": 1123,
+        "nn_policy_calls": 553,
+        "nn_value_calls": 480,
+        "cache_hits": 195,
+        "cutoffs": 459,
+        "stages": [
+          2,
+          4,
+          6
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            12,
+            5,
+            10,
+            0
+          ],
+          [
+            8,
+            1,
+            10,
+            0
+          ],
+          [
+            12,
+            3,
+            11,
+            0
+          ],
+          [
+            8,
+            3,
+            11,
+            0
+          ],
+          [
+            4,
+            0,
+            4,
+            0
+          ],
+          [
+            7,
+            0,
+            11,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            3
+          ],
+          [
+            2,
+            0,
+            2,
+            7
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          48.25557327270508,
+          47.38456726074219,
+          48.46671676635742,
+          47.44349670410156,
+          48.90309524536133,
+          48.785953521728516,
+          47.410247802734375,
+          48.90309524536133
+        ],
+        "selected_move": [
+          4,
+          0,
+          4,
+          0
+        ],
+        "elapsed_ms": 200.77884290367365,
+        "player": 1,
+        "unit": "points"
+      }
+    },
+    {
+      "ply": 29,
+      "turn": 0,
+      "move": null,
+      "actor": "human",
+      "stats": {
+        "forced_pass": true,
+        "elapsed_ms": 0
+      }
+    },
+    {
+      "ply": 30,
+      "turn": 1,
+      "move": [
+        12,
+        3,
+        11,
+        0
+      ],
+      "actor": "ai",
+      "stats": {
+        "depth": 6,
+        "nodes": 1101,
+        "nn_policy_calls": 543,
+        "nn_value_calls": 470,
+        "cache_hits": 192,
+        "cutoffs": 476,
+        "stages": [
+          2,
+          4,
+          6
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            12,
+            5,
+            10,
+            0
+          ],
+          [
+            8,
+            1,
+            10,
+            0
+          ],
+          [
+            12,
+            3,
+            11,
+            0
+          ],
+          [
+            8,
+            3,
+            11,
+            0
+          ],
+          [
+            7,
+            0,
+            11,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            3
+          ],
+          [
+            2,
+            0,
+            2,
+            7
+          ],
+          [
+            3,
+            2,
+            1,
+            2
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          48.143150329589844,
+          47.870635986328125,
+          48.23790740966797,
+          48.0246696472168,
+          48.144287109375,
+          47.326786041259766,
+          48.144287109375,
+          48.23790740966797
+        ],
+        "selected_move": [
+          12,
+          3,
+          11,
+          0
+        ],
+        "elapsed_ms": 198.34435591474175,
+        "player": 1,
+        "unit": "points"
+      }
+    },
+    {
+      "ply": 31,
+      "turn": 0,
+      "move": null,
+      "actor": "human",
+      "stats": {
+        "forced_pass": true,
+        "elapsed_ms": 0
+      }
+    },
+    {
+      "ply": 32,
+      "turn": 1,
+      "move": [
+        3,
+        2,
+        1,
+        2
+      ],
+      "actor": "ai",
+      "stats": {
+        "depth": 6,
+        "nodes": 1043,
+        "nn_policy_calls": 512,
+        "nn_value_calls": 441,
+        "cache_hits": 165,
+        "cutoffs": 459,
+        "stages": [
+          2,
+          4,
+          6
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            0,
+            0,
+            2,
+            3
+          ],
+          [
+            2,
+            0,
+            2,
+            7
+          ],
+          [
+            3,
+            2,
+            1,
+            2
+          ],
+          [
+            1,
+            0,
+            2,
+            2
+          ],
+          [
+            0,
+            0,
+            8,
+            8
+          ],
+          [
+            0,
+            0,
+            2,
+            7
+          ],
+          [
+            0,
+            0,
+            7,
+            6
+          ],
+          [
+            1,
+            0,
+            2,
+            7
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          46.76655960083008,
+          47.42066955566406,
+          47.42158508300781,
+          46.776954650878906,
+          45.826499938964844,
+          46.216331481933594,
+          46.70854949951172,
+          46.953731536865234
+        ],
+        "selected_move": [
+          3,
+          2,
+          1,
+          2
+        ],
+        "elapsed_ms": 182.13668977841735,
+        "player": 1,
+        "unit": "points"
+      }
+    },
+    {
+      "ply": 33,
+      "turn": 0,
+      "move": null,
+      "actor": "human",
+      "stats": {
+        "forced_pass": true,
+        "elapsed_ms": 0
+      }
+    },
+    {
+      "ply": 34,
+      "turn": 1,
+      "move": [
+        8,
+        2,
+        0,
+        4
+      ],
+      "actor": "ai",
+      "stats": {
+        "depth": 6,
+        "nodes": 835,
+        "nn_policy_calls": 406,
+        "nn_value_calls": 333,
+        "cache_hits": 192,
+        "cutoffs": 330,
+        "stages": [
+          2,
+          4,
+          6
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            8,
+            2,
+            0,
+            4
+          ],
+          [
+            2,
+            0,
+            1,
+            4
+          ],
+          [
+            2,
+            0,
+            2,
+            7
+          ],
+          [
+            0,
+            0,
+            8,
+            8
+          ],
+          [
+            0,
+            0,
+            2,
+            7
+          ],
+          [
+            0,
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            0,
+            7,
+            6
+          ],
+          [
+            1,
+            0,
+            2,
+            7
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          46.8346061706543,
+          41.26668167114258,
+          46.5066032409668,
+          45.78140640258789,
+          45.866661071777344,
+          41.340293884277344,
+          46.109893798828125,
+          46.457916259765625
+        ],
+        "selected_move": [
+          8,
+          2,
+          0,
+          4
+        ],
+        "elapsed_ms": 137.73528020828962,
+        "player": 1,
+        "unit": "points"
+      }
+    },
+    {
+      "ply": 35,
+      "turn": 0,
+      "move": null,
+      "actor": "human",
+      "stats": {
+        "forced_pass": true,
+        "elapsed_ms": 0
+      }
+    },
+    {
+      "ply": 36,
+      "turn": 1,
+      "move": [
+        2,
+        0,
+        2,
+        7
+      ],
+      "actor": "ai",
+      "stats": {
+        "depth": 6,
+        "nodes": 481,
+        "nn_policy_calls": 220,
+        "nn_value_calls": 154,
+        "cache_hits": 143,
+        "cutoffs": 159,
+        "stages": [
+          2,
+          4,
+          6
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            2,
+            0,
+            2,
+            7
+          ],
+          [
+            0,
+            0,
+            8,
+            8
+          ],
+          [
+            0,
+            0,
+            2,
+            7
+          ],
+          [
+            0,
+            0,
+            7,
+            6
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            2,
+            7
+          ],
+          [
+            1,
+            0,
+            13,
+            11
+          ],
+          [
+            2,
+            0,
+            7,
+            6
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          45.256072998046875,
+          45.256072998046875,
+          45.145870208740234,
+          45.20049285888672,
+          45.22332000732422,
+          45.17852783203125,
+          45.22332000732422,
+          45.25291442871094
+        ],
+        "selected_move": [
+          2,
+          0,
+          2,
+          7
+        ],
+        "elapsed_ms": 69.29686106741428,
+        "player": 1,
+        "unit": "points"
+      }
+    },
+    {
+      "ply": 37,
+      "turn": 0,
+      "move": null,
+      "actor": "human",
+      "stats": {
+        "forced_pass": true,
+        "elapsed_ms": 0
+      }
+    },
+    {
+      "ply": 38,
+      "turn": 1,
+      "move": [
+        0,
+        0,
+        8,
+        8
+      ],
+      "actor": "ai",
+      "stats": {
+        "depth": 6,
+        "nodes": 224,
+        "nn_policy_calls": 87,
+        "nn_value_calls": 43,
+        "cache_hits": 59,
+        "cutoffs": 48,
+        "stages": [
+          2,
+          4,
+          6
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            0,
+            0,
+            8,
+            8
+          ],
+          [
+            0,
+            0,
+            7,
+            6
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            13,
+            11
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            7,
+            6
+          ],
+          [
+            0,
+            0,
+            13,
+            12
+          ],
+          [
+            0,
+            0,
+            9,
+            4
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          45.0,
+          45.0,
+          45.0,
+          45.0,
+          45.0,
+          45.0,
+          45.0,
+          45.0
+        ],
+        "selected_move": [
+          0,
+          0,
+          8,
+          8
+        ],
+        "elapsed_ms": 24.91493197157979,
+        "player": 1,
+        "unit": "points"
+      }
+    },
+    {
+      "ply": 39,
+      "turn": 0,
+      "move": null,
+      "actor": "human",
+      "stats": {
+        "forced_pass": true,
+        "elapsed_ms": 0
+      }
+    },
+    {
+      "ply": 40,
+      "turn": 1,
+      "move": [
+        1,
+        0,
+        13,
+        11
+      ],
+      "actor": "ai",
+      "stats": {
+        "depth": 6,
+        "nodes": 25,
+        "nn_policy_calls": 7,
+        "nn_value_calls": 3,
+        "cache_hits": 9,
+        "cutoffs": 0,
+        "stages": [
+          2,
+          4,
+          6
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            1,
+            0,
+            13,
+            11
+          ],
+          [
+            1,
+            0,
+            7,
+            6
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "root_width": 3,
+        "internal_width": 8,
+        "root_scores": [
+          45.0,
+          45.0,
+          45.0
+        ],
+        "selected_move": [
+          1,
+          0,
+          13,
+          11
+        ],
+        "elapsed_ms": 2.4000066332519054,
+        "player": 1,
+        "unit": "points"
+      }
+    },
+    {
+      "ply": 41,
+      "turn": 0,
+      "move": null,
+      "actor": "human",
+      "stats": {
+        "forced_pass": true,
+        "elapsed_ms": 0
+      }
+    },
+    {
+      "ply": 42,
+      "turn": 1,
+      "move": null,
+      "actor": "ai",
+      "stats": {
+        "forced_pass": true,
+        "elapsed_ms": 0
+      }
+    }
+  ],
+  "status": "finished",
+  "scores": [
+    -45,
+    -4
+  ],
+  "adjusted_scores": [
+    -45,
+    0
+  ],
+  "frozen_model": {
+    "id": "g10-frozen",
+    "generation": 10,
+    "name": "メイン g10 frozen",
+    "seed": 1751401,
+    "sha256": "87901e2564006ca70548006f628426afda11f134be4a38d0369961cd61207d7b",
+    "policy_sha256": "5e5d66569a8690d711a4f5d04a627cb70130e055d18000a1b9ee3fd3a5cecdb7",
+    "manifest_sha256": "fd3182db5f3ad6288ef02e4fd46195bdab74eeca98aac3e0c19b42bace2a65c0",
+    "path": "/home/eletim/blokus-console/models/g10-frozen/margin-1751401.pt",
+    "width": 8,
+    "komi": 4,
+    "unit": "points"
+  },
+  "winner": 1,
+  "result": "ai_win",
+  "state": {
+    "boards": [
+      44604213154467291875707206978029787447226392,
+      42257287931480059605891579243983189924981031356565455440992
+    ],
+    "remaining": [
+      2093056,
+      128
+    ],
+    "last": [
+      11,
+      1
+    ],
+    "turn": 0,
+    "passes": 2
+  }
+}
