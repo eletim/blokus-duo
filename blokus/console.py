@@ -302,25 +302,27 @@ class Sources:
                     frames=snapshots, source=group, index=index,
                     count=len(data['games']), kind='AI評価対戦', budget_ms=data['budget_ms'])
 
-    def human_game(self, key):
+    def human_game(self, key, include_test=False):
         if not self.archive.exists(): raise KeyError('棋譜は未取得です')
         with sqlite3.connect(self.archive.as_uri()+'?mode=ro', uri=True) as db:
-            row = db.execute("SELECT record FROM games WHERE id=? AND kind='human'", (key,)).fetchone()
+            row = db.execute("SELECT record FROM games WHERE id=? AND (kind='human' OR (? AND kind='test'))", (key,include_test)).fetchone()
         if row is None: raise KeyError('棋譜が見つかりません')
         r = json.loads(row[0]); players = [r['generation'], r['generation']]
         players[r['human_seat']] = '人間'
         moves = [m['move'] for m in r['moves']]
         snapshots = frames(moves, r['scores'])
         evaluations = [recorded_evaluation(item.get('stats'), snapshots[i]['turn'],
-                        players[snapshots[i]['turn']], item['move'],
+                        players[snapshots[i]['turn']], item['move'], trusted=r['generation']=='g10-frozen',
                         reason='人間の手：AI評価は未記録' if item.get('actor') == 'human'
                         else 'Web保存棋譜には選択手の評価値が残っていません')
                        for i, item in enumerate(r['moves'])]
+        if r['generation']=='g10-frozen':
+            for e in evaluations:e.update(unit='points',meaning='着手側視点の予測点差（コミ補正前・勝率ではない）')
         evaluations.append(dict(value=None, reason='終局または保存末尾：探索評価は未記録'))
         return dict(players=players, seed=r.get('model_seed'), prefix_plies=0, moves=moves,
-                    evaluations=evaluations, predictions=point_predictions(moves,r['scores']) if r['status']=='finished' else None,
-                    frames=snapshots, source='人間対AI 保存棋譜', index=0,
-                    count=1, kind='人間対AI', budget_ms=r.get('budget_ms'))
+                    evaluations=evaluations, predictions=point_predictions(moves,r['scores']) if r['status']=='finished' and r['generation']!='g10-frozen' else None,
+                    komi=r.get('rules',{}).get('komi_second',0), model_sha256=r.get('model_sha256'), frozen_model=r.get('frozen_model'), frames=snapshots, source='人間対AI 保存棋譜', index=0,
+                    count=1, kind='検証対局' if r.get('kind')=='test' else '人間対AI', budget_ms=r.get('budget_ms'))
 
 
     def experiment(self,key):
@@ -454,7 +456,7 @@ def handler(sources):
                 elif url.path == '/api/research': self.respond(200,research_data())
                 elif url.path == '/api/replay':
                     self.respond(200, sources.game(query['group'][0], int(query.get('index', ['0'])[0])))
-                elif url.path == '/api/archive': self.respond(200, sources.human_game(query['id'][0]))
+                elif url.path == '/api/archive': self.respond(200, sources.human_game(query['id'][0],include_test=query.get('test',['0'])[0]=='1'))
                 else: self.respond(404, dict(error='not found'))
             except KeyError as error: self.respond(404, dict(error=str(error)))
             except (ValueError, IndexError, AssertionError) as error: self.respond(422, dict(error=str(error) or '棋譜検証エラー'))

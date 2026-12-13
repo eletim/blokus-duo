@@ -67,6 +67,7 @@ def test_archive_filters_tests_and_never_writes(tmp_path):
     assert [r['id'] for r in source.catalog()['archive']] == ['real']
     assert source.human_game('real')['players'] == ['gen4', '人間']
     with pytest.raises(KeyError): source.human_game('test')
+    assert source.human_game('test',include_test=True)['players']==['gen4','人間']
     assert before == path.read_bytes()
 
 

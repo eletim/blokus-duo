@@ -50,7 +50,7 @@ class Live:
    if active and state:
     generation=state['models'][state['latest_seat']]['generation']
     pending=[p.stem for folder in ['komi4-width8','komi4-width8-next'] for p in (ROOT/'artifacts'/folder/'training').glob('g*-1751401.json') if int(p.stem.split('-')[0][1:])>generation]
-   return dict(pending_new=bool(pending),validating=bool(self.scanner and self.scanner.poll() is None),active=active,pid=self.proc.pid if active else None,reason=self.reason,subscribers=len(self.leases),registry=registry,game=state,error=read('error.json'),lease_seconds=15,at=time.time())
+   return dict(pending_new=False,validating=bool(self.scanner and self.scanner.poll() is None),active=active,pid=self.proc.pid if active else None,reason=self.reason,subscribers=len(self.leases),registry=registry,game=state,error=read('error.json'),lease_seconds=15,at=time.time())
  def action(self,d):
   with self.lock:
    client=d.get('client','');action=d.get('action')
@@ -66,7 +66,7 @@ class Live:
      write('starts.json',(handled+[operation])[-256:]);return self.status()
     if self.scanner and self.scanner.poll() is None:raise ValueError('モデル検証中です。少し待って開始してください')
     reg=read('registry.json');ids=[m['id'] for m in (reg or {}).get('models',[])]
-    if d.get('opponent') not in ids or not reg.get('latest'):raise ValueError('検証済みモデルを選択してください')
+    if d.get('opponent') not in ids or not reg.get('main'):raise ValueError('検証済みモデルを選択してください')
     self.leases[client]=time.time()+15;write('command.json',dict(session=uuid.uuid4().hex,opponent=d['opponent'],pace=1));write('lease.json',{'expires':max(self.leases.values())});(R/'error.json').unlink(missing_ok=True);(R/'state.json').unlink(missing_ok=True);self.proc=self.spawn([]);write('starts.json',(handled+[operation])[-256:]);self.reason='共有ライブ対戦'
    elif action=='pace':
     pace=float(d.get('pace',1))
