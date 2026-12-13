@@ -25,7 +25,7 @@
     "max_depth": 6,
     "komi_second": 4
   },
-  "processes": "ActiveState=active\nMainPID=3832373\nExecStart={ path=/home/eletim/blokus-duo-ai/.venv/bin/python ; argv[]=/home/eletim/blokus-duo-ai/.venv/bin/python -m blokus.web_play --host 100.95.30.96 --port 8765 --device cpu ; ignore_errors=no ; start_time=[Sun 2026-12-13 12:09:19 JST] ; stop_time=[n/a] ; pid=3832373 ; code=(null) ; status=0/0 }\nWorkingDirectory=/home/eletim/blokus-console\n\nActiveState=active\nMainPID=3832375\nExecStart={ path=/usr/bin/python3 ; argv[]=/usr/bin/python3 -m blokus.console --host 100.95.30.96 --port 8766 --artifacts /home/eletim/blokus-value-placement/artifacts --archive /home/eletim/.local/share/blokus-web/games.sqlite3 ; ignore_errors=no ; start_time=[Sun 2026-12-13 12:09:19 JST] ; stop_time=[n/a] ; pid=3832375 ; code=(null) ; status=0/0 }\nWorkingDirectory=/home/eletim/blokus-console\n",
+  "processes": "ActiveState=active\nMainPID=3837113\nExecStart={ path=/home/eletim/blokus-duo-ai/.venv/bin/python ; argv[]=/home/eletim/blokus-duo-ai/.venv/bin/python -m blokus.web_play --host 100.95.30.96 --port 8765 --device cpu ; ignore_errors=no ; start_time=[Sun 2026-12-13 12:13:40 JST] ; stop_time=[n/a] ; pid=3837113 ; code=(null) ; status=0/0 }\nWorkingDirectory=/home/eletim/blokus-console\n\nActiveState=active\nMainPID=3837105\nExecStart={ path=/usr/bin/python3 ; argv[]=/usr/bin/python3 -m blokus.console --host 100.95.30.96 --port 8766 --artifacts /home/eletim/blokus-value-placement/artifacts --archive /home/eletim/.local/share/blokus-web/games.sqlite3 ; ignore_errors=no ; start_time=[Sun 2026-12-13 12:13:40 JST] ; stop_time=[n/a] ; pid=3837105 ; code=(null) ; status=0/0 }\nWorkingDirectory=/home/eletim/blokus-console\n",
   "old_rows_unchanged": 27,
   "new_test_rows": 2,
   "production_replay": {
@@ -40,5 +40,6 @@
   },
   "live_main": "g10-frozen",
   "live_latest": "g20",
-  "live_stopped": true
+  "live_stopped": true,
+  "deployed_code_commit": "2545f0a47f5ab709788b0f16be50836f9fcb0dc1"
 }
