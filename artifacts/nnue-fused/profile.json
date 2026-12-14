@@ -1,0 +1,4272 @@
+{
+  "rows": [
+    {
+      "index": 0,
+      "phase": "early",
+      "legal": 414,
+      "timings": {
+        "python_legal": {
+          "median_us": 31.64,
+          "p95_us": 32.545500000000004
+        },
+        "native_scan_only": {
+          "median_us": 26.881,
+          "p95_us": 28.28
+        },
+        "native_scan_pack": {
+          "median_us": 31.55,
+          "p95_us": 32.125
+        },
+        "observation_all": {
+          "median_us": 55.81,
+          "p95_us": 57.72
+        },
+        "tensor_pack": {
+          "median_us": 8.52,
+          "p95_us": 8.975
+        },
+        "conv": {
+          "median_us": 19.7,
+          "p95_us": 20.0655
+        },
+        "global": {
+          "median_us": 6.9,
+          "p95_us": 7.045
+        },
+        "position_gather": {
+          "median_us": 15.731,
+          "p95_us": 16.0405
+        },
+        "local_gather": {
+          "median_us": 21.221,
+          "p95_us": 21.45
+        },
+        "candidate_concat": {
+          "median_us": 9.04,
+          "p95_us": 9.175
+        },
+        "policy_linear1": {
+          "median_us": 59.871,
+          "p95_us": 61.105000000000004
+        },
+        "policy_tanh": {
+          "median_us": 42.15,
+          "p95_us": 43.57
+        },
+        "policy_linear2": {
+          "median_us": 4.39,
+          "p95_us": 4.535
+        },
+        "rank": {
+          "median_us": 3.81,
+          "p95_us": 3.865
+        },
+        "eager_total": {
+          "median_us": 212.32,
+          "p95_us": 217.916
+        },
+        "traced_total": {
+          "median_us": 184.45,
+          "p95_us": 191.2305
+        }
+      }
+    },
+    {
+      "index": 1,
+      "phase": "early",
+      "legal": 414,
+      "timings": {
+        "python_legal": {
+          "median_us": 32.53,
+          "p95_us": 32.92
+        },
+        "native_scan_only": {
+          "median_us": 24.87,
+          "p95_us": 26.29
+        },
+        "native_scan_pack": {
+          "median_us": 28.99,
+          "p95_us": 29.515
+        },
+        "observation_all": {
+          "median_us": 53.68,
+          "p95_us": 56.0755
+        },
+        "tensor_pack": {
+          "median_us": 8.54,
+          "p95_us": 8.96
+        },
+        "conv": {
+          "median_us": 19.39,
+          "p95_us": 19.68
+        },
+        "global": {
+          "median_us": 6.73,
+          "p95_us": 6.9350000000000005
+        },
+        "position_gather": {
+          "median_us": 15.3,
+          "p95_us": 15.6
+        },
+        "local_gather": {
+          "median_us": 20.74,
+          "p95_us": 20.979999999999997
+        },
+        "candidate_concat": {
+          "median_us": 8.93,
+          "p95_us": 9.11
+        },
+        "policy_linear1": {
+          "median_us": 59.77,
+          "p95_us": 61.55
+        },
+        "policy_tanh": {
+          "median_us": 42.65,
+          "p95_us": 43.625
+        },
+        "policy_linear2": {
+          "median_us": 4.24,
+          "p95_us": 4.33
+        },
+        "rank": {
+          "median_us": 3.88,
+          "p95_us": 3.92
+        },
+        "eager_total": {
+          "median_us": 212.251,
+          "p95_us": 231.19549999999998
+        },
+        "traced_total": {
+          "median_us": 184.51,
+          "p95_us": 189.906
+        }
+      }
+    },
+    {
+      "index": 2,
+      "phase": "early",
+      "legal": 521,
+      "timings": {
+        "python_legal": {
+          "median_us": 157.18,
+          "p95_us": 164.65
+        },
+        "native_scan_only": {
+          "median_us": 22.74,
+          "p95_us": 23.665
+        },
+        "native_scan_pack": {
+          "median_us": 27.37,
+          "p95_us": 27.835
+        },
+        "observation_all": {
+          "median_us": 57.33,
+          "p95_us": 59.235
+        },
+        "tensor_pack": {
+          "median_us": 8.81,
+          "p95_us": 9.235
+        },
+        "conv": {
+          "median_us": 19.2,
+          "p95_us": 19.685
+        },
+        "global": {
+          "median_us": 6.64,
+          "p95_us": 6.745
+        },
+        "position_gather": {
+          "median_us": 17.72,
+          "p95_us": 18.3155
+        },
+        "local_gather": {
+          "median_us": 24.85,
+          "p95_us": 25.455
+        },
+        "candidate_concat": {
+          "median_us": 9.63,
+          "p95_us": 9.809999999999999
+        },
+        "policy_linear1": {
+          "median_us": 74.59,
+          "p95_us": 76.03
+        },
+        "policy_tanh": {
+          "median_us": 53.71,
+          "p95_us": 54.535
+        },
+        "policy_linear2": {
+          "median_us": 4.48,
+          "p95_us": 4.63
+        },
+        "rank": {
+          "median_us": 4.43,
+          "p95_us": 4.525
+        },
+        "eager_total": {
+          "median_us": 246.371,
+          "p95_us": 249.351
+        },
+        "traced_total": {
+          "median_us": 218.201,
+          "p95_us": 226.006
+        }
+      }
+    },
+    {
+      "index": 3,
+      "phase": "early",
+      "legal": 479,
+      "timings": {
+        "python_legal": {
+          "median_us": 160.44,
+          "p95_us": 163.971
+        },
+        "native_scan_only": {
+          "median_us": 21.95,
+          "p95_us": 22.915
+        },
+        "native_scan_pack": {
+          "median_us": 26.67,
+          "p95_us": 27.485
+        },
+        "observation_all": {
+          "median_us": 55.821,
+          "p95_us": 58.775499999999994
+        },
+        "tensor_pack": {
+          "median_us": 8.62,
+          "p95_us": 9.185
+        },
+        "conv": {
+          "median_us": 19.25,
+          "p95_us": 19.625
+        },
+        "global": {
+          "median_us": 6.631,
+          "p95_us": 6.805
+        },
+        "position_gather": {
+          "median_us": 16.83,
+          "p95_us": 17.049999999999997
+        },
+        "local_gather": {
+          "median_us": 23.26,
+          "p95_us": 23.555
+        },
+        "candidate_concat": {
+          "median_us": 9.37,
+          "p95_us": 9.5
+        },
+        "policy_linear1": {
+          "median_us": 69.02,
+          "p95_us": 70.33500000000001
+        },
+        "policy_tanh": {
+          "median_us": 49.52,
+          "p95_us": 50.555
+        },
+        "policy_linear2": {
+          "median_us": 4.38,
+          "p95_us": 4.4405
+        },
+        "rank": {
+          "median_us": 4.15,
+          "p95_us": 4.29
+        },
+        "eager_total": {
+          "median_us": 231.88,
+          "p95_us": 236.77100000000002
+        },
+        "traced_total": {
+          "median_us": 204.871,
+          "p95_us": 213.2855
+        }
+      }
+    },
+    {
+      "index": 4,
+      "phase": "early",
+      "legal": 613,
+      "timings": {
+        "python_legal": {
+          "median_us": 213.99,
+          "p95_us": 218.17000000000002
+        },
+        "native_scan_only": {
+          "median_us": 21.01,
+          "p95_us": 21.509999999999998
+        },
+        "native_scan_pack": {
+          "median_us": 26.93,
+          "p95_us": 27.799999999999997
+        },
+        "observation_all": {
+          "median_us": 62.18,
+          "p95_us": 64.8655
+        },
+        "tensor_pack": {
+          "median_us": 9.0,
+          "p95_us": 9.695
+        },
+        "conv": {
+          "median_us": 19.22,
+          "p95_us": 19.415
+        },
+        "global": {
+          "median_us": 6.65,
+          "p95_us": 7.045
+        },
+        "position_gather": {
+          "median_us": 19.6,
+          "p95_us": 19.86
+        },
+        "local_gather": {
+          "median_us": 28.44,
+          "p95_us": 28.53
+        },
+        "candidate_concat": {
+          "median_us": 10.75,
+          "p95_us": 10.86
+        },
+        "policy_linear1": {
+          "median_us": 87.111,
+          "p95_us": 89.5505
+        },
+        "policy_tanh": {
+          "median_us": 63.2,
+          "p95_us": 64.395
+        },
+        "policy_linear2": {
+          "median_us": 4.71,
+          "p95_us": 5.029999999999999
+        },
+        "rank": {
+          "median_us": 4.87,
+          "p95_us": 4.96
+        },
+        "eager_total": {
+          "median_us": 275.051,
+          "p95_us": 279.4255
+        },
+        "traced_total": {
+          "median_us": 246.211,
+          "p95_us": 249.856
+        }
+      }
+    },
+    {
+      "index": 5,
+      "phase": "early",
+      "legal": 612,
+      "timings": {
+        "python_legal": {
+          "median_us": 246.921,
+          "p95_us": 254.4105
+        },
+        "native_scan_only": {
+          "median_us": 22.66,
+          "p95_us": 23.259999999999998
+        },
+        "native_scan_pack": {
+          "median_us": 27.2,
+          "p95_us": 29.415
+        },
+        "observation_all": {
+          "median_us": 63.06,
+          "p95_us": 66.50999999999999
+        },
+        "tensor_pack": {
+          "median_us": 9.0,
+          "p95_us": 9.89
+        },
+        "conv": {
+          "median_us": 18.99,
+          "p95_us": 19.275
+        },
+        "global": {
+          "median_us": 6.64,
+          "p95_us": 6.835
+        },
+        "position_gather": {
+          "median_us": 19.81,
+          "p95_us": 19.995
+        },
+        "local_gather": {
+          "median_us": 28.36,
+          "p95_us": 28.435000000000002
+        },
+        "candidate_concat": {
+          "median_us": 10.56,
+          "p95_us": 10.835
+        },
+        "policy_linear1": {
+          "median_us": 86.511,
+          "p95_us": 87.80000000000001
+        },
+        "policy_tanh": {
+          "median_us": 63.11,
+          "p95_us": 65.305
+        },
+        "policy_linear2": {
+          "median_us": 4.71,
+          "p95_us": 5.045
+        },
+        "rank": {
+          "median_us": 4.84,
+          "p95_us": 4.945
+        },
+        "eager_total": {
+          "median_us": 274.68,
+          "p95_us": 286.565
+        },
+        "traced_total": {
+          "median_us": 245.88,
+          "p95_us": 251.786
+        }
+      }
+    },
+    {
+      "index": 6,
+      "phase": "early",
+      "legal": 466,
+      "timings": {
+        "python_legal": {
+          "median_us": 228.831,
+          "p95_us": 235.3305
+        },
+        "native_scan_only": {
+          "median_us": 20.27,
+          "p95_us": 22.515
+        },
+        "native_scan_pack": {
+          "median_us": 24.23,
+          "p95_us": 25.27
+        },
+        "observation_all": {
+          "median_us": 56.44,
+          "p95_us": 60.1605
+        },
+        "tensor_pack": {
+          "median_us": 8.72,
+          "p95_us": 9.305
+        },
+        "conv": {
+          "median_us": 19.38,
+          "p95_us": 19.585
+        },
+        "global": {
+          "median_us": 6.68,
+          "p95_us": 6.890000000000001
+        },
+        "position_gather": {
+          "median_us": 16.36,
+          "p95_us": 16.630000000000003
+        },
+        "local_gather": {
+          "median_us": 22.76,
+          "p95_us": 23.2455
+        },
+        "candidate_concat": {
+          "median_us": 9.23,
+          "p95_us": 9.52
+        },
+        "policy_linear1": {
+          "median_us": 66.51,
+          "p95_us": 68.2955
+        },
+        "policy_tanh": {
+          "median_us": 48.16,
+          "p95_us": 49.185500000000005
+        },
+        "policy_linear2": {
+          "median_us": 4.31,
+          "p95_us": 4.395
+        },
+        "rank": {
+          "median_us": 4.1,
+          "p95_us": 4.195
+        },
+        "eager_total": {
+          "median_us": 227.29,
+          "p95_us": 230.85000000000002
+        },
+        "traced_total": {
+          "median_us": 200.59,
+          "p95_us": 204.076
+        }
+      }
+    },
+    {
+      "index": 7,
+      "phase": "early",
+      "legal": 545,
+      "timings": {
+        "python_legal": {
+          "median_us": 297.59,
+          "p95_us": 324.6655
+        },
+        "native_scan_only": {
+          "median_us": 19.57,
+          "p95_us": 21.355
+        },
+        "native_scan_pack": {
+          "median_us": 25.04,
+          "p95_us": 25.884999999999998
+        },
+        "observation_all": {
+          "median_us": 60.17,
+          "p95_us": 62.31
+        },
+        "tensor_pack": {
+          "median_us": 8.91,
+          "p95_us": 9.07
+        },
+        "conv": {
+          "median_us": 19.06,
+          "p95_us": 19.36
+        },
+        "global": {
+          "median_us": 6.64,
+          "p95_us": 6.735
+        },
+        "position_gather": {
+          "median_us": 18.3,
+          "p95_us": 18.700000000000003
+        },
+        "local_gather": {
+          "median_us": 25.76,
+          "p95_us": 25.87
+        },
+        "candidate_concat": {
+          "median_us": 10.11,
+          "p95_us": 10.184999999999999
+        },
+        "policy_linear1": {
+          "median_us": 78.19,
+          "p95_us": 79.2305
+        },
+        "policy_tanh": {
+          "median_us": 56.15,
+          "p95_us": 57.3505
+        },
+        "policy_linear2": {
+          "median_us": 4.54,
+          "p95_us": 4.65
+        },
+        "rank": {
+          "median_us": 4.75,
+          "p95_us": 4.845
+        },
+        "eager_total": {
+          "median_us": 253.351,
+          "p95_us": 256.866
+        },
+        "traced_total": {
+          "median_us": 226.201,
+          "p95_us": 232.1455
+        }
+      }
+    },
+    {
+      "index": 8,
+      "phase": "early",
+      "legal": 467,
+      "timings": {
+        "python_legal": {
+          "median_us": 231.251,
+          "p95_us": 257.48
+        },
+        "native_scan_only": {
+          "median_us": 19.38,
+          "p95_us": 19.7955
+        },
+        "native_scan_pack": {
+          "median_us": 23.62,
+          "p95_us": 24.075
+        },
+        "observation_all": {
+          "median_us": 56.58,
+          "p95_us": 59.455
+        },
+        "tensor_pack": {
+          "median_us": 8.63,
+          "p95_us": 8.935
+        },
+        "conv": {
+          "median_us": 19.14,
+          "p95_us": 19.395000000000003
+        },
+        "global": {
+          "median_us": 6.62,
+          "p95_us": 6.75
+        },
+        "position_gather": {
+          "median_us": 16.17,
+          "p95_us": 16.439999999999998
+        },
+        "local_gather": {
+          "median_us": 22.76,
+          "p95_us": 22.835
+        },
+        "candidate_concat": {
+          "median_us": 9.11,
+          "p95_us": 9.245000000000001
+        },
+        "policy_linear1": {
+          "median_us": 66.78,
+          "p95_us": 69.1
+        },
+        "policy_tanh": {
+          "median_us": 48.21,
+          "p95_us": 48.3455
+        },
+        "policy_linear2": {
+          "median_us": 4.34,
+          "p95_us": 4.395
+        },
+        "rank": {
+          "median_us": 4.19,
+          "p95_us": 4.275
+        },
+        "eager_total": {
+          "median_us": 228.08,
+          "p95_us": 233.556
+        },
+        "traced_total": {
+          "median_us": 201.491,
+          "p95_us": 204.735
+        }
+      }
+    },
+    {
+      "index": 9,
+      "phase": "early",
+      "legal": 341,
+      "timings": {
+        "python_legal": {
+          "median_us": 241.1,
+          "p95_us": 256.6355
+        },
+        "native_scan_only": {
+          "median_us": 18.38,
+          "p95_us": 19.505
+        },
+        "native_scan_pack": {
+          "median_us": 21.81,
+          "p95_us": 22.32
+        },
+        "observation_all": {
+          "median_us": 51.17,
+          "p95_us": 53.9105
+        },
+        "tensor_pack": {
+          "median_us": 8.33,
+          "p95_us": 8.9
+        },
+        "conv": {
+          "median_us": 19.32,
+          "p95_us": 19.555
+        },
+        "global": {
+          "median_us": 6.7,
+          "p95_us": 6.859999999999999
+        },
+        "position_gather": {
+          "median_us": 13.13,
+          "p95_us": 13.774999999999999
+        },
+        "local_gather": {
+          "median_us": 17.85,
+          "p95_us": 17.985
+        },
+        "candidate_concat": {
+          "median_us": 7.96,
+          "p95_us": 8.075
+        },
+        "policy_linear1": {
+          "median_us": 49.72,
+          "p95_us": 50.73
+        },
+        "policy_tanh": {
+          "median_us": 35.42,
+          "p95_us": 35.525
+        },
+        "policy_linear2": {
+          "median_us": 3.89,
+          "p95_us": 3.9850000000000003
+        },
+        "rank": {
+          "median_us": 3.7,
+          "p95_us": 3.7800000000000002
+        },
+        "eager_total": {
+          "median_us": 186.711,
+          "p95_us": 191.22500000000002
+        },
+        "traced_total": {
+          "median_us": 160.31,
+          "p95_us": 164.166
+        }
+      }
+    },
+    {
+      "index": 10,
+      "phase": "early",
+      "legal": 296,
+      "timings": {
+        "python_legal": {
+          "median_us": 239.961,
+          "p95_us": 250.0655
+        },
+        "native_scan_only": {
+          "median_us": 18.36,
+          "p95_us": 19.0
+        },
+        "native_scan_pack": {
+          "median_us": 21.31,
+          "p95_us": 22.65
+        },
+        "observation_all": {
+          "median_us": 49.98,
+          "p95_us": 52.56
+        },
+        "tensor_pack": {
+          "median_us": 8.17,
+          "p95_us": 8.370000000000001
+        },
+        "conv": {
+          "median_us": 19.09,
+          "p95_us": 19.585
+        },
+        "global": {
+          "median_us": 6.62,
+          "p95_us": 6.765000000000001
+        },
+        "position_gather": {
+          "median_us": 12.04,
+          "p95_us": 12.235
+        },
+        "local_gather": {
+          "median_us": 16.14,
+          "p95_us": 16.259999999999998
+        },
+        "candidate_concat": {
+          "median_us": 7.58,
+          "p95_us": 8.01
+        },
+        "policy_linear1": {
+          "median_us": 42.99,
+          "p95_us": 44.950500000000005
+        },
+        "policy_tanh": {
+          "median_us": 30.83,
+          "p95_us": 30.94
+        },
+        "policy_linear2": {
+          "median_us": 3.76,
+          "p95_us": 4.115
+        },
+        "rank": {
+          "median_us": 3.43,
+          "p95_us": 3.4850000000000003
+        },
+        "eager_total": {
+          "median_us": 171.751,
+          "p95_us": 175.3105
+        },
+        "traced_total": {
+          "median_us": 146.18,
+          "p95_us": 148.8705
+        }
+      }
+    },
+    {
+      "index": 11,
+      "phase": "early",
+      "legal": 237,
+      "timings": {
+        "python_legal": {
+          "median_us": 278.561,
+          "p95_us": 305.131
+        },
+        "native_scan_only": {
+          "median_us": 17.08,
+          "p95_us": 18.03
+        },
+        "native_scan_pack": {
+          "median_us": 19.37,
+          "p95_us": 19.92
+        },
+        "observation_all": {
+          "median_us": 47.22,
+          "p95_us": 49.4405
+        },
+        "tensor_pack": {
+          "median_us": 8.02,
+          "p95_us": 8.295
+        },
+        "conv": {
+          "median_us": 19.24,
+          "p95_us": 19.7405
+        },
+        "global": {
+          "median_us": 6.7,
+          "p95_us": 6.78
+        },
+        "position_gather": {
+          "median_us": 10.69,
+          "p95_us": 11.000499999999999
+        },
+        "local_gather": {
+          "median_us": 13.82,
+          "p95_us": 13.91
+        },
+        "candidate_concat": {
+          "median_us": 7.061,
+          "p95_us": 7.115
+        },
+        "policy_linear1": {
+          "median_us": 35.69,
+          "p95_us": 36.47
+        },
+        "policy_tanh": {
+          "median_us": 24.79,
+          "p95_us": 24.915
+        },
+        "policy_linear2": {
+          "median_us": 3.53,
+          "p95_us": 3.66
+        },
+        "rank": {
+          "median_us": 3.18,
+          "p95_us": 3.255
+        },
+        "eager_total": {
+          "median_us": 152.661,
+          "p95_us": 159.625
+        },
+        "traced_total": {
+          "median_us": 126.941,
+          "p95_us": 130.89499999999998
+        }
+      }
+    },
+    {
+      "index": 12,
+      "phase": "middle",
+      "legal": 138,
+      "timings": {
+        "python_legal": {
+          "median_us": 222.151,
+          "p95_us": 242.3155
+        },
+        "native_scan_only": {
+          "median_us": 16.55,
+          "p95_us": 17.445
+        },
+        "native_scan_pack": {
+          "median_us": 17.98,
+          "p95_us": 18.880000000000003
+        },
+        "observation_all": {
+          "median_us": 44.5,
+          "p95_us": 45.864999999999995
+        },
+        "tensor_pack": {
+          "median_us": 7.66,
+          "p95_us": 8.165
+        },
+        "conv": {
+          "median_us": 19.27,
+          "p95_us": 19.58
+        },
+        "global": {
+          "median_us": 6.57,
+          "p95_us": 6.755
+        },
+        "position_gather": {
+          "median_us": 8.25,
+          "p95_us": 8.385
+        },
+        "local_gather": {
+          "median_us": 10.0,
+          "p95_us": 10.075
+        },
+        "candidate_concat": {
+          "median_us": 6.07,
+          "p95_us": 6.155
+        },
+        "policy_linear1": {
+          "median_us": 21.91,
+          "p95_us": 22.6
+        },
+        "policy_tanh": {
+          "median_us": 14.77,
+          "p95_us": 14.85
+        },
+        "policy_linear2": {
+          "median_us": 3.26,
+          "p95_us": 3.295
+        },
+        "rank": {
+          "median_us": 2.83,
+          "p95_us": 2.865
+        },
+        "eager_total": {
+          "median_us": 119.491,
+          "p95_us": 124.725
+        },
+        "traced_total": {
+          "median_us": 94.36,
+          "p95_us": 97.505
+        }
+      }
+    },
+    {
+      "index": 13,
+      "phase": "middle",
+      "legal": 226,
+      "timings": {
+        "python_legal": {
+          "median_us": 313.33,
+          "p95_us": 344.906
+        },
+        "native_scan_only": {
+          "median_us": 15.68,
+          "p95_us": 16.115000000000002
+        },
+        "native_scan_pack": {
+          "median_us": 17.33,
+          "p95_us": 18.505
+        },
+        "observation_all": {
+          "median_us": 48.05,
+          "p95_us": 51.584999999999994
+        },
+        "tensor_pack": {
+          "median_us": 8.0,
+          "p95_us": 8.535
+        },
+        "conv": {
+          "median_us": 19.12,
+          "p95_us": 19.439999999999998
+        },
+        "global": {
+          "median_us": 6.71,
+          "p95_us": 6.9155
+        },
+        "position_gather": {
+          "median_us": 10.43,
+          "p95_us": 10.895
+        },
+        "local_gather": {
+          "median_us": 13.4,
+          "p95_us": 13.495000000000001
+        },
+        "candidate_concat": {
+          "median_us": 6.93,
+          "p95_us": 9.465
+        },
+        "policy_linear1": {
+          "median_us": 33.83,
+          "p95_us": 35.06
+        },
+        "policy_tanh": {
+          "median_us": 23.68,
+          "p95_us": 23.91
+        },
+        "policy_linear2": {
+          "median_us": 3.55,
+          "p95_us": 3.705
+        },
+        "rank": {
+          "median_us": 3.091,
+          "p95_us": 3.16
+        },
+        "eager_total": {
+          "median_us": 149.09,
+          "p95_us": 152.94549999999998
+        },
+        "traced_total": {
+          "median_us": 123.211,
+          "p95_us": 129.7
+        }
+      }
+    },
+    {
+      "index": 14,
+      "phase": "middle",
+      "legal": 64,
+      "timings": {
+        "python_legal": {
+          "median_us": 172.271,
+          "p95_us": 179.1605
+        },
+        "native_scan_only": {
+          "median_us": 16.14,
+          "p95_us": 16.985
+        },
+        "native_scan_pack": {
+          "median_us": 16.56,
+          "p95_us": 17.395
+        },
+        "observation_all": {
+          "median_us": 41.84,
+          "p95_us": 43.495000000000005
+        },
+        "tensor_pack": {
+          "median_us": 7.38,
+          "p95_us": 7.675
+        },
+        "conv": {
+          "median_us": 19.07,
+          "p95_us": 19.345
+        },
+        "global": {
+          "median_us": 6.69,
+          "p95_us": 6.7855
+        },
+        "position_gather": {
+          "median_us": 6.52,
+          "p95_us": 6.98
+        },
+        "local_gather": {
+          "median_us": 7.11,
+          "p95_us": 7.195
+        },
+        "candidate_concat": {
+          "median_us": 5.41,
+          "p95_us": 5.48
+        },
+        "policy_linear1": {
+          "median_us": 11.96,
+          "p95_us": 12.4455
+        },
+        "policy_tanh": {
+          "median_us": 7.22,
+          "p95_us": 7.25
+        },
+        "policy_linear2": {
+          "median_us": 2.99,
+          "p95_us": 3.0949999999999998
+        },
+        "rank": {
+          "median_us": 2.43,
+          "p95_us": 2.465
+        },
+        "eager_total": {
+          "median_us": 94.61,
+          "p95_us": 109.096
+        },
+        "traced_total": {
+          "median_us": 68.95,
+          "p95_us": 71.41499999999999
+        }
+      }
+    },
+    {
+      "index": 15,
+      "phase": "middle",
+      "legal": 163,
+      "timings": {
+        "python_legal": {
+          "median_us": 316.601,
+          "p95_us": 345.9255
+        },
+        "native_scan_only": {
+          "median_us": 14.091,
+          "p95_us": 15.05
+        },
+        "native_scan_pack": {
+          "median_us": 16.35,
+          "p95_us": 16.485
+        },
+        "observation_all": {
+          "median_us": 45.59,
+          "p95_us": 48.22
+        },
+        "tensor_pack": {
+          "median_us": 7.82,
+          "p95_us": 8.025
+        },
+        "conv": {
+          "median_us": 19.11,
+          "p95_us": 19.505000000000003
+        },
+        "global": {
+          "median_us": 6.7,
+          "p95_us": 6.8505
+        },
+        "position_gather": {
+          "median_us": 8.86,
+          "p95_us": 9.375
+        },
+        "local_gather": {
+          "median_us": 10.92,
+          "p95_us": 10.9905
+        },
+        "candidate_concat": {
+          "median_us": 6.33,
+          "p95_us": 6.46
+        },
+        "policy_linear1": {
+          "median_us": 25.641,
+          "p95_us": 25.994999999999997
+        },
+        "policy_tanh": {
+          "median_us": 17.26,
+          "p95_us": 17.314999999999998
+        },
+        "policy_linear2": {
+          "median_us": 3.39,
+          "p95_us": 3.46
+        },
+        "rank": {
+          "median_us": 2.92,
+          "p95_us": 2.975
+        },
+        "eager_total": {
+          "median_us": 128.95,
+          "p95_us": 132.72500000000002
+        },
+        "traced_total": {
+          "median_us": 103.111,
+          "p95_us": 109.49000000000001
+        }
+      }
+    },
+    {
+      "index": 16,
+      "phase": "middle",
+      "legal": 23,
+      "timings": {
+        "python_legal": {
+          "median_us": 154.63,
+          "p95_us": 159.8155
+        },
+        "native_scan_only": {
+          "median_us": 15.48,
+          "p95_us": 16.705
+        },
+        "native_scan_pack": {
+          "median_us": 15.54,
+          "p95_us": 16.525
+        },
+        "observation_all": {
+          "median_us": 41.14,
+          "p95_us": 41.989999999999995
+        },
+        "tensor_pack": {
+          "median_us": 7.28,
+          "p95_us": 7.54
+        },
+        "conv": {
+          "median_us": 19.12,
+          "p95_us": 19.455
+        },
+        "global": {
+          "median_us": 6.78,
+          "p95_us": 6.92
+        },
+        "position_gather": {
+          "median_us": 5.46,
+          "p95_us": 5.67
+        },
+        "local_gather": {
+          "median_us": 5.5,
+          "p95_us": 5.5600000000000005
+        },
+        "candidate_concat": {
+          "median_us": 5.04,
+          "p95_us": 5.115
+        },
+        "policy_linear1": {
+          "median_us": 6.92,
+          "p95_us": 7.015
+        },
+        "policy_tanh": {
+          "median_us": 3.02,
+          "p95_us": 3.04
+        },
+        "policy_linear2": {
+          "median_us": 2.93,
+          "p95_us": 3.455
+        },
+        "rank": {
+          "median_us": 2.3,
+          "p95_us": 2.335
+        },
+        "eager_total": {
+          "median_us": 82.76,
+          "p95_us": 87.0255
+        },
+        "traced_total": {
+          "median_us": 56.57,
+          "p95_us": 61.519999999999996
+        }
+      }
+    },
+    {
+      "index": 17,
+      "phase": "middle",
+      "legal": 115,
+      "timings": {
+        "python_legal": {
+          "median_us": 283.73,
+          "p95_us": 315.6205
+        },
+        "native_scan_only": {
+          "median_us": 13.52,
+          "p95_us": 14.58
+        },
+        "native_scan_pack": {
+          "median_us": 14.82,
+          "p95_us": 14.995000000000001
+        },
+        "observation_all": {
+          "median_us": 43.66,
+          "p95_us": 46.0205
+        },
+        "tensor_pack": {
+          "median_us": 7.61,
+          "p95_us": 7.89
+        },
+        "conv": {
+          "median_us": 19.34,
+          "p95_us": 19.924999999999997
+        },
+        "global": {
+          "median_us": 6.73,
+          "p95_us": 6.84
+        },
+        "position_gather": {
+          "median_us": 7.78,
+          "p95_us": 8.305
+        },
+        "local_gather": {
+          "median_us": 9.16,
+          "p95_us": 9.215
+        },
+        "candidate_concat": {
+          "median_us": 5.89,
+          "p95_us": 5.955
+        },
+        "policy_linear1": {
+          "median_us": 19.321,
+          "p95_us": 19.93
+        },
+        "policy_tanh": {
+          "median_us": 12.44,
+          "p95_us": 12.665
+        },
+        "policy_linear2": {
+          "median_us": 3.23,
+          "p95_us": 3.385
+        },
+        "rank": {
+          "median_us": 4.11,
+          "p95_us": 4.28
+        },
+        "eager_total": {
+          "median_us": 113.56,
+          "p95_us": 202.485
+        },
+        "traced_total": {
+          "median_us": 87.68,
+          "p95_us": 91.8305
+        }
+      }
+    },
+    {
+      "index": 18,
+      "phase": "middle",
+      "legal": 20,
+      "timings": {
+        "python_legal": {
+          "median_us": 166.97,
+          "p95_us": 173.03500000000003
+        },
+        "native_scan_only": {
+          "median_us": 15.07,
+          "p95_us": 16.03
+        },
+        "native_scan_pack": {
+          "median_us": 15.12,
+          "p95_us": 17.16
+        },
+        "observation_all": {
+          "median_us": 41.33,
+          "p95_us": 44.41
+        },
+        "tensor_pack": {
+          "median_us": 7.19,
+          "p95_us": 7.35
+        },
+        "conv": {
+          "median_us": 19.23,
+          "p95_us": 19.46
+        },
+        "global": {
+          "median_us": 6.63,
+          "p95_us": 6.75
+        },
+        "position_gather": {
+          "median_us": 5.47,
+          "p95_us": 5.52
+        },
+        "local_gather": {
+          "median_us": 5.36,
+          "p95_us": 5.45
+        },
+        "candidate_concat": {
+          "median_us": 5.02,
+          "p95_us": 5.1
+        },
+        "policy_linear1": {
+          "median_us": 6.22,
+          "p95_us": 6.3100000000000005
+        },
+        "policy_tanh": {
+          "median_us": 2.7,
+          "p95_us": 3.0300000000000002
+        },
+        "policy_linear2": {
+          "median_us": 2.9,
+          "p95_us": 2.9800000000000004
+        },
+        "rank": {
+          "median_us": 2.28,
+          "p95_us": 2.325
+        },
+        "eager_total": {
+          "median_us": 80.54,
+          "p95_us": 84.88
+        },
+        "traced_total": {
+          "median_us": 55.01,
+          "p95_us": 57.905
+        }
+      }
+    },
+    {
+      "index": 19,
+      "phase": "middle",
+      "legal": 88,
+      "timings": {
+        "python_legal": {
+          "median_us": 277.601,
+          "p95_us": 309.4855
+        },
+        "native_scan_only": {
+          "median_us": 13.05,
+          "p95_us": 13.655
+        },
+        "native_scan_pack": {
+          "median_us": 14.04,
+          "p95_us": 14.204999999999998
+        },
+        "observation_all": {
+          "median_us": 42.11,
+          "p95_us": 44.1255
+        },
+        "tensor_pack": {
+          "median_us": 7.53,
+          "p95_us": 7.765
+        },
+        "conv": {
+          "median_us": 18.92,
+          "p95_us": 19.28
+        },
+        "global": {
+          "median_us": 6.74,
+          "p95_us": 6.824999999999999
+        },
+        "position_gather": {
+          "median_us": 7.02,
+          "p95_us": 7.135
+        },
+        "local_gather": {
+          "median_us": 8.02,
+          "p95_us": 8.3705
+        },
+        "candidate_concat": {
+          "median_us": 5.62,
+          "p95_us": 5.745
+        },
+        "policy_linear1": {
+          "median_us": 15.2,
+          "p95_us": 15.515
+        },
+        "policy_tanh": {
+          "median_us": 9.65,
+          "p95_us": 9.68
+        },
+        "policy_linear2": {
+          "median_us": 3.1,
+          "p95_us": 3.1799999999999997
+        },
+        "rank": {
+          "median_us": 2.52,
+          "p95_us": 2.57
+        },
+        "eager_total": {
+          "median_us": 102.62,
+          "p95_us": 106.435
+        },
+        "traced_total": {
+          "median_us": 77.24,
+          "p95_us": 81.055
+        }
+      }
+    },
+    {
+      "index": 20,
+      "phase": "middle",
+      "legal": 15,
+      "timings": {
+        "python_legal": {
+          "median_us": 141.061,
+          "p95_us": 145.77
+        },
+        "native_scan_only": {
+          "median_us": 15.08,
+          "p95_us": 15.65
+        },
+        "native_scan_pack": {
+          "median_us": 14.64,
+          "p95_us": 15.7
+        },
+        "observation_all": {
+          "median_us": 41.03,
+          "p95_us": 42.085
+        },
+        "tensor_pack": {
+          "median_us": 7.27,
+          "p95_us": 7.545
+        },
+        "conv": {
+          "median_us": 19.0,
+          "p95_us": 19.34
+        },
+        "global": {
+          "median_us": 6.67,
+          "p95_us": 7.095
+        },
+        "position_gather": {
+          "median_us": 5.18,
+          "p95_us": 5.265
+        },
+        "local_gather": {
+          "median_us": 5.15,
+          "p95_us": 5.225
+        },
+        "candidate_concat": {
+          "median_us": 4.91,
+          "p95_us": 4.99
+        },
+        "policy_linear1": {
+          "median_us": 5.85,
+          "p95_us": 6.28
+        },
+        "policy_tanh": {
+          "median_us": 2.21,
+          "p95_us": 2.2350000000000003
+        },
+        "policy_linear2": {
+          "median_us": 2.86,
+          "p95_us": 2.9450000000000003
+        },
+        "rank": {
+          "median_us": 2.26,
+          "p95_us": 2.3049999999999997
+        },
+        "eager_total": {
+          "median_us": 79.12,
+          "p95_us": 85.26050000000001
+        },
+        "traced_total": {
+          "median_us": 53.42,
+          "p95_us": 55.33
+        }
+      }
+    },
+    {
+      "index": 21,
+      "phase": "middle",
+      "legal": 48,
+      "timings": {
+        "python_legal": {
+          "median_us": 242.621,
+          "p95_us": 265.6205
+        },
+        "native_scan_only": {
+          "median_us": 12.28,
+          "p95_us": 13.11
+        },
+        "native_scan_pack": {
+          "median_us": 12.88,
+          "p95_us": 13.335
+        },
+        "observation_all": {
+          "median_us": 40.491,
+          "p95_us": 42.754999999999995
+        },
+        "tensor_pack": {
+          "median_us": 7.33,
+          "p95_us": 7.425
+        },
+        "conv": {
+          "median_us": 19.11,
+          "p95_us": 19.39
+        },
+        "global": {
+          "median_us": 6.7,
+          "p95_us": 6.865
+        },
+        "position_gather": {
+          "median_us": 6.12,
+          "p95_us": 6.5600000000000005
+        },
+        "local_gather": {
+          "median_us": 6.5,
+          "p95_us": 6.57
+        },
+        "candidate_concat": {
+          "median_us": 5.23,
+          "p95_us": 5.28
+        },
+        "policy_linear1": {
+          "median_us": 9.86,
+          "p95_us": 10.115
+        },
+        "policy_tanh": {
+          "median_us": 5.57,
+          "p95_us": 5.595
+        },
+        "policy_linear2": {
+          "median_us": 2.97,
+          "p95_us": 3.025
+        },
+        "rank": {
+          "median_us": 2.38,
+          "p95_us": 2.4
+        },
+        "eager_total": {
+          "median_us": 88.59,
+          "p95_us": 92.21549999999999
+        },
+        "traced_total": {
+          "median_us": 63.72,
+          "p95_us": 65.475
+        }
+      }
+    },
+    {
+      "index": 22,
+      "phase": "middle",
+      "legal": 17,
+      "timings": {
+        "python_legal": {
+          "median_us": 177.44,
+          "p95_us": 183.93
+        },
+        "native_scan_only": {
+          "median_us": 13.9,
+          "p95_us": 15.39
+        },
+        "native_scan_pack": {
+          "median_us": 15.02,
+          "p95_us": 15.115
+        },
+        "observation_all": {
+          "median_us": 41.68,
+          "p95_us": 43.379999999999995
+        },
+        "tensor_pack": {
+          "median_us": 7.26,
+          "p95_us": 7.5
+        },
+        "conv": {
+          "median_us": 19.13,
+          "p95_us": 19.595
+        },
+        "global": {
+          "median_us": 6.74,
+          "p95_us": 6.855
+        },
+        "position_gather": {
+          "median_us": 5.35,
+          "p95_us": 5.470000000000001
+        },
+        "local_gather": {
+          "median_us": 5.29,
+          "p95_us": 5.325
+        },
+        "candidate_concat": {
+          "median_us": 5.01,
+          "p95_us": 5.305
+        },
+        "policy_linear1": {
+          "median_us": 5.96,
+          "p95_us": 6.03
+        },
+        "policy_tanh": {
+          "median_us": 2.4,
+          "p95_us": 2.42
+        },
+        "policy_linear2": {
+          "median_us": 2.88,
+          "p95_us": 2.935
+        },
+        "rank": {
+          "median_us": 2.28,
+          "p95_us": 2.315
+        },
+        "eager_total": {
+          "median_us": 79.38,
+          "p95_us": 81.99000000000001
+        },
+        "traced_total": {
+          "median_us": 54.04,
+          "p95_us": 54.68
+        }
+      }
+    },
+    {
+      "index": 23,
+      "phase": "middle",
+      "legal": 28,
+      "timings": {
+        "python_legal": {
+          "median_us": 186.4,
+          "p95_us": 194.2355
+        },
+        "native_scan_only": {
+          "median_us": 11.7,
+          "p95_us": 12.155000000000001
+        },
+        "native_scan_pack": {
+          "median_us": 12.22,
+          "p95_us": 12.595
+        },
+        "observation_all": {
+          "median_us": 40.34,
+          "p95_us": 41.379999999999995
+        },
+        "tensor_pack": {
+          "median_us": 7.28,
+          "p95_us": 7.6
+        },
+        "conv": {
+          "median_us": 19.27,
+          "p95_us": 19.475
+        },
+        "global": {
+          "median_us": 6.72,
+          "p95_us": 7.165
+        },
+        "position_gather": {
+          "median_us": 5.6,
+          "p95_us": 5.695
+        },
+        "local_gather": {
+          "median_us": 5.69,
+          "p95_us": 5.72
+        },
+        "candidate_concat": {
+          "median_us": 5.08,
+          "p95_us": 5.21
+        },
+        "policy_linear1": {
+          "median_us": 7.23,
+          "p95_us": 7.335
+        },
+        "policy_tanh": {
+          "median_us": 3.51,
+          "p95_us": 3.54
+        },
+        "policy_linear2": {
+          "median_us": 2.92,
+          "p95_us": 3.0149999999999997
+        },
+        "rank": {
+          "median_us": 2.32,
+          "p95_us": 2.36
+        },
+        "eager_total": {
+          "median_us": 82.91,
+          "p95_us": 85.64
+        },
+        "traced_total": {
+          "median_us": 57.47,
+          "p95_us": 59.17
+        }
+      }
+    },
+    {
+      "index": 24,
+      "phase": "late",
+      "legal": 10,
+      "timings": {
+        "python_legal": {
+          "median_us": 153.76,
+          "p95_us": 159.04500000000002
+        },
+        "native_scan_only": {
+          "median_us": 12.66,
+          "p95_us": 13.6905
+        },
+        "native_scan_pack": {
+          "median_us": 12.86,
+          "p95_us": 14.155000000000001
+        },
+        "observation_all": {
+          "median_us": 40.701,
+          "p95_us": 42.175
+        },
+        "tensor_pack": {
+          "median_us": 7.22,
+          "p95_us": 7.380000000000001
+        },
+        "conv": {
+          "median_us": 19.231,
+          "p95_us": 19.485
+        },
+        "global": {
+          "median_us": 6.66,
+          "p95_us": 6.789999999999999
+        },
+        "position_gather": {
+          "median_us": 5.08,
+          "p95_us": 5.1850000000000005
+        },
+        "local_gather": {
+          "median_us": 4.92,
+          "p95_us": 4.995
+        },
+        "candidate_concat": {
+          "median_us": 4.87,
+          "p95_us": 4.925
+        },
+        "policy_linear1": {
+          "median_us": 5.0,
+          "p95_us": 5.095000000000001
+        },
+        "policy_tanh": {
+          "median_us": 1.69,
+          "p95_us": 1.7149999999999999
+        },
+        "policy_linear2": {
+          "median_us": 2.83,
+          "p95_us": 2.965
+        },
+        "rank": {
+          "median_us": 2.22,
+          "p95_us": 2.275
+        },
+        "eager_total": {
+          "median_us": 76.76,
+          "p95_us": 80.03999999999999
+        },
+        "traced_total": {
+          "median_us": 51.5,
+          "p95_us": 54.7
+        }
+      }
+    },
+    {
+      "index": 25,
+      "phase": "late",
+      "legal": 11,
+      "timings": {
+        "python_legal": {
+          "median_us": 141.52,
+          "p95_us": 147.005
+        },
+        "native_scan_only": {
+          "median_us": 10.97,
+          "p95_us": 11.43
+        },
+        "native_scan_pack": {
+          "median_us": 11.28,
+          "p95_us": 11.44
+        },
+        "observation_all": {
+          "median_us": 40.481,
+          "p95_us": 42.17
+        },
+        "tensor_pack": {
+          "median_us": 7.16,
+          "p95_us": 7.4350000000000005
+        },
+        "conv": {
+          "median_us": 19.14,
+          "p95_us": 19.82
+        },
+        "global": {
+          "median_us": 6.72,
+          "p95_us": 6.855
+        },
+        "position_gather": {
+          "median_us": 5.04,
+          "p95_us": 5.135
+        },
+        "local_gather": {
+          "median_us": 4.94,
+          "p95_us": 5.029999999999999
+        },
+        "candidate_concat": {
+          "median_us": 4.93,
+          "p95_us": 5.07
+        },
+        "policy_linear1": {
+          "median_us": 5.33,
+          "p95_us": 5.46
+        },
+        "policy_tanh": {
+          "median_us": 1.78,
+          "p95_us": 1.81
+        },
+        "policy_linear2": {
+          "median_us": 2.85,
+          "p95_us": 2.9800000000000004
+        },
+        "rank": {
+          "median_us": 2.23,
+          "p95_us": 2.26
+        },
+        "eager_total": {
+          "median_us": 76.561,
+          "p95_us": 79.945
+        },
+        "traced_total": {
+          "median_us": 51.78,
+          "p95_us": 53.36
+        }
+      }
+    },
+    {
+      "index": 26,
+      "phase": "late",
+      "legal": 10,
+      "timings": {
+        "python_legal": {
+          "median_us": 161.091,
+          "p95_us": 166.425
+        },
+        "native_scan_only": {
+          "median_us": 13.29,
+          "p95_us": 13.684999999999999
+        },
+        "native_scan_pack": {
+          "median_us": 13.65,
+          "p95_us": 14.020499999999998
+        },
+        "observation_all": {
+          "median_us": 40.99,
+          "p95_us": 42.545
+        },
+        "tensor_pack": {
+          "median_us": 7.12,
+          "p95_us": 7.7
+        },
+        "conv": {
+          "median_us": 19.34,
+          "p95_us": 19.560499999999998
+        },
+        "global": {
+          "median_us": 6.67,
+          "p95_us": 6.835
+        },
+        "position_gather": {
+          "median_us": 5.05,
+          "p95_us": 5.175000000000001
+        },
+        "local_gather": {
+          "median_us": 4.92,
+          "p95_us": 4.985
+        },
+        "candidate_concat": {
+          "median_us": 4.9,
+          "p95_us": 4.975
+        },
+        "policy_linear1": {
+          "median_us": 4.95,
+          "p95_us": 5.085
+        },
+        "policy_tanh": {
+          "median_us": 1.68,
+          "p95_us": 1.72
+        },
+        "policy_linear2": {
+          "median_us": 2.83,
+          "p95_us": 2.865
+        },
+        "rank": {
+          "median_us": 2.22,
+          "p95_us": 2.2649999999999997
+        },
+        "eager_total": {
+          "median_us": 76.42,
+          "p95_us": 80.186
+        },
+        "traced_total": {
+          "median_us": 51.59,
+          "p95_us": 54.336
+        }
+      }
+    },
+    {
+      "index": 27,
+      "phase": "late",
+      "legal": 10,
+      "timings": {
+        "python_legal": {
+          "median_us": 144.37,
+          "p95_us": 151.92
+        },
+        "native_scan_only": {
+          "median_us": 10.4,
+          "p95_us": 10.6705
+        },
+        "native_scan_pack": {
+          "median_us": 10.75,
+          "p95_us": 10.920000000000002
+        },
+        "observation_all": {
+          "median_us": 38.69,
+          "p95_us": 40.055499999999995
+        },
+        "tensor_pack": {
+          "median_us": 7.19,
+          "p95_us": 7.65
+        },
+        "conv": {
+          "median_us": 19.18,
+          "p95_us": 19.43
+        },
+        "global": {
+          "median_us": 6.78,
+          "p95_us": 6.875
+        },
+        "position_gather": {
+          "median_us": 5.13,
+          "p95_us": 5.605
+        },
+        "local_gather": {
+          "median_us": 4.95,
+          "p95_us": 5.000500000000001
+        },
+        "candidate_concat": {
+          "median_us": 4.89,
+          "p95_us": 5.0
+        },
+        "policy_linear1": {
+          "median_us": 4.97,
+          "p95_us": 5.07
+        },
+        "policy_tanh": {
+          "median_us": 1.67,
+          "p95_us": 1.6955
+        },
+        "policy_linear2": {
+          "median_us": 2.84,
+          "p95_us": 2.965
+        },
+        "rank": {
+          "median_us": 2.22,
+          "p95_us": 2.275
+        },
+        "eager_total": {
+          "median_us": 76.2,
+          "p95_us": 81.435
+        },
+        "traced_total": {
+          "median_us": 51.33,
+          "p95_us": 52.065
+        }
+      }
+    },
+    {
+      "index": 28,
+      "phase": "late",
+      "legal": 1,
+      "timings": {
+        "python_legal": {
+          "median_us": 132.831,
+          "p95_us": 135.25549999999998
+        },
+        "native_scan_only": {
+          "median_us": 10.35,
+          "p95_us": 10.585
+        },
+        "native_scan_pack": {
+          "median_us": 10.53,
+          "p95_us": 10.735
+        },
+        "observation_all": {
+          "median_us": 39.361,
+          "p95_us": 40.6605
+        },
+        "tensor_pack": {
+          "median_us": 7.13,
+          "p95_us": 7.345000000000001
+        },
+        "conv": {
+          "median_us": 19.25,
+          "p95_us": 19.525
+        },
+        "global": {
+          "median_us": 6.82,
+          "p95_us": 7.2
+        },
+        "position_gather": {
+          "median_us": 4.76,
+          "p95_us": 4.84
+        },
+        "local_gather": {
+          "median_us": 4.45,
+          "p95_us": 4.5649999999999995
+        },
+        "candidate_concat": {
+          "median_us": 2.63,
+          "p95_us": 2.6950000000000003
+        },
+        "policy_linear1": {
+          "median_us": 3.25,
+          "p95_us": 3.3449999999999998
+        },
+        "policy_tanh": {
+          "median_us": 0.69,
+          "p95_us": 0.715
+        },
+        "policy_linear2": {
+          "median_us": 2.76,
+          "p95_us": 2.85
+        },
+        "rank": {
+          "median_us": 2.24,
+          "p95_us": 2.325
+        },
+        "eager_total": {
+          "median_us": 68.75,
+          "p95_us": 71.885
+        },
+        "traced_total": {
+          "median_us": 44.36,
+          "p95_us": 46.474999999999994
+        }
+      }
+    },
+    {
+      "index": 29,
+      "phase": "late",
+      "legal": 6,
+      "timings": {
+        "python_legal": {
+          "median_us": 134.011,
+          "p95_us": 137.54500000000002
+        },
+        "native_scan_only": {
+          "median_us": 12.18,
+          "p95_us": 12.885
+        },
+        "native_scan_pack": {
+          "median_us": 12.391,
+          "p95_us": 12.645
+        },
+        "observation_all": {
+          "median_us": 38.56,
+          "p95_us": 39.86
+        },
+        "tensor_pack": {
+          "median_us": 7.12,
+          "p95_us": 7.265000000000001
+        },
+        "conv": {
+          "median_us": 19.13,
+          "p95_us": 19.475
+        },
+        "global": {
+          "median_us": 6.68,
+          "p95_us": 6.779999999999999
+        },
+        "position_gather": {
+          "median_us": 4.92,
+          "p95_us": 5.01
+        },
+        "local_gather": {
+          "median_us": 4.72,
+          "p95_us": 5.105
+        },
+        "candidate_concat": {
+          "median_us": 4.87,
+          "p95_us": 4.955
+        },
+        "policy_linear1": {
+          "median_us": 4.45,
+          "p95_us": 4.5649999999999995
+        },
+        "policy_tanh": {
+          "median_us": 1.26,
+          "p95_us": 1.28
+        },
+        "policy_linear2": {
+          "median_us": 2.85,
+          "p95_us": 2.96
+        },
+        "rank": {
+          "median_us": 2.21,
+          "p95_us": 2.26
+        },
+        "eager_total": {
+          "median_us": 75.2,
+          "p95_us": 79.785
+        },
+        "traced_total": {
+          "median_us": 49.93,
+          "p95_us": 52.9555
+        }
+      }
+    },
+    {
+      "index": 30,
+      "phase": "late",
+      "legal": 4,
+      "timings": {
+        "python_legal": {
+          "median_us": 75.42,
+          "p95_us": 78.45
+        },
+        "native_scan_only": {
+          "median_us": 12.07,
+          "p95_us": 13.120000000000001
+        },
+        "native_scan_pack": {
+          "median_us": 11.6,
+          "p95_us": 13.04
+        },
+        "observation_all": {
+          "median_us": 38.24,
+          "p95_us": 41.489999999999995
+        },
+        "tensor_pack": {
+          "median_us": 7.18,
+          "p95_us": 7.305
+        },
+        "conv": {
+          "median_us": 19.09,
+          "p95_us": 19.465
+        },
+        "global": {
+          "median_us": 6.78,
+          "p95_us": 6.9105
+        },
+        "position_gather": {
+          "median_us": 4.87,
+          "p95_us": 4.94
+        },
+        "local_gather": {
+          "median_us": 4.61,
+          "p95_us": 4.6850000000000005
+        },
+        "candidate_concat": {
+          "median_us": 4.84,
+          "p95_us": 4.945
+        },
+        "policy_linear1": {
+          "median_us": 3.96,
+          "p95_us": 4.0649999999999995
+        },
+        "policy_tanh": {
+          "median_us": 1.01,
+          "p95_us": 1.03
+        },
+        "policy_linear2": {
+          "median_us": 2.81,
+          "p95_us": 2.8499999999999996
+        },
+        "rank": {
+          "median_us": 2.21,
+          "p95_us": 2.2649999999999997
+        },
+        "eager_total": {
+          "median_us": 73.731,
+          "p95_us": 76.0155
+        },
+        "traced_total": {
+          "median_us": 49.171,
+          "p95_us": 52.06
+        }
+      }
+    },
+    {
+      "index": 31,
+      "phase": "late",
+      "legal": 1,
+      "timings": {
+        "python_legal": {
+          "median_us": 147.35,
+          "p95_us": 153.9855
+        },
+        "native_scan_only": {
+          "median_us": 11.2,
+          "p95_us": 11.74
+        },
+        "native_scan_pack": {
+          "median_us": 11.44,
+          "p95_us": 11.605
+        },
+        "observation_all": {
+          "median_us": 37.66,
+          "p95_us": 38.260000000000005
+        },
+        "tensor_pack": {
+          "median_us": 7.13,
+          "p95_us": 7.37
+        },
+        "conv": {
+          "median_us": 19.16,
+          "p95_us": 19.345
+        },
+        "global": {
+          "median_us": 6.64,
+          "p95_us": 6.73
+        },
+        "position_gather": {
+          "median_us": 4.71,
+          "p95_us": 4.83
+        },
+        "local_gather": {
+          "median_us": 4.44,
+          "p95_us": 4.525
+        },
+        "candidate_concat": {
+          "median_us": 2.64,
+          "p95_us": 2.705
+        },
+        "policy_linear1": {
+          "median_us": 3.23,
+          "p95_us": 3.325
+        },
+        "policy_tanh": {
+          "median_us": 0.68,
+          "p95_us": 0.725
+        },
+        "policy_linear2": {
+          "median_us": 2.76,
+          "p95_us": 2.87
+        },
+        "rank": {
+          "median_us": 2.24,
+          "p95_us": 2.28
+        },
+        "eager_total": {
+          "median_us": 69.291,
+          "p95_us": 75.065
+        },
+        "traced_total": {
+          "median_us": 44.47,
+          "p95_us": 48.43000000000001
+        }
+      }
+    },
+    {
+      "index": 32,
+      "phase": "late",
+      "legal": 4,
+      "timings": {
+        "python_legal": {
+          "median_us": 76.52,
+          "p95_us": 78.725
+        },
+        "native_scan_only": {
+          "median_us": 11.13,
+          "p95_us": 11.77
+        },
+        "native_scan_pack": {
+          "median_us": 11.33,
+          "p95_us": 11.465499999999999
+        },
+        "observation_all": {
+          "median_us": 39.21,
+          "p95_us": 41.805
+        },
+        "tensor_pack": {
+          "median_us": 7.161,
+          "p95_us": 7.32
+        },
+        "conv": {
+          "median_us": 19.25,
+          "p95_us": 19.700000000000003
+        },
+        "global": {
+          "median_us": 6.79,
+          "p95_us": 6.970000000000001
+        },
+        "position_gather": {
+          "median_us": 4.87,
+          "p95_us": 4.99
+        },
+        "local_gather": {
+          "median_us": 4.63,
+          "p95_us": 4.7
+        },
+        "candidate_concat": {
+          "median_us": 4.85,
+          "p95_us": 4.9350000000000005
+        },
+        "policy_linear1": {
+          "median_us": 3.95,
+          "p95_us": 4.074999999999999
+        },
+        "policy_tanh": {
+          "median_us": 1.01,
+          "p95_us": 1.0350000000000001
+        },
+        "policy_linear2": {
+          "median_us": 2.84,
+          "p95_us": 2.955
+        },
+        "rank": {
+          "median_us": 2.2,
+          "p95_us": 2.285
+        },
+        "eager_total": {
+          "median_us": 74.35,
+          "p95_us": 78.85499999999999
+        },
+        "traced_total": {
+          "median_us": 49.02,
+          "p95_us": 52.235
+        }
+      }
+    },
+    {
+      "index": 33,
+      "phase": "late",
+      "legal": 1,
+      "timings": {
+        "python_legal": {
+          "median_us": 117.65,
+          "p95_us": 122.18549999999999
+        },
+        "native_scan_only": {
+          "median_us": 10.59,
+          "p95_us": 10.89
+        },
+        "native_scan_pack": {
+          "median_us": 10.78,
+          "p95_us": 10.93
+        },
+        "observation_all": {
+          "median_us": 39.09,
+          "p95_us": 41.69
+        },
+        "tensor_pack": {
+          "median_us": 7.12,
+          "p95_us": 7.3100000000000005
+        },
+        "conv": {
+          "median_us": 19.24,
+          "p95_us": 19.66
+        },
+        "global": {
+          "median_us": 6.74,
+          "p95_us": 6.875
+        },
+        "position_gather": {
+          "median_us": 4.73,
+          "p95_us": 4.83
+        },
+        "local_gather": {
+          "median_us": 4.41,
+          "p95_us": 4.505
+        },
+        "candidate_concat": {
+          "median_us": 2.63,
+          "p95_us": 2.675
+        },
+        "policy_linear1": {
+          "median_us": 3.28,
+          "p95_us": 3.33
+        },
+        "policy_tanh": {
+          "median_us": 0.69,
+          "p95_us": 0.715
+        },
+        "policy_linear2": {
+          "median_us": 2.76,
+          "p95_us": 2.8200000000000003
+        },
+        "rank": {
+          "median_us": 2.24,
+          "p95_us": 2.29
+        },
+        "eager_total": {
+          "median_us": 68.69,
+          "p95_us": 73.1305
+        },
+        "traced_total": {
+          "median_us": 44.55,
+          "p95_us": 46.254999999999995
+        }
+      }
+    },
+    {
+      "index": 34,
+      "phase": "late",
+      "legal": 5,
+      "timings": {
+        "python_legal": {
+          "median_us": 134.381,
+          "p95_us": 140.5005
+        },
+        "native_scan_only": {
+          "median_us": 10.1,
+          "p95_us": 10.33
+        },
+        "native_scan_pack": {
+          "median_us": 10.32,
+          "p95_us": 10.434999999999999
+        },
+        "observation_all": {
+          "median_us": 38.79,
+          "p95_us": 39.765
+        },
+        "tensor_pack": {
+          "median_us": 7.12,
+          "p95_us": 7.535
+        },
+        "conv": {
+          "median_us": 19.18,
+          "p95_us": 19.37
+        },
+        "global": {
+          "median_us": 6.72,
+          "p95_us": 7.275
+        },
+        "position_gather": {
+          "median_us": 4.96,
+          "p95_us": 5.095
+        },
+        "local_gather": {
+          "median_us": 4.65,
+          "p95_us": 4.7
+        },
+        "candidate_concat": {
+          "median_us": 4.84,
+          "p95_us": 4.905
+        },
+        "policy_linear1": {
+          "median_us": 4.4,
+          "p95_us": 4.515000000000001
+        },
+        "policy_tanh": {
+          "median_us": 1.14,
+          "p95_us": 1.165
+        },
+        "policy_linear2": {
+          "median_us": 2.83,
+          "p95_us": 2.92
+        },
+        "rank": {
+          "median_us": 2.21,
+          "p95_us": 2.255
+        },
+        "eager_total": {
+          "median_us": 74.72,
+          "p95_us": 79.815
+        },
+        "traced_total": {
+          "median_us": 49.58,
+          "p95_us": 51.69
+        }
+      }
+    },
+    {
+      "index": 35,
+      "phase": "late",
+      "legal": 5,
+      "timings": {
+        "python_legal": {
+          "median_us": 121.81,
+          "p95_us": 126.34049999999999
+        },
+        "native_scan_only": {
+          "median_us": 12.28,
+          "p95_us": 12.92
+        },
+        "native_scan_pack": {
+          "median_us": 12.5,
+          "p95_us": 12.73
+        },
+        "observation_all": {
+          "median_us": 38.71,
+          "p95_us": 39.455
+        },
+        "tensor_pack": {
+          "median_us": 7.09,
+          "p95_us": 7.215
+        },
+        "conv": {
+          "median_us": 19.15,
+          "p95_us": 19.285
+        },
+        "global": {
+          "median_us": 6.7,
+          "p95_us": 6.855
+        },
+        "position_gather": {
+          "median_us": 4.96,
+          "p95_us": 5.455
+        },
+        "local_gather": {
+          "median_us": 4.7,
+          "p95_us": 4.74
+        },
+        "candidate_concat": {
+          "median_us": 4.86,
+          "p95_us": 4.91
+        },
+        "policy_linear1": {
+          "median_us": 4.38,
+          "p95_us": 4.5
+        },
+        "policy_tanh": {
+          "median_us": 1.16,
+          "p95_us": 1.185
+        },
+        "policy_linear2": {
+          "median_us": 2.86,
+          "p95_us": 2.98
+        },
+        "rank": {
+          "median_us": 2.23,
+          "p95_us": 2.26
+        },
+        "eager_total": {
+          "median_us": 74.33,
+          "p95_us": 78.345
+        },
+        "traced_total": {
+          "median_us": 49.79,
+          "p95_us": 51.0
+        }
+      }
+    },
+    {
+      "index": 36,
+      "phase": "pass",
+      "legal": 0,
+      "timings": {
+        "python_legal": {
+          "median_us": 151.98,
+          "p95_us": 155.0555
+        },
+        "native_scan_only": {
+          "median_us": 12.06,
+          "p95_us": 13.695
+        },
+        "native_scan_pack": {
+          "median_us": 12.22,
+          "p95_us": 12.385
+        },
+        "observation_all": {
+          "median_us": 41.66,
+          "p95_us": 42.7
+        },
+        "tensor_pack": {
+          "median_us": 7.13,
+          "p95_us": 7.275
+        },
+        "conv": {
+          "median_us": 19.19,
+          "p95_us": 19.57
+        },
+        "global": {
+          "median_us": 6.79,
+          "p95_us": 6.9
+        },
+        "position_gather": {
+          "median_us": 4.76,
+          "p95_us": 4.88
+        },
+        "local_gather": {
+          "median_us": 4.45,
+          "p95_us": 4.85
+        },
+        "candidate_concat": {
+          "median_us": 2.65,
+          "p95_us": 2.7199999999999998
+        },
+        "policy_linear1": {
+          "median_us": 3.26,
+          "p95_us": 3.3449999999999998
+        },
+        "policy_tanh": {
+          "median_us": 0.69,
+          "p95_us": 0.725
+        },
+        "policy_linear2": {
+          "median_us": 2.76,
+          "p95_us": 2.825
+        },
+        "rank": {
+          "median_us": 2.24,
+          "p95_us": 2.3099999999999996
+        },
+        "eager_total": {
+          "median_us": 69.14,
+          "p95_us": 71.525
+        },
+        "traced_total": {
+          "median_us": 44.68,
+          "p95_us": 45.86
+        }
+      }
+    },
+    {
+      "index": 37,
+      "phase": "pass",
+      "legal": 0,
+      "timings": {
+        "python_legal": {
+          "median_us": 151.61,
+          "p95_us": 156.7855
+        },
+        "native_scan_only": {
+          "median_us": 12.02,
+          "p95_us": 12.77
+        },
+        "native_scan_pack": {
+          "median_us": 12.14,
+          "p95_us": 13.120000000000001
+        },
+        "observation_all": {
+          "median_us": 41.201,
+          "p95_us": 43.305
+        },
+        "tensor_pack": {
+          "median_us": 7.17,
+          "p95_us": 7.335
+        },
+        "conv": {
+          "median_us": 19.3,
+          "p95_us": 19.615000000000002
+        },
+        "global": {
+          "median_us": 6.75,
+          "p95_us": 7.245
+        },
+        "position_gather": {
+          "median_us": 4.79,
+          "p95_us": 4.865
+        },
+        "local_gather": {
+          "median_us": 4.47,
+          "p95_us": 4.54
+        },
+        "candidate_concat": {
+          "median_us": 2.7,
+          "p95_us": 2.75
+        },
+        "policy_linear1": {
+          "median_us": 3.22,
+          "p95_us": 3.3
+        },
+        "policy_tanh": {
+          "median_us": 0.69,
+          "p95_us": 0.715
+        },
+        "policy_linear2": {
+          "median_us": 2.76,
+          "p95_us": 2.835
+        },
+        "rank": {
+          "median_us": 2.26,
+          "p95_us": 2.335
+        },
+        "eager_total": {
+          "median_us": 68.94,
+          "p95_us": 72.01
+        },
+        "traced_total": {
+          "median_us": 44.63,
+          "p95_us": 47.34
+        }
+      }
+    },
+    {
+      "index": 38,
+      "phase": "pass",
+      "legal": 0,
+      "timings": {
+        "python_legal": {
+          "median_us": 105.721,
+          "p95_us": 108.93
+        },
+        "native_scan_only": {
+          "median_us": 10.07,
+          "p95_us": 10.379999999999999
+        },
+        "native_scan_pack": {
+          "median_us": 10.29,
+          "p95_us": 10.425
+        },
+        "observation_all": {
+          "median_us": 38.17,
+          "p95_us": 38.75
+        },
+        "tensor_pack": {
+          "median_us": 7.17,
+          "p95_us": 7.32
+        },
+        "conv": {
+          "median_us": 19.12,
+          "p95_us": 19.285
+        },
+        "global": {
+          "median_us": 6.75,
+          "p95_us": 6.835
+        },
+        "position_gather": {
+          "median_us": 4.69,
+          "p95_us": 4.77
+        },
+        "local_gather": {
+          "median_us": 4.41,
+          "p95_us": 4.475
+        },
+        "candidate_concat": {
+          "median_us": 2.64,
+          "p95_us": 2.6950000000000003
+        },
+        "policy_linear1": {
+          "median_us": 3.26,
+          "p95_us": 3.375
+        },
+        "policy_tanh": {
+          "median_us": 0.69,
+          "p95_us": 0.7
+        },
+        "policy_linear2": {
+          "median_us": 2.77,
+          "p95_us": 2.84
+        },
+        "rank": {
+          "median_us": 2.24,
+          "p95_us": 2.295
+        },
+        "eager_total": {
+          "median_us": 69.13,
+          "p95_us": 72.056
+        },
+        "traced_total": {
+          "median_us": 44.57,
+          "p95_us": 45.86
+        }
+      }
+    },
+    {
+      "index": 39,
+      "phase": "pass",
+      "legal": 0,
+      "timings": {
+        "python_legal": {
+          "median_us": 133.39,
+          "p95_us": 137.625
+        },
+        "native_scan_only": {
+          "median_us": 10.42,
+          "p95_us": 10.605
+        },
+        "native_scan_pack": {
+          "median_us": 10.61,
+          "p95_us": 10.754999999999999
+        },
+        "observation_all": {
+          "median_us": 39.06,
+          "p95_us": 40.475
+        },
+        "tensor_pack": {
+          "median_us": 7.19,
+          "p95_us": 7.3
+        },
+        "conv": {
+          "median_us": 19.22,
+          "p95_us": 19.44
+        },
+        "global": {
+          "median_us": 6.75,
+          "p95_us": 6.83
+        },
+        "position_gather": {
+          "median_us": 4.77,
+          "p95_us": 4.9350000000000005
+        },
+        "local_gather": {
+          "median_us": 4.4,
+          "p95_us": 4.795
+        },
+        "candidate_concat": {
+          "median_us": 2.66,
+          "p95_us": 2.705
+        },
+        "policy_linear1": {
+          "median_us": 3.25,
+          "p95_us": 3.3600000000000003
+        },
+        "policy_tanh": {
+          "median_us": 0.69,
+          "p95_us": 0.71
+        },
+        "policy_linear2": {
+          "median_us": 2.77,
+          "p95_us": 2.84
+        },
+        "rank": {
+          "median_us": 2.23,
+          "p95_us": 2.275
+        },
+        "eager_total": {
+          "median_us": 69.32,
+          "p95_us": 72.25
+        },
+        "traced_total": {
+          "median_us": 44.81,
+          "p95_us": 46.555
+        }
+      }
+    },
+    {
+      "index": 40,
+      "phase": "pass",
+      "legal": 0,
+      "timings": {
+        "python_legal": {
+          "median_us": 133.91,
+          "p95_us": 137.5605
+        },
+        "native_scan_only": {
+          "median_us": 10.43,
+          "p95_us": 10.75
+        },
+        "native_scan_pack": {
+          "median_us": 10.63,
+          "p95_us": 11.0455
+        },
+        "observation_all": {
+          "median_us": 39.55,
+          "p95_us": 40.315
+        },
+        "tensor_pack": {
+          "median_us": 7.16,
+          "p95_us": 7.484999999999999
+        },
+        "conv": {
+          "median_us": 19.17,
+          "p95_us": 19.29
+        },
+        "global": {
+          "median_us": 6.72,
+          "p95_us": 7.245
+        },
+        "position_gather": {
+          "median_us": 4.72,
+          "p95_us": 4.805
+        },
+        "local_gather": {
+          "median_us": 4.4,
+          "p95_us": 4.455
+        },
+        "candidate_concat": {
+          "median_us": 2.64,
+          "p95_us": 2.7
+        },
+        "policy_linear1": {
+          "median_us": 3.23,
+          "p95_us": 3.325
+        },
+        "policy_tanh": {
+          "median_us": 0.69,
+          "p95_us": 0.72
+        },
+        "policy_linear2": {
+          "median_us": 2.76,
+          "p95_us": 3.1849999999999996
+        },
+        "rank": {
+          "median_us": 2.26,
+          "p95_us": 2.34
+        },
+        "eager_total": {
+          "median_us": 69.47,
+          "p95_us": 72.1405
+        },
+        "traced_total": {
+          "median_us": 44.36,
+          "p95_us": 47.519999999999996
+        }
+      }
+    },
+    {
+      "index": 41,
+      "phase": "pass",
+      "legal": 0,
+      "timings": {
+        "python_legal": {
+          "median_us": 105.8,
+          "p95_us": 109.245
+        },
+        "native_scan_only": {
+          "median_us": 10.43,
+          "p95_us": 11.035
+        },
+        "native_scan_pack": {
+          "median_us": 10.62,
+          "p95_us": 10.8
+        },
+        "observation_all": {
+          "median_us": 39.861,
+          "p95_us": 42.44
+        },
+        "tensor_pack": {
+          "median_us": 7.11,
+          "p95_us": 7.3149999999999995
+        },
+        "conv": {
+          "median_us": 19.36,
+          "p95_us": 19.67
+        },
+        "global": {
+          "median_us": 6.74,
+          "p95_us": 6.85
+        },
+        "position_gather": {
+          "median_us": 4.81,
+          "p95_us": 4.890000000000001
+        },
+        "local_gather": {
+          "median_us": 4.47,
+          "p95_us": 4.52
+        },
+        "candidate_concat": {
+          "median_us": 2.68,
+          "p95_us": 3.0999999999999996
+        },
+        "policy_linear1": {
+          "median_us": 3.25,
+          "p95_us": 3.3
+        },
+        "policy_tanh": {
+          "median_us": 0.7,
+          "p95_us": 0.725
+        },
+        "policy_linear2": {
+          "median_us": 2.78,
+          "p95_us": 2.875
+        },
+        "rank": {
+          "median_us": 2.25,
+          "p95_us": 2.29
+        },
+        "eager_total": {
+          "median_us": 69.59,
+          "p95_us": 73.315
+        },
+        "traced_total": {
+          "median_us": 45.32,
+          "p95_us": 46.7405
+        }
+      }
+    },
+    {
+      "index": 42,
+      "phase": "pass",
+      "legal": 0,
+      "timings": {
+        "python_legal": {
+          "median_us": 108.34,
+          "p95_us": 114.2655
+        },
+        "native_scan_only": {
+          "median_us": 9.69,
+          "p95_us": 10.06
+        },
+        "native_scan_pack": {
+          "median_us": 9.84,
+          "p95_us": 10.345500000000001
+        },
+        "observation_all": {
+          "median_us": 38.19,
+          "p95_us": 40.075
+        },
+        "tensor_pack": {
+          "median_us": 7.11,
+          "p95_us": 7.225
+        },
+        "conv": {
+          "median_us": 19.17,
+          "p95_us": 19.36
+        },
+        "global": {
+          "median_us": 6.76,
+          "p95_us": 6.8100000000000005
+        },
+        "position_gather": {
+          "median_us": 4.73,
+          "p95_us": 4.845
+        },
+        "local_gather": {
+          "median_us": 4.42,
+          "p95_us": 4.495
+        },
+        "candidate_concat": {
+          "median_us": 2.62,
+          "p95_us": 2.685
+        },
+        "policy_linear1": {
+          "median_us": 3.28,
+          "p95_us": 3.35
+        },
+        "policy_tanh": {
+          "median_us": 0.7,
+          "p95_us": 0.73
+        },
+        "policy_linear2": {
+          "median_us": 2.77,
+          "p95_us": 2.865
+        },
+        "rank": {
+          "median_us": 2.25,
+          "p95_us": 2.3049999999999997
+        },
+        "eager_total": {
+          "median_us": 69.3,
+          "p95_us": 72.375
+        },
+        "traced_total": {
+          "median_us": 44.6,
+          "p95_us": 46.905
+        }
+      }
+    },
+    {
+      "index": 43,
+      "phase": "pass",
+      "legal": 0,
+      "timings": {
+        "python_legal": {
+          "median_us": 78.971,
+          "p95_us": 81.28
+        },
+        "native_scan_only": {
+          "median_us": 10.96,
+          "p95_us": 11.815
+        },
+        "native_scan_pack": {
+          "median_us": 11.14,
+          "p95_us": 11.29
+        },
+        "observation_all": {
+          "median_us": 39.55,
+          "p95_us": 40.515
+        },
+        "tensor_pack": {
+          "median_us": 7.12,
+          "p95_us": 7.23
+        },
+        "conv": {
+          "median_us": 19.39,
+          "p95_us": 19.6905
+        },
+        "global": {
+          "median_us": 6.8,
+          "p95_us": 6.94
+        },
+        "position_gather": {
+          "median_us": 4.75,
+          "p95_us": 4.8255
+        },
+        "local_gather": {
+          "median_us": 4.43,
+          "p95_us": 4.475
+        },
+        "candidate_concat": {
+          "median_us": 2.67,
+          "p95_us": 2.72
+        },
+        "policy_linear1": {
+          "median_us": 3.25,
+          "p95_us": 3.75
+        },
+        "policy_tanh": {
+          "median_us": 0.7,
+          "p95_us": 0.725
+        },
+        "policy_linear2": {
+          "median_us": 2.76,
+          "p95_us": 2.855
+        },
+        "rank": {
+          "median_us": 2.25,
+          "p95_us": 2.28
+        },
+        "eager_total": {
+          "median_us": 69.36,
+          "p95_us": 72.5955
+        },
+        "traced_total": {
+          "median_us": 44.95,
+          "p95_us": 46.06
+        }
+      }
+    },
+    {
+      "index": 44,
+      "phase": "pass",
+      "legal": 0,
+      "timings": {
+        "python_legal": {
+          "median_us": 79.2,
+          "p95_us": 81.67
+        },
+        "native_scan_only": {
+          "median_us": 10.87,
+          "p95_us": 11.26
+        },
+        "native_scan_pack": {
+          "median_us": 11.1,
+          "p95_us": 11.17
+        },
+        "observation_all": {
+          "median_us": 39.55,
+          "p95_us": 40.265
+        },
+        "tensor_pack": {
+          "median_us": 7.19,
+          "p95_us": 7.32
+        },
+        "conv": {
+          "median_us": 19.06,
+          "p95_us": 19.33
+        },
+        "global": {
+          "median_us": 6.71,
+          "p95_us": 6.82
+        },
+        "position_gather": {
+          "median_us": 4.74,
+          "p95_us": 4.845
+        },
+        "local_gather": {
+          "median_us": 4.45,
+          "p95_us": 4.52
+        },
+        "candidate_concat": {
+          "median_us": 2.65,
+          "p95_us": 2.705
+        },
+        "policy_linear1": {
+          "median_us": 3.25,
+          "p95_us": 3.355
+        },
+        "policy_tanh": {
+          "median_us": 0.69,
+          "p95_us": 0.715
+        },
+        "policy_linear2": {
+          "median_us": 2.74,
+          "p95_us": 2.8
+        },
+        "rank": {
+          "median_us": 2.24,
+          "p95_us": 2.285
+        },
+        "eager_total": {
+          "median_us": 69.7,
+          "p95_us": 72.405
+        },
+        "traced_total": {
+          "median_us": 44.87,
+          "p95_us": 46.695
+        }
+      }
+    },
+    {
+      "index": 45,
+      "phase": "pass",
+      "legal": 0,
+      "timings": {
+        "python_legal": {
+          "median_us": 79.47,
+          "p95_us": 82.605
+        },
+        "native_scan_only": {
+          "median_us": 10.87,
+          "p95_us": 11.129999999999999
+        },
+        "native_scan_pack": {
+          "median_us": 11.09,
+          "p95_us": 11.17
+        },
+        "observation_all": {
+          "median_us": 39.99,
+          "p95_us": 42.24
+        },
+        "tensor_pack": {
+          "median_us": 7.13,
+          "p95_us": 8.0205
+        },
+        "conv": {
+          "median_us": 19.2,
+          "p95_us": 19.439999999999998
+        },
+        "global": {
+          "median_us": 6.68,
+          "p95_us": 6.835
+        },
+        "position_gather": {
+          "median_us": 4.74,
+          "p95_us": 4.835
+        },
+        "local_gather": {
+          "median_us": 4.43,
+          "p95_us": 4.475
+        },
+        "candidate_concat": {
+          "median_us": 2.65,
+          "p95_us": 2.7
+        },
+        "policy_linear1": {
+          "median_us": 3.24,
+          "p95_us": 3.3
+        },
+        "policy_tanh": {
+          "median_us": 0.69,
+          "p95_us": 0.71
+        },
+        "policy_linear2": {
+          "median_us": 2.74,
+          "p95_us": 2.825
+        },
+        "rank": {
+          "median_us": 2.24,
+          "p95_us": 2.29
+        },
+        "eager_total": {
+          "median_us": 69.5,
+          "p95_us": 72.9005
+        },
+        "traced_total": {
+          "median_us": 44.88,
+          "p95_us": 45.745000000000005
+        }
+      }
+    },
+    {
+      "index": 46,
+      "phase": "pass",
+      "legal": 0,
+      "timings": {
+        "python_legal": {
+          "median_us": 67.4,
+          "p95_us": 70.02
+        },
+        "native_scan_only": {
+          "median_us": 9.77,
+          "p95_us": 9.955
+        },
+        "native_scan_pack": {
+          "median_us": 9.99,
+          "p95_us": 10.46
+        },
+        "observation_all": {
+          "median_us": 38.88,
+          "p95_us": 40.07
+        },
+        "tensor_pack": {
+          "median_us": 7.12,
+          "p95_us": 7.505
+        },
+        "conv": {
+          "median_us": 19.26,
+          "p95_us": 19.45
+        },
+        "global": {
+          "median_us": 6.69,
+          "p95_us": 7.07
+        },
+        "position_gather": {
+          "median_us": 4.72,
+          "p95_us": 4.795
+        },
+        "local_gather": {
+          "median_us": 4.48,
+          "p95_us": 4.55
+        },
+        "candidate_concat": {
+          "median_us": 2.66,
+          "p95_us": 2.7
+        },
+        "policy_linear1": {
+          "median_us": 3.21,
+          "p95_us": 3.33
+        },
+        "policy_tanh": {
+          "median_us": 0.69,
+          "p95_us": 0.72
+        },
+        "policy_linear2": {
+          "median_us": 2.75,
+          "p95_us": 2.8449999999999998
+        },
+        "rank": {
+          "median_us": 2.23,
+          "p95_us": 2.26
+        },
+        "eager_total": {
+          "median_us": 69.55,
+          "p95_us": 72.0505
+        },
+        "traced_total": {
+          "median_us": 44.781,
+          "p95_us": 46.9655
+        }
+      }
+    },
+    {
+      "index": 47,
+      "phase": "pass",
+      "legal": 0,
+      "timings": {
+        "python_legal": {
+          "median_us": 150.15,
+          "p95_us": 153.4205
+        },
+        "native_scan_only": {
+          "median_us": 10.9,
+          "p95_us": 11.325
+        },
+        "native_scan_pack": {
+          "median_us": 11.12,
+          "p95_us": 12.67
+        },
+        "observation_all": {
+          "median_us": 40.08,
+          "p95_us": 41.144999999999996
+        },
+        "tensor_pack": {
+          "median_us": 7.08,
+          "p95_us": 7.475
+        },
+        "conv": {
+          "median_us": 19.24,
+          "p95_us": 19.39
+        },
+        "global": {
+          "median_us": 6.73,
+          "p95_us": 7.205
+        },
+        "position_gather": {
+          "median_us": 4.8,
+          "p95_us": 4.859999999999999
+        },
+        "local_gather": {
+          "median_us": 4.43,
+          "p95_us": 4.470000000000001
+        },
+        "candidate_concat": {
+          "median_us": 2.66,
+          "p95_us": 2.7199999999999998
+        },
+        "policy_linear1": {
+          "median_us": 3.21,
+          "p95_us": 3.37
+        },
+        "policy_tanh": {
+          "median_us": 0.7,
+          "p95_us": 0.725
+        },
+        "policy_linear2": {
+          "median_us": 2.8,
+          "p95_us": 3.21
+        },
+        "rank": {
+          "median_us": 2.25,
+          "p95_us": 2.29
+        },
+        "eager_total": {
+          "median_us": 69.39,
+          "p95_us": 72.86
+        },
+        "traced_total": {
+          "median_us": 44.92,
+          "p95_us": 45.845
+        }
+      }
+    },
+    {
+      "index": 60,
+      "phase": "many",
+      "legal": 236,
+      "timings": {
+        "python_legal": {
+          "median_us": 240.151,
+          "p95_us": 253.1305
+        },
+        "native_scan_only": {
+          "median_us": 18.63,
+          "p95_us": 20.165
+        },
+        "native_scan_pack": {
+          "median_us": 20.94,
+          "p95_us": 23.005
+        },
+        "observation_all": {
+          "median_us": 49.24,
+          "p95_us": 49.94
+        },
+        "tensor_pack": {
+          "median_us": 8.02,
+          "p95_us": 8.135
+        },
+        "conv": {
+          "median_us": 19.05,
+          "p95_us": 19.25
+        },
+        "global": {
+          "median_us": 6.71,
+          "p95_us": 6.85
+        },
+        "position_gather": {
+          "median_us": 10.76,
+          "p95_us": 10.965
+        },
+        "local_gather": {
+          "median_us": 13.78,
+          "p95_us": 14.165500000000002
+        },
+        "candidate_concat": {
+          "median_us": 7.08,
+          "p95_us": 7.175
+        },
+        "policy_linear1": {
+          "median_us": 35.26,
+          "p95_us": 36.28
+        },
+        "policy_tanh": {
+          "median_us": 24.72,
+          "p95_us": 24.8055
+        },
+        "policy_linear2": {
+          "median_us": 3.58,
+          "p95_us": 3.6950000000000003
+        },
+        "rank": {
+          "median_us": 3.18,
+          "p95_us": 3.2350000000000003
+        },
+        "eager_total": {
+          "median_us": 152.06,
+          "p95_us": 156.815
+        },
+        "traced_total": {
+          "median_us": 126.61,
+          "p95_us": 129.505
+        }
+      }
+    },
+    {
+      "index": 61,
+      "phase": "many",
+      "legal": 264,
+      "timings": {
+        "python_legal": {
+          "median_us": 316.971,
+          "p95_us": 345.0905
+        },
+        "native_scan_only": {
+          "median_us": 16.74,
+          "p95_us": 17.175
+        },
+        "native_scan_pack": {
+          "median_us": 19.42,
+          "p95_us": 19.8855
+        },
+        "observation_all": {
+          "median_us": 49.78,
+          "p95_us": 51.3155
+        },
+        "tensor_pack": {
+          "median_us": 8.01,
+          "p95_us": 8.15
+        },
+        "conv": {
+          "median_us": 19.12,
+          "p95_us": 19.58
+        },
+        "global": {
+          "median_us": 6.74,
+          "p95_us": 6.855
+        },
+        "position_gather": {
+          "median_us": 11.42,
+          "p95_us": 11.635
+        },
+        "local_gather": {
+          "median_us": 14.86,
+          "p95_us": 15.0
+        },
+        "candidate_concat": {
+          "median_us": 7.27,
+          "p95_us": 7.32
+        },
+        "policy_linear1": {
+          "median_us": 38.71,
+          "p95_us": 40.225
+        },
+        "policy_tanh": {
+          "median_us": 27.47,
+          "p95_us": 27.55
+        },
+        "policy_linear2": {
+          "median_us": 3.71,
+          "p95_us": 3.7800000000000002
+        },
+        "rank": {
+          "median_us": 3.32,
+          "p95_us": 3.36
+        },
+        "eager_total": {
+          "median_us": 161.27,
+          "p95_us": 166.086
+        },
+        "traced_total": {
+          "median_us": 135.99,
+          "p95_us": 138.9005
+        }
+      }
+    },
+    {
+      "index": 62,
+      "phase": "many",
+      "legal": 414,
+      "timings": {
+        "python_legal": {
+          "median_us": 32.63,
+          "p95_us": 32.9655
+        },
+        "native_scan_only": {
+          "median_us": 23.61,
+          "p95_us": 24.685
+        },
+        "native_scan_pack": {
+          "median_us": 27.75,
+          "p95_us": 29.0
+        },
+        "observation_all": {
+          "median_us": 52.6,
+          "p95_us": 53.945
+        },
+        "tensor_pack": {
+          "median_us": 8.51,
+          "p95_us": 8.745000000000001
+        },
+        "conv": {
+          "median_us": 19.06,
+          "p95_us": 19.28
+        },
+        "global": {
+          "median_us": 6.62,
+          "p95_us": 6.970000000000001
+        },
+        "position_gather": {
+          "median_us": 14.98,
+          "p95_us": 15.235
+        },
+        "local_gather": {
+          "median_us": 20.8,
+          "p95_us": 20.884999999999998
+        },
+        "candidate_concat": {
+          "median_us": 8.64,
+          "p95_us": 8.75
+        },
+        "policy_linear1": {
+          "median_us": 59.86,
+          "p95_us": 61.07
+        },
+        "policy_tanh": {
+          "median_us": 43.0,
+          "p95_us": 43.09
+        },
+        "policy_linear2": {
+          "median_us": 4.13,
+          "p95_us": 4.2
+        },
+        "rank": {
+          "median_us": 3.89,
+          "p95_us": 3.93
+        },
+        "eager_total": {
+          "median_us": 210.81,
+          "p95_us": 213.76549999999997
+        },
+        "traced_total": {
+          "median_us": 184.471,
+          "p95_us": 187.59
+        }
+      }
+    },
+    {
+      "index": 63,
+      "phase": "many",
+      "legal": 438,
+      "timings": {
+        "python_legal": {
+          "median_us": 141.88,
+          "p95_us": 145.57
+        },
+        "native_scan_only": {
+          "median_us": 21.88,
+          "p95_us": 23.009999999999998
+        },
+        "native_scan_pack": {
+          "median_us": 26.13,
+          "p95_us": 27.155
+        },
+        "observation_all": {
+          "median_us": 53.55,
+          "p95_us": 55.75
+        },
+        "tensor_pack": {
+          "median_us": 8.59,
+          "p95_us": 8.7
+        },
+        "conv": {
+          "median_us": 19.2,
+          "p95_us": 19.57
+        },
+        "global": {
+          "median_us": 6.6,
+          "p95_us": 6.695
+        },
+        "position_gather": {
+          "median_us": 15.45,
+          "p95_us": 16.205000000000002
+        },
+        "local_gather": {
+          "median_us": 21.67,
+          "p95_us": 21.755
+        },
+        "candidate_concat": {
+          "median_us": 8.89,
+          "p95_us": 8.945
+        },
+        "policy_linear1": {
+          "median_us": 63.301,
+          "p95_us": 65.41499999999999
+        },
+        "policy_tanh": {
+          "median_us": 45.43,
+          "p95_us": 45.4905
+        },
+        "policy_linear2": {
+          "median_us": 4.21,
+          "p95_us": 4.29
+        },
+        "rank": {
+          "median_us": 4.04,
+          "p95_us": 4.12
+        },
+        "eager_total": {
+          "median_us": 218.19,
+          "p95_us": 223.01
+        },
+        "traced_total": {
+          "median_us": 191.92,
+          "p95_us": 195.8505
+        }
+      }
+    },
+    {
+      "index": 64,
+      "phase": "many",
+      "legal": 537,
+      "timings": {
+        "python_legal": {
+          "median_us": 200.441,
+          "p95_us": 204.70999999999998
+        },
+        "native_scan_only": {
+          "median_us": 22.07,
+          "p95_us": 22.905
+        },
+        "native_scan_pack": {
+          "median_us": 27.34,
+          "p95_us": 28.39
+        },
+        "observation_all": {
+          "median_us": 60.42,
+          "p95_us": 62.305
+        },
+        "tensor_pack": {
+          "median_us": 8.88,
+          "p95_us": 9.02
+        },
+        "conv": {
+          "median_us": 19.06,
+          "p95_us": 19.255000000000003
+        },
+        "global": {
+          "median_us": 6.64,
+          "p95_us": 6.775
+        },
+        "position_gather": {
+          "median_us": 17.68,
+          "p95_us": 17.915
+        },
+        "local_gather": {
+          "median_us": 25.53,
+          "p95_us": 25.619999999999997
+        },
+        "candidate_concat": {
+          "median_us": 9.79,
+          "p95_us": 9.8505
+        },
+        "policy_linear1": {
+          "median_us": 77.111,
+          "p95_us": 78.62549999999999
+        },
+        "policy_tanh": {
+          "median_us": 55.51,
+          "p95_us": 56.686
+        },
+        "policy_linear2": {
+          "median_us": 4.51,
+          "p95_us": 4.645
+        },
+        "rank": {
+          "median_us": 4.46,
+          "p95_us": 4.82
+        },
+        "eager_total": {
+          "median_us": 249.86,
+          "p95_us": 254.31
+        },
+        "traced_total": {
+          "median_us": 223.561,
+          "p95_us": 226.631
+        }
+      }
+    },
+    {
+      "index": 65,
+      "phase": "many",
+      "legal": 376,
+      "timings": {
+        "python_legal": {
+          "median_us": 170.03,
+          "p95_us": 172.611
+        },
+        "native_scan_only": {
+          "median_us": 20.43,
+          "p95_us": 21.115000000000002
+        },
+        "native_scan_pack": {
+          "median_us": 24.51,
+          "p95_us": 24.845
+        },
+        "observation_all": {
+          "median_us": 51.29,
+          "p95_us": 54.09
+        },
+        "tensor_pack": {
+          "median_us": 8.39,
+          "p95_us": 8.545
+        },
+        "conv": {
+          "median_us": 19.2,
+          "p95_us": 19.47
+        },
+        "global": {
+          "median_us": 6.6,
+          "p95_us": 6.73
+        },
+        "position_gather": {
+          "median_us": 13.99,
+          "p95_us": 14.254999999999999
+        },
+        "local_gather": {
+          "median_us": 19.3,
+          "p95_us": 19.384999999999998
+        },
+        "candidate_concat": {
+          "median_us": 8.32,
+          "p95_us": 8.715
+        },
+        "policy_linear1": {
+          "median_us": 54.32,
+          "p95_us": 56.14
+        },
+        "policy_tanh": {
+          "median_us": 39.08,
+          "p95_us": 39.245
+        },
+        "policy_linear2": {
+          "median_us": 3.99,
+          "p95_us": 4.04
+        },
+        "rank": {
+          "median_us": 3.78,
+          "p95_us": 3.84
+        },
+        "eager_total": {
+          "median_us": 198.071,
+          "p95_us": 202.411
+        },
+        "traced_total": {
+          "median_us": 171.671,
+          "p95_us": 174.44549999999998
+        }
+      }
+    },
+    {
+      "index": 66,
+      "phase": "many",
+      "legal": 607,
+      "timings": {
+        "python_legal": {
+          "median_us": 255.831,
+          "p95_us": 263.2905
+        },
+        "native_scan_only": {
+          "median_us": 21.01,
+          "p95_us": 21.53
+        },
+        "native_scan_pack": {
+          "median_us": 27.24,
+          "p95_us": 27.509999999999998
+        },
+        "observation_all": {
+          "median_us": 63.46,
+          "p95_us": 66.1
+        },
+        "tensor_pack": {
+          "median_us": 9.16,
+          "p95_us": 9.415
+        },
+        "conv": {
+          "median_us": 19.25,
+          "p95_us": 19.72
+        },
+        "global": {
+          "median_us": 6.63,
+          "p95_us": 6.745
+        },
+        "position_gather": {
+          "median_us": 19.6,
+          "p95_us": 20.165
+        },
+        "local_gather": {
+          "median_us": 28.23,
+          "p95_us": 28.535
+        },
+        "candidate_concat": {
+          "median_us": 10.81,
+          "p95_us": 11.045
+        },
+        "policy_linear1": {
+          "median_us": 86.331,
+          "p95_us": 89.015
+        },
+        "policy_tanh": {
+          "median_us": 62.71,
+          "p95_us": 63.775000000000006
+        },
+        "policy_linear2": {
+          "median_us": 4.71,
+          "p95_us": 4.795
+        },
+        "rank": {
+          "median_us": 4.71,
+          "p95_us": 4.81
+        },
+        "eager_total": {
+          "median_us": 273.791,
+          "p95_us": 277.785
+        },
+        "traced_total": {
+          "median_us": 246.811,
+          "p95_us": 249.8005
+        }
+      }
+    },
+    {
+      "index": 67,
+      "phase": "many",
+      "legal": 181,
+      "timings": {
+        "python_legal": {
+          "median_us": 99.38,
+          "p95_us": 102.985
+        },
+        "native_scan_only": {
+          "median_us": 19.56,
+          "p95_us": 20.465
+        },
+        "native_scan_pack": {
+          "median_us": 21.27,
+          "p95_us": 21.630000000000003
+        },
+        "observation_all": {
+          "median_us": 42.67,
+          "p95_us": 43.22
+        },
+        "tensor_pack": {
+          "median_us": 7.82,
+          "p95_us": 7.94
+        },
+        "conv": {
+          "median_us": 19.06,
+          "p95_us": 19.65
+        },
+        "global": {
+          "median_us": 6.54,
+          "p95_us": 6.665
+        },
+        "position_gather": {
+          "median_us": 9.26,
+          "p95_us": 9.59
+        },
+        "local_gather": {
+          "median_us": 11.7,
+          "p95_us": 11.8
+        },
+        "candidate_concat": {
+          "median_us": 6.5,
+          "p95_us": 6.54
+        },
+        "policy_linear1": {
+          "median_us": 27.96,
+          "p95_us": 28.38
+        },
+        "policy_tanh": {
+          "median_us": 19.2,
+          "p95_us": 19.275
+        },
+        "policy_linear2": {
+          "median_us": 3.37,
+          "p95_us": 3.43
+        },
+        "rank": {
+          "median_us": 3.02,
+          "p95_us": 3.29
+        },
+        "eager_total": {
+          "median_us": 133.581,
+          "p95_us": 137.191
+        },
+        "traced_total": {
+          "median_us": 108.261,
+          "p95_us": 111.0455
+        }
+      }
+    },
+    {
+      "index": 68,
+      "phase": "many",
+      "legal": 710,
+      "timings": {
+        "python_legal": {
+          "median_us": 371.411,
+          "p95_us": 399.711
+        },
+        "native_scan_only": {
+          "median_us": 20.36,
+          "p95_us": 20.84
+        },
+        "native_scan_pack": {
+          "median_us": 27.49,
+          "p95_us": 28.13
+        },
+        "observation_all": {
+          "median_us": 70.221,
+          "p95_us": 77.1505
+        },
+        "tensor_pack": {
+          "median_us": 9.46,
+          "p95_us": 9.625
+        },
+        "conv": {
+          "median_us": 18.97,
+          "p95_us": 19.275
+        },
+        "global": {
+          "median_us": 6.62,
+          "p95_us": 6.76
+        },
+        "position_gather": {
+          "median_us": 22.09,
+          "p95_us": 22.47
+        },
+        "local_gather": {
+          "median_us": 32.11,
+          "p95_us": 32.334999999999994
+        },
+        "candidate_concat": {
+          "median_us": 11.89,
+          "p95_us": 12.1555
+        },
+        "policy_linear1": {
+          "median_us": 99.91,
+          "p95_us": 102.72
+        },
+        "policy_tanh": {
+          "median_us": 73.1,
+          "p95_us": 74.22999999999999
+        },
+        "policy_linear2": {
+          "median_us": 5.06,
+          "p95_us": 5.17
+        },
+        "rank": {
+          "median_us": 5.3,
+          "p95_us": 5.455
+        },
+        "eager_total": {
+          "median_us": 381.291,
+          "p95_us": 386.046
+        },
+        "traced_total": {
+          "median_us": 278.12,
+          "p95_us": 283.0755
+        }
+      }
+    },
+    {
+      "index": 69,
+      "phase": "many",
+      "legal": 232,
+      "timings": {
+        "python_legal": {
+          "median_us": 155.6,
+          "p95_us": 159.8655
+        },
+        "native_scan_only": {
+          "median_us": 18.63,
+          "p95_us": 21.74
+        },
+        "native_scan_pack": {
+          "median_us": 20.681,
+          "p95_us": 21.915
+        },
+        "observation_all": {
+          "median_us": 46.571,
+          "p95_us": 50.084999999999994
+        },
+        "tensor_pack": {
+          "median_us": 8.0,
+          "p95_us": 8.235
+        },
+        "conv": {
+          "median_us": 19.26,
+          "p95_us": 19.645
+        },
+        "global": {
+          "median_us": 6.68,
+          "p95_us": 6.7855
+        },
+        "position_gather": {
+          "median_us": 10.54,
+          "p95_us": 10.66
+        },
+        "local_gather": {
+          "median_us": 13.66,
+          "p95_us": 14.085
+        },
+        "candidate_concat": {
+          "median_us": 6.86,
+          "p95_us": 6.9350000000000005
+        },
+        "policy_linear1": {
+          "median_us": 35.071,
+          "p95_us": 35.775
+        },
+        "policy_tanh": {
+          "median_us": 24.41,
+          "p95_us": 24.48
+        },
+        "policy_linear2": {
+          "median_us": 3.54,
+          "p95_us": 3.8499999999999996
+        },
+        "rank": {
+          "median_us": 3.2,
+          "p95_us": 3.25
+        },
+        "eager_total": {
+          "median_us": 150.001,
+          "p95_us": 154.53
+        },
+        "traced_total": {
+          "median_us": 124.55,
+          "p95_us": 127.646
+        }
+      }
+    },
+    {
+      "index": 70,
+      "phase": "many",
+      "legal": 474,
+      "timings": {
+        "python_legal": {
+          "median_us": 359.111,
+          "p95_us": 385.791
+        },
+        "native_scan_only": {
+          "median_us": 19.21,
+          "p95_us": 19.87
+        },
+        "native_scan_pack": {
+          "median_us": 23.6,
+          "p95_us": 24.564999999999998
+        },
+        "observation_all": {
+          "median_us": 58.91,
+          "p95_us": 60.705
+        },
+        "tensor_pack": {
+          "median_us": 8.7,
+          "p95_us": 8.89
+        },
+        "conv": {
+          "median_us": 19.09,
+          "p95_us": 19.465
+        },
+        "global": {
+          "median_us": 6.6,
+          "p95_us": 6.695
+        },
+        "position_gather": {
+          "median_us": 16.48,
+          "p95_us": 16.665
+        },
+        "local_gather": {
+          "median_us": 23.07,
+          "p95_us": 23.36
+        },
+        "candidate_concat": {
+          "median_us": 9.21,
+          "p95_us": 9.3
+        },
+        "policy_linear1": {
+          "median_us": 67.811,
+          "p95_us": 68.97
+        },
+        "policy_tanh": {
+          "median_us": 48.92,
+          "p95_us": 50.1355
+        },
+        "policy_linear2": {
+          "median_us": 4.34,
+          "p95_us": 4.39
+        },
+        "rank": {
+          "median_us": 4.15,
+          "p95_us": 4.19
+        },
+        "eager_total": {
+          "median_us": 230.601,
+          "p95_us": 234.725
+        },
+        "traced_total": {
+          "median_us": 203.161,
+          "p95_us": 206.1855
+        }
+      }
+    },
+    {
+      "index": 71,
+      "phase": "many",
+      "legal": 127,
+      "timings": {
+        "python_legal": {
+          "median_us": 141.75,
+          "p95_us": 146.215
+        },
+        "native_scan_only": {
+          "median_us": 18.43,
+          "p95_us": 18.810000000000002
+        },
+        "native_scan_pack": {
+          "median_us": 19.73,
+          "p95_us": 20.165
+        },
+        "observation_all": {
+          "median_us": 42.44,
+          "p95_us": 44.0
+        },
+        "tensor_pack": {
+          "median_us": 7.73,
+          "p95_us": 7.84
+        },
+        "conv": {
+          "median_us": 19.31,
+          "p95_us": 19.57
+        },
+        "global": {
+          "median_us": 6.61,
+          "p95_us": 6.79
+        },
+        "position_gather": {
+          "median_us": 7.981,
+          "p95_us": 8.07
+        },
+        "local_gather": {
+          "median_us": 9.56,
+          "p95_us": 9.614999999999998
+        },
+        "candidate_concat": {
+          "median_us": 5.96,
+          "p95_us": 6.06
+        },
+        "policy_linear1": {
+          "median_us": 20.88,
+          "p95_us": 21.235
+        },
+        "policy_tanh": {
+          "median_us": 13.68,
+          "p95_us": 13.74
+        },
+        "policy_linear2": {
+          "median_us": 3.23,
+          "p95_us": 3.5949999999999998
+        },
+        "rank": {
+          "median_us": 2.67,
+          "p95_us": 2.7300000000000004
+        },
+        "eager_total": {
+          "median_us": 116.08,
+          "p95_us": 120.56
+        },
+        "traced_total": {
+          "median_us": 90.69,
+          "p95_us": 92.7705
+        }
+      }
+    }
+  ],
+  "seconds": 1.5786760500632226,
+  "warmup": 5,
+  "repeats": 31,
+  "threads": 1,
+  "affinity": [
+    0
+  ],
+  "note": "Component times are isolated prepared-input probes, not additive end-to-end totals; representative seed. Fixed 72 development states from previous phase are known."
+}

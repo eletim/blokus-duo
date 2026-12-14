@@ -1,0 +1,46 @@
+{
+  "at": 1797218398.870689,
+  "selected": "fused native state/accumulator/head/recursive search + reusable exact native observation + unchanged exact TorchScript policy",
+  "files": {
+    "blokus/nnue_fused.pyx": "f2f9f3d7bbae0c7cb96c02739e80e8b83a785f062628fb9e1d0782f1350ef8bc",
+    "blokus/nnue_fused_policy.py": "68602b826d9750b8300f6d0f89952f02c3f665e6987f7a9ed0aef0e74b76d851",
+    "blokus/nnue_speed_search.py": "e90b2d59d529b3d28cb7bc9df4467082b515e30551d823e8c4a25c4e0c6798b5",
+    "blokus/nnue_policy_fast.py": "60339f4c2f43385c61272e87f6d83f0bfcf8e09c626c97a2f5cf5feb7b907c2a",
+    "blokus/nnue_native.c": "7e50d0188e03d38c536978bc13cb45ece2c9d05603283d53b72012b61d8c0372",
+    "blokus/ppo_native.c": "fa8b7ae882360f8eab19bb390339d5505e7bc32de45106ae13b9fb2fc8c0beba",
+    "blokus/nnue_cpu.py": "b3e8b265371a19b3406963d1bfdaada7eee8765080b851871e0084bd14f011ff",
+    "blokus/engine.py": "b7ee646d45cfeba355f60b37ec927accde4ad859b91567c4b0b8db3715a8827b",
+    "scripts/nnue_fused_campaign.py": "d8f919ba705082e3d175856ded7756c7b0e649c44d9ce4f31117d37b26e7e122",
+    "blokus/nnue_fused.cpython-312-x86_64-linux-gnu.so": "db851996ef44bee254e82eda7525e8a1f569ff4eb119cfe0ddca01f16e32e0d7",
+    ".native/nnue-speed/nnue.so": "b3cf3106c5d6f260938e56bd079ebc9e662bb98c34606b1fbbd3cb24100810bc"
+  },
+  "library_path": "blokus/nnue_fused.cpython-312-x86_64-linux-gnu.so",
+  "measurement": {
+    "search_median_sum_us": {
+      "old": 682173.8099679351,
+      "fast": 509105.87748512626,
+      "fused": 246545.13457790017
+    },
+    "old_to_fused": 2.7669327611589534,
+    "fast_to_fused": 2.064960147588171,
+    "median_of_position_medians_us": {
+      "old_refresh_head": 21.00481651723385,
+      "fast_refresh_head": 17.61503517627716,
+      "old_delta_head": 8.735107257962227,
+      "fast_delta_head": 8.764909580349922,
+      "fused_boundary_probe": 5.595153197646141,
+      "old_observation": 44.31488923728466,
+      "fused_observation": 11.475058272480965,
+      "native_internal_refresh_head_us": 1.143377972766757,
+      "native_internal_delta_head_us": 0.21366565488278866
+    },
+    "source_note": "Validation helpers/terminal guard added after timing; search/packing kernels unchanged."
+  },
+  "gate": "exact observations/logits/rank; all3seed same chosen moves/root order/nodes depth2 and30depth4; point atol.002 unchanged;24random legal trajectories",
+  "rejected": {
+    "factorization": "1/180 rank mismatch; top8 unaffected on development only; exact-order gate fails",
+    "Q12": "max .039point error and head ~4us vsfloat~3.96us; no proven end-to-end benefit; not used",
+    "split_policy": "exact outputs and working interrupt boundary, sum medians19410us vs18896us (2.7% slower); no preemption inside kernels or scheduler; not selected by speed criterion"
+  },
+  "final_results_used_for_selection": false
+}

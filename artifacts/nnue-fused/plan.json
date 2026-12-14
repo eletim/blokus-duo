@@ -1,0 +1,49 @@
+{
+  "start": 1797217876.448263,
+  "deadline": 1797304276.4482632,
+  "baseline_commit": "99ba647ad2a29fddaa557a9e8909d47228e728e8",
+  "models": {
+    "1751401": {
+      "path": "artifacts/cpu-nnue/models/g5-1751401.pt",
+      "sha256": "bb9567d6c8da4de2200e2216c7186b3e97558fde9ebf8c1c100731ff6e4e060d"
+    },
+    "1751402": {
+      "path": "artifacts/cpu-nnue/models/g0-1751402.pt",
+      "sha256": "752907da4a2e6aac383eae8843cb632ba15c6f0d4efbbb63e3bf6bb917592a35"
+    },
+    "1751403": {
+      "path": "artifacts/cpu-nnue/models/g5-1751403.pt",
+      "sha256": "b01b6d58138f55d25a7b41c8b4af3bfa9e151e92585ccb0e2178b493a9012356"
+    }
+  },
+  "reference": "old Python, stage2 fast exact, new fused native",
+  "stages": [
+    "separate legal/pack/conv/global/gather/policy layers/rank/Python boundary profile",
+    "fused native state transition accumulator head and recursive search with exact fixed-policy callback; reusable buffers",
+    "candidate packing and policy batching cost reduction; diagnose near ties and top8 boundary without changing tolerance",
+    "correctness gate then interleaved fixed-work micro/full search measurement",
+    "freeze one qualified implementation, fresh 128 groups x3seeds x2seats vs g10 and preceding fast at500ms; full audit/CI/archive/UI"
+  ],
+  "limits": {
+    "warmups": 5,
+    "repeats": 31,
+    "cpu_threads_per_worker": 1,
+    "max_eval_workers": 8,
+    "budget_ms": 500,
+    "width": 8,
+    "max_depth": 6,
+    "komi": 4,
+    "value_atol": 0.002,
+    "candidate_order": "exact including ties; approximate variants separate, not auto selected"
+  },
+  "selection": "Development correctness then lowest fixed-work median; no final result reselection",
+  "prior_final": "1536 prior speed games known, no replay/training",
+  "preserve": [
+    "g10",
+    "gen4",
+    "8765",
+    "human DB",
+    "old artifacts"
+  ],
+  "training_updates": 0
+}

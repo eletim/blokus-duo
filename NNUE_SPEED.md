@@ -45,3 +45,8 @@ All1,536 new games passed legal move/pass/terminal/score/task/opening/model/sour
 The final8-worker,1thread/worker campaign took1,605.357s wall time. No training or new optimizer updates occurred in this optimization phase. Microbenchmark, quantization, diagnostic, summary and audit timers are separately stored; they are elapsed worker time, not pure CPU core utilization. All work fits the local24h bound; no paid/GPU execution. Both campaigns are stopped.
 
 Source and host library snapshots are in artifacts/nnue-speed/reproduction, with SHA256 manifest. Frozen selected NNUE weights remain under artifacts/cpu-nnue/models and g10 under models/g10-frozen, already included on this research branch. On a different CPU rebuild the native library using nnue_fast.py's compiler path; do not execute this host -march=native binary blindly. A new checkout needs the documented CPU Torch/NumPy environment and a C compiler (this host uses ziglang clang18). No Stockfish source/weights are copied. To inspect results, use the saved JSON or VPN /nnue; do not invoke campaign/prepare/measurement commands to view them. Archives contain all new game records and reproduction inputs; archive-verification.json records decompression/hash verification. Main and production AI defaults remain unchanged.
+
+
+## Continued seq75 scope
+
+The results above complete only the first optimization stage. The broader autonomous optimization continues in [NNUE_FUSED.md](NNUE_FUSED.md), with separate artifacts/nnue-fused and a new24h bound. The prior1,536games/results remain immutable known evidence, not rerun or used as the new final holdout.
