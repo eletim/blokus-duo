@@ -1,4 +1,4 @@
-# NNUE fused CPU implementation — in progress
+# NNUE fused CPU implementation — completed finite campaign
 
 Continuation of seq75, retaining NNUE_SPEED.md and its1536matches as known stage1 evidence. No retraining/weight changes, main merge or production switch. Plan/24h deadline fixed in artifacts/nnue-fused/plan.json before new measurements. Old campaign inactive; new finite blokus-nnue-fused.service uses8workers/1thread each,23h safety cap plus absolute plan deadline.
 
@@ -32,4 +32,30 @@ An exact two-block TorchScript policy with a deadline check after conv/global wa
 
 ## New final comparison
 
-128fresh opening groups fixed before selection; disjoint from4,253,625known states, including all stage1 finalgames. Same3seeds/seat exchange against g10 and previousfast =1536games,500ms,width8,depth6,komi second+4. Selection fixed by development correctness and speed only, no final-result reselection. Campaign in progress. Full legality/hash/shared-state audit,group intervals,time tails,archives and browser final result checks remain required. Previous final outcomes are not new paired controls.
+128fresh opening groups fixed before selection; disjoint from4,253,625known states, including all stage1 finalgames. Same3seeds/seat exchange against g10 and previousfast =1536games,500ms,width8,depth6,komi second+4. Selection fixed by development correctness and speed only, no final-result reselection. Campaign and full legality/hash/shared-state audit completed. Group intervals and timing tails are retained in results.json. Previous final outcomes are not new paired controls.
+
+
+## Final results and interpretation
+
+| Fixed opponent | W/D/L | Win/all (95% opening-cluster CI) | Score, draw=0.5 (95% CI) | Mean points (95% CI) |
+|---|---|---|---|---|
+| previous-fast |412/20/336|53.65% [51.56,55.86]|54.95% [52.80,57.16]|+1.671 [1.309,2.035]|
+| g10 frozen |233/20/515|30.34% [27.21,33.47]|31.64% [28.52,34.77]|−5.074 [−5.688,−4.443]|
+
+Each row768games/128independent opening groups,3seeds and exchanged seats. 10,000bootstrap resamples preserve every seed/seat within each opening. All seed/seat details are in results.json. Direct comparison supports an improvement over previous-fast in this fixed setting; g10 still clearly wins. No production adoption or final-result reselection. The previous-stage g10 result used different starts, so its difference is not a paired treatment effect.
+
+Against previous-fast, summed nodes / summed action wall time is31,535 versus15,100 NPS; these are evaluator entries, not unique states, and different search paths make this descriptive rather than the fixed-work speed experiment. Mean nodes7586/4624; nominal completed iteration4.696/4.095. Completed actual visited ply5.161/4.640 is available for8670/8385 actions respectively; pass/no-search rows are not silently filled. g10 actual visited ply remains unavailable.
+
+Action time p95=500.111/500.165ms, maximum572.528/583.833ms; >525ms27/9934 versus78/9891, >550ms12/24. This sample improves observed tails but does not guarantee a hard deadline or universal maximum reduction. GPU not used; eight one-thread workers, shared host. Fused policy path229.713ms of240.558ms average action (~95.5%) now dominates; value1.057ms and accumulator1.702ms are separate. That percentage increases because other costs fell and more nodes are searched, not because policy weights changed. TorchScript, bridge, enumeration, packing and cache costs remain in the policy path. No claim of fully native policy or unlimited speed.
+
+New cap6/48 diagnostic on the same known development states (240conditions, representative seed,72.943seconds) is separate from final matches and selection. Early/many-legal states remain actual completed4ply; middle fused5.667 versus previous4.667, unchanged by cap48. Late actual completed5.333→7.417ply for both; fused nominal48 does not mean48real visited plies. Late mean runtime16.03→28.86ms fused versus34.03→110.61ms previous. No cap48 match-strength claim.
+
+## Audit, preservation and reproduction
+
+All1536saved games passed legal replay, terminal scores, komi, fixed tasks, prefixes, seed/seat/model/source/library hashes. Audit10.223seconds. Start and post-start sharing with4,253,625known states are both0. There are21duplicate trajectory sets; these remain within opening clusters, not extra independent evidence. Campaign1442.717seconds; training updates0. Diagnostic/measurement/audit times are separate from campaign wall time. No saved old games or training were rerun.
+
+Frozen original NNUE checkpoints remain under artifacts/cpu-nnue/models; selected g5/g0/g5 identities and SHA256s are in plan.json. reproduction/ contains selected source and host binaries; implementation-selection.json binds hashes. Build with scripts/build_nnue_fused.py on a compatible CPU using the recorded dependencies; host -march=native binary is not portable to arbitrary CPUs. Use FusedPolicy, FusedSearch and set policy.packer=search.packed_observation as in nnue_fused_campaign.py. No automatic latest model reference. Prior NNUE_SPEED.md and artifacts/nnue-speed remain unchanged evidence.
+
+Read-only VPN8766/nnue shows both stages, real final results, full intervals and seed/seat/timing details. Chrome390×844/1440×900 verified rates, detail toggle, no horizontal page overflow, Viewer link and zero page exceptions; screenshots in artifacts/nnue-fused-ui. Only console restarted after live inactive check (PID3999471). 8765 remains PID3840137, old27human-record raw hashes unchanged, g10 verification in audit passed. No main merge, model adoption, human DB edits or public deployment.
+
+One archive preserves1577entries with source/host binary snapshots and all new games/measurements. Creation0.337seconds; decompression SHA256 verification0.106seconds passed against every original. Manifest: artifacts/nnue-fused/archives/manifest.json. Restore tar into a separate directory, verify hashes, and retain the frozen models from the same PR checkout; do not invoke campaign/holdout generation to restore data. Archive receipt files themselves are outside the archived payload. UI rollback is restoring the prior nnue.html/nnue_console.py only; no model or database rollback is involved.
