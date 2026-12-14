@@ -10,4 +10,4 @@ def data():
  def speedread(n):
   p=speed/n
   return json.loads(p.read_text()) if p.exists() else None
- return {'speed':{'status':speedread('status.json'),'selection':speedread('implementation-selection.json')}} | {k:read(v) for k,v in {'status':'status.json','results':'results.json','audit':'audit.json','selection':'selection.json'}.items() if k!='audit'} | {'audit_complete':bool((read('audit.json') or {}).get('success'))}
+ return {'speed':{'status':speedread('status.json'),'selection':speedread('implementation-selection.json'),'results':speedread('results.json'),'audit_complete':bool((speedread('audit.json') or {}).get('success'))}} | {k:read(v) for k,v in {'status':'status.json','results':'results.json','audit':'audit.json','selection':'selection.json'}.items() if k!='audit'} | {'audit_complete':bool((read('audit.json') or {}).get('success'))}
