@@ -1,0 +1,48 @@
+{
+  "start": 1797220364.2711504,
+  "deadline": 1797306764.2711506,
+  "baseline": "119833d",
+  "models": {
+    "1751401": {
+      "path": "artifacts/cpu-nnue/models/g5-1751401.pt",
+      "sha256": "bb9567d6c8da4de2200e2216c7186b3e97558fde9ebf8c1c100731ff6e4e060d"
+    },
+    "1751402": {
+      "path": "artifacts/cpu-nnue/models/g0-1751402.pt",
+      "sha256": "752907da4a2e6aac383eae8843cb632ba15c6f0d4efbbb63e3bf6bb917592a35"
+    },
+    "1751403": {
+      "path": "artifacts/cpu-nnue/models/g5-1751403.pt",
+      "sha256": "b01b6d58138f55d25a7b41c8b4af3bfa9e151e92585ccb0e2178b493a9012356"
+    }
+  },
+  "stages": [
+    "profile current traced layers/boundary",
+    "native ordered accumulation and separately reassociated shared-prefix kernels",
+    "3seed independent development correctness/rank/whole-search gates",
+    "freeze qualified implementation then fresh128groups x3seed x2seat vs previous-fused and g10"
+  ],
+  "selection": {
+    "max_logit_abs_error": 0.0002,
+    "max_top8_set_change_rate": 0.01,
+    "max_top8_order_change_rate": 0.02,
+    "max_fixed_depth_move_change_rate": 0.02,
+    "minimum_fixed_work_speedup": 1.15,
+    "rule": "exact rank candidates preferred if speed within5%; otherwise explicitly approximate and qualified by all preset gates; no final selection"
+  },
+  "resources": {
+    "threads": 1,
+    "evaluation_workers": 8,
+    "warmup": 5,
+    "repeats": 31
+  },
+  "eval": {
+    "ms": 500,
+    "width": 8,
+    "depth": 6,
+    "komi": 4,
+    "groups": 128,
+    "seed": 7512145128
+  },
+  "training_updates": 0
+}

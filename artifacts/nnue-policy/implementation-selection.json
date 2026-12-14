@@ -1,0 +1,89 @@
+{
+  "at": 1797220676.6620257,
+  "mode": 3,
+  "approximate": true,
+  "basis": {
+    "variants": [
+      {
+        "mode": 0,
+        "max_logit_error": 1.430511474609375e-05,
+        "rank_changes": 4,
+        "top8_order_changes": 0,
+        "top8_set_changes": 0,
+        "conditions": 978,
+        "move_changes": 0,
+        "search_conditions": 60,
+        "speedup": 1.0001265871212448,
+        "micro_median_us": 64.2300583422184
+      },
+      {
+        "mode": 1,
+        "max_logit_error": 1.430511474609375e-05,
+        "rank_changes": 4,
+        "top8_order_changes": 0,
+        "top8_set_changes": 0,
+        "conditions": 978,
+        "move_changes": 0,
+        "search_conditions": 60,
+        "speedup": 1.3562413071392547,
+        "micro_median_us": 48.36008884012699
+      },
+      {
+        "mode": 2,
+        "max_logit_error": 1.430511474609375e-05,
+        "rank_changes": 5,
+        "top8_order_changes": 0,
+        "top8_set_changes": 0,
+        "conditions": 978,
+        "move_changes": 0,
+        "search_conditions": 60,
+        "speedup": 1.1683237737534047,
+        "micro_median_us": 54.934993386268616
+      },
+      {
+        "mode": 3,
+        "max_logit_error": 1.430511474609375e-05,
+        "rank_changes": 5,
+        "top8_order_changes": 0,
+        "top8_set_changes": 0,
+        "conditions": 978,
+        "move_changes": 0,
+        "search_conditions": 60,
+        "speedup": 1.6620330326781232,
+        "micro_median_us": 40.26503302156925
+      }
+    ],
+    "selected_mode": 3,
+    "approximate": true,
+    "reference_micro_median_us": 72.92977534234524,
+    "native_internal_medians_us": {
+      "conv": 22.310297936201096,
+      "global_value": 2.089887857437134,
+      "gather_linear_tanh_prior": 11.945143342018127,
+      "native_total": 36.81564703583717
+    },
+    "note": "Policy rounding differs; not strict rank/bit identity. Reuse and SIMD gains separately measured. Evaluator and candidate population unchanged."
+  },
+  "files": {
+    "blokus/nnue_policy_native.pyx": "f5ad264b615b0904b4a5e5f570011c6e28740aabca48343520d3058f7341f993",
+    "blokus/nnue_policy_native.cpython-312-x86_64-linux-gnu.so": "11ae55120ebbc279a65fb50715c9214ac0c948e8a719fcaf2d63e130a91e99ec",
+    "blokus/nnue_policy_adapter.py": "04ff9d19b31ad60840db7b050483756a85b6992639ecfc54c8122af80208bafc",
+    "scripts/nnue_policy_campaign.py": "b0fec252865b33884b3bbf420ed8960aeb36c80e0d970cb490a658440d7b0b0a",
+    "scripts/build_nnue_policy_native.py": "bfa913ce6d01287e4a8f6439c99a680e848cfb9d9b5669c6845866d61ec4f595",
+    "blokus/nnue_fused.pyx": "f2f9f3d7bbae0c7cb96c02739e80e8b83a785f062628fb9e1d0782f1350ef8bc",
+    "blokus/nnue_fused.cpython-312-x86_64-linux-gnu.so": "db851996ef44bee254e82eda7525e8a1f569ff4eb119cfe0ddca01f16e32e0d7",
+    "blokus/nnue_fused_policy.py": "68602b826d9750b8300f6d0f89952f02c3f665e6987f7a9ed0aef0e74b76d851",
+    "blokus/nnue_policy_fast.py": "60339f4c2f43385c61272e87f6d83f0bfcf8e09c626c97a2f5cf5feb7b907c2a",
+    "blokus/nnue_fast.py": "fdd25ef93ffad3ea4b0e341ba5f83d968927e1e573a83a04dc32045316e7ec3c",
+    "/lib/x86_64-linux-gnu/libmvec.so.1": "56fe78235bcea3fc33079f7efc496840a878488a58d1d572834d3dfc0956daea"
+  },
+  "criteria": {
+    "max_logit_abs_error": 0.0002,
+    "max_top8_set_change_rate": 0.01,
+    "max_top8_order_change_rate": 0.02,
+    "max_fixed_depth_move_change_rate": 0.02,
+    "minimum_fixed_work_speedup": 1.15,
+    "rule": "exact rank candidates preferred if speed within5%; otherwise explicitly approximate and qualified by all preset gates; no final selection"
+  },
+  "final_results_seen": false
+}

@@ -1,0 +1,62 @@
+{
+  "variants": [
+    {
+      "mode": 0,
+      "max_logit_error": 1.430511474609375e-05,
+      "rank_changes": 4,
+      "top8_order_changes": 0,
+      "top8_set_changes": 0,
+      "conditions": 978,
+      "move_changes": 0,
+      "search_conditions": 60,
+      "speedup": 1.0001265871212448,
+      "micro_median_us": 64.2300583422184
+    },
+    {
+      "mode": 1,
+      "max_logit_error": 1.430511474609375e-05,
+      "rank_changes": 4,
+      "top8_order_changes": 0,
+      "top8_set_changes": 0,
+      "conditions": 978,
+      "move_changes": 0,
+      "search_conditions": 60,
+      "speedup": 1.3562413071392547,
+      "micro_median_us": 48.36008884012699
+    },
+    {
+      "mode": 2,
+      "max_logit_error": 1.430511474609375e-05,
+      "rank_changes": 5,
+      "top8_order_changes": 0,
+      "top8_set_changes": 0,
+      "conditions": 978,
+      "move_changes": 0,
+      "search_conditions": 60,
+      "speedup": 1.1683237737534047,
+      "micro_median_us": 54.934993386268616
+    },
+    {
+      "mode": 3,
+      "max_logit_error": 1.430511474609375e-05,
+      "rank_changes": 5,
+      "top8_order_changes": 0,
+      "top8_set_changes": 0,
+      "conditions": 978,
+      "move_changes": 0,
+      "search_conditions": 60,
+      "speedup": 1.6620330326781232,
+      "micro_median_us": 40.26503302156925
+    }
+  ],
+  "selected_mode": 3,
+  "approximate": true,
+  "reference_micro_median_us": 72.92977534234524,
+  "native_internal_medians_us": {
+    "conv": 22.310297936201096,
+    "global_value": 2.089887857437134,
+    "gather_linear_tanh_prior": 11.945143342018127,
+    "native_total": 36.81564703583717
+  },
+  "note": "Policy rounding differs; not strict rank/bit identity. Reuse and SIMD gains separately measured. Evaluator and candidate population unchanged."
+}
