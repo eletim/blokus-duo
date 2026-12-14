@@ -1,0 +1,18 @@
+{
+  "source_sha256": "f2f9f3d7bbae0c7cb96c02739e80e8b83a785f062628fb9e1d0782f1350ef8bc",
+  "binary_sha256": "db851996ef44bee254e82eda7525e8a1f569ff4eb119cfe0ddca01f16e32e0d7",
+  "binary": "blokus/nnue_fused.cpython-312-x86_64-linux-gnu.so",
+  "flags": [
+    "-O3",
+    "-march=native",
+    "-ffp-contract=off",
+    "-fPIC",
+    "-shared",
+    "-std=c11",
+    "-I/home/eletim/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/include/python3.12",
+    "-I/home/eletim/blokus-cpu-nnue/blokus"
+  ],
+  "compiler": "clang version 18.1.6 (https://github.com/ziglang/zig-bootstrap 98bc6bf4fc4009888d33941daf6b600d20a42a56)\nTarget: x86_64-unknown-linux-musl\nThread model: posix\nInstalledDir: /home/eletim/blokus-cpu-nnue\n",
+  "seconds": 3.396961695048958,
+  "cython": "3.2.2"
+}
