@@ -1,0 +1,3104 @@
+{
+  "rows": [
+    {
+      "index": 0,
+      "phase": "early",
+      "baseline": {
+        "depth": 4,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            20,
+            0,
+            3,
+            2
+          ],
+          [
+            20,
+            0,
+            3,
+            3
+          ],
+          [
+            20,
+            0,
+            2,
+            3
+          ],
+          [
+            18,
+            2,
+            4,
+            2
+          ],
+          [
+            19,
+            2,
+            4,
+            2
+          ],
+          [
+            19,
+            3,
+            3,
+            3
+          ],
+          [
+            20,
+            0,
+            3,
+            4
+          ],
+          [
+            17,
+            2,
+            4,
+            2
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          -3.9510223269462585,
+          -1.37375807762146,
+          -3.969383180141449,
+          -4.697051703929901,
+          -4.725958049297333,
+          -3.699196517467499,
+          -1.8944954872131348,
+          -3.1733118891716003
+        ],
+        "completed_visited_max_ply": 4,
+        "nodes": 1463,
+        "visits": 1462,
+        "visited_max_ply": 4,
+        "cache_hits": 8,
+        "cutoffs": 158,
+        "nn_policy_calls": 296,
+        "nn_value_calls": 1159,
+        "policy_seconds": 0.049120581708848476,
+        "value_seconds": 0.0002361256629228592,
+        "accumulator_seconds": 0.0002995855174958706,
+        "elapsed_ms": 50.186785869300365,
+        "selected_move": [
+          20,
+          0,
+          3,
+          3
+        ]
+      },
+      "profile": {
+        "depth": 4,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            20,
+            0,
+            3,
+            2
+          ],
+          [
+            20,
+            0,
+            3,
+            3
+          ],
+          [
+            20,
+            0,
+            2,
+            3
+          ],
+          [
+            18,
+            2,
+            4,
+            2
+          ],
+          [
+            19,
+            2,
+            4,
+            2
+          ],
+          [
+            19,
+            3,
+            3,
+            3
+          ],
+          [
+            20,
+            0,
+            3,
+            4
+          ],
+          [
+            17,
+            2,
+            4,
+            2
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          -3.9510223269462585,
+          -1.37375807762146,
+          -3.969383180141449,
+          -4.697051703929901,
+          -4.725958049297333,
+          -3.699196517467499,
+          -1.8944954872131348,
+          -3.1733118891716003
+        ],
+        "completed_visited_max_ply": 4,
+        "nodes": 1463,
+        "visits": 1462,
+        "visited_max_ply": 4,
+        "cache_hits": 8,
+        "cutoffs": 158,
+        "nn_policy_calls": 296,
+        "nn_value_calls": 1159,
+        "policy_seconds": 0.044266771990805864,
+        "value_seconds": 0.00025835679844021797,
+        "accumulator_seconds": 0.0003223344683647156,
+        "elapsed_ms": 45.66572466865182,
+        "selected_move": [
+          20,
+          0,
+          3,
+          3
+        ],
+        "control_profile": {
+          "key_seconds": 9.105633944272995e-05,
+          "tt_seconds": 0.00016383174806833267,
+          "pack_seconds": 0.009191809687763453,
+          "kernel_seconds": 0.02512524649500847,
+          "rank_and_moves_seconds": 0.009773895144462585,
+          "tt_entries": 1462,
+          "policy_entries": 296,
+          "leaf_entries": 1159
+        }
+      },
+      "timing": [
+        {
+          "median": 0.050252326764166355,
+          "p95": 0.05121646346524358
+        },
+        {
+          "median": 0.04567242506891489,
+          "p95": 0.04610492452047765
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "phase": "middle",
+      "baseline": {
+        "depth": 4,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            13,
+            2,
+            9,
+            12
+          ],
+          [
+            16,
+            5,
+            8,
+            12
+          ],
+          [
+            13,
+            1,
+            9,
+            12
+          ],
+          [
+            20,
+            0,
+            9,
+            11
+          ],
+          [
+            16,
+            6,
+            8,
+            12
+          ],
+          [
+            12,
+            5,
+            9,
+            12
+          ],
+          [
+            12,
+            3,
+            9,
+            12
+          ],
+          [
+            12,
+            7,
+            9,
+            12
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          -5.010393857955933,
+          -12.984821319580078,
+          -7.661925315856934,
+          0.16871070861816406,
+          -11.967320919036865,
+          -7.383585691452026,
+          -5.508085191249847,
+          -7.700199365615845
+        ],
+        "completed_visited_max_ply": 4,
+        "nodes": 1921,
+        "visits": 1920,
+        "visited_max_ply": 4,
+        "cache_hits": 8,
+        "cutoffs": 155,
+        "nn_policy_calls": 344,
+        "nn_value_calls": 1569,
+        "policy_seconds": 0.012905308976769447,
+        "value_seconds": 0.0002919938415288925,
+        "accumulator_seconds": 0.0003702724352478981,
+        "elapsed_ms": 14.188102912157774,
+        "selected_move": [
+          20,
+          0,
+          9,
+          11
+        ]
+      },
+      "profile": {
+        "depth": 4,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            13,
+            2,
+            9,
+            12
+          ],
+          [
+            16,
+            5,
+            8,
+            12
+          ],
+          [
+            13,
+            1,
+            9,
+            12
+          ],
+          [
+            20,
+            0,
+            9,
+            11
+          ],
+          [
+            16,
+            6,
+            8,
+            12
+          ],
+          [
+            12,
+            5,
+            9,
+            12
+          ],
+          [
+            12,
+            3,
+            9,
+            12
+          ],
+          [
+            12,
+            7,
+            9,
+            12
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          -5.010393857955933,
+          -12.984821319580078,
+          -7.661925315856934,
+          0.16871070861816406,
+          -11.967320919036865,
+          -7.383585691452026,
+          -5.508085191249847,
+          -7.700199365615845
+        ],
+        "completed_visited_max_ply": 4,
+        "nodes": 1921,
+        "visits": 1920,
+        "visited_max_ply": 4,
+        "cache_hits": 8,
+        "cutoffs": 155,
+        "nn_policy_calls": 344,
+        "nn_value_calls": 1569,
+        "policy_seconds": 0.012036789674311876,
+        "value_seconds": 0.0003219218924641609,
+        "accumulator_seconds": 0.00040540704503655434,
+        "elapsed_ms": 13.66982189938426,
+        "selected_move": [
+          20,
+          0,
+          9,
+          11
+        ],
+        "control_profile": {
+          "key_seconds": 0.00010895729064941406,
+          "tt_seconds": 0.00020387209951877594,
+          "pack_seconds": 0.003740532323718071,
+          "kernel_seconds": 0.0069817970506846905,
+          "rank_and_moves_seconds": 0.0012150239199399948,
+          "tt_entries": 1920,
+          "policy_entries": 344,
+          "leaf_entries": 1569
+        }
+      },
+      "timing": [
+        {
+          "median": 0.014299703296273947,
+          "p95": 0.014352814992889762
+        },
+        {
+          "median": 0.013675151858478785,
+          "p95": 0.013725241972133517
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "phase": "pass",
+      "baseline": {
+        "depth": 0,
+        "stages": [],
+        "fallback": true,
+        "forced_pass": true,
+        "nodes": 0,
+        "visits": 0,
+        "visited_max_ply": 0,
+        "cache_hits": 0,
+        "cutoffs": 0,
+        "nn_policy_calls": 0,
+        "nn_value_calls": 0,
+        "policy_seconds": 1.8600374460220337e-05,
+        "value_seconds": 0.0,
+        "accumulator_seconds": 8.796341717243195e-07,
+        "elapsed_ms": 0.020219944417476654,
+        "selected_move": null
+      },
+      "profile": {
+        "depth": 0,
+        "stages": [],
+        "fallback": true,
+        "forced_pass": true,
+        "nodes": 0,
+        "visits": 0,
+        "visited_max_ply": 0,
+        "cache_hits": 0,
+        "cutoffs": 0,
+        "nn_policy_calls": 0,
+        "nn_value_calls": 0,
+        "policy_seconds": 1.872982829809189e-05,
+        "value_seconds": 0.0,
+        "accumulator_seconds": 8.600763976573944e-07,
+        "elapsed_ms": 0.020449981093406677,
+        "selected_move": null,
+        "control_profile": {
+          "key_seconds": 0.0,
+          "tt_seconds": 0.0,
+          "pack_seconds": 0.0,
+          "kernel_seconds": 0.0,
+          "rank_and_moves_seconds": 0.0,
+          "tt_entries": 0,
+          "policy_entries": 0,
+          "leaf_entries": 0
+        }
+      },
+      "timing": [
+        {
+          "median": 2.3560132831335068e-05,
+          "p95": 2.4799304082989692e-05
+        },
+        {
+          "median": 2.3730099201202393e-05,
+          "p95": 2.384115941822529e-05
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "phase": "middle",
+      "baseline": {
+        "depth": 4,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            18,
+            1,
+            2,
+            11
+          ],
+          [
+            15,
+            0,
+            2,
+            11
+          ],
+          [
+            18,
+            0,
+            2,
+            11
+          ],
+          [
+            14,
+            1,
+            2,
+            11
+          ],
+          [
+            20,
+            0,
+            1,
+            11
+          ],
+          [
+            15,
+            3,
+            1,
+            11
+          ],
+          [
+            14,
+            1,
+            0,
+            11
+          ],
+          [
+            11,
+            5,
+            1,
+            11
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          -1.378957211971283,
+          -4.417927503585815,
+          -2.2915225625038147,
+          -3.6720731258392334,
+          -1.420961320400238,
+          -4.67059063911438,
+          -3.232100486755371,
+          -5.576108455657959
+        ],
+        "completed_visited_max_ply": 4,
+        "nodes": 1283,
+        "visits": 1282,
+        "visited_max_ply": 4,
+        "cache_hits": 8,
+        "cutoffs": 164,
+        "nn_policy_calls": 282,
+        "nn_value_calls": 993,
+        "policy_seconds": 0.0064509860239923,
+        "value_seconds": 0.00019788462668657303,
+        "accumulator_seconds": 0.0002452358603477478,
+        "elapsed_ms": 7.306547369807959,
+        "selected_move": [
+          18,
+          1,
+          2,
+          11
+        ]
+      },
+      "profile": {
+        "depth": 4,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            18,
+            1,
+            2,
+            11
+          ],
+          [
+            15,
+            0,
+            2,
+            11
+          ],
+          [
+            18,
+            0,
+            2,
+            11
+          ],
+          [
+            14,
+            1,
+            2,
+            11
+          ],
+          [
+            20,
+            0,
+            1,
+            11
+          ],
+          [
+            15,
+            3,
+            1,
+            11
+          ],
+          [
+            14,
+            1,
+            0,
+            11
+          ],
+          [
+            11,
+            5,
+            1,
+            11
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          -1.378957211971283,
+          -4.417927503585815,
+          -2.2915225625038147,
+          -3.6720731258392334,
+          -1.420961320400238,
+          -4.67059063911438,
+          -3.232100486755371,
+          -5.576108455657959
+        ],
+        "completed_visited_max_ply": 4,
+        "nodes": 1283,
+        "visits": 1282,
+        "visited_max_ply": 4,
+        "cache_hits": 8,
+        "cutoffs": 164,
+        "nn_policy_calls": 282,
+        "nn_value_calls": 993,
+        "policy_seconds": 0.00618360098451376,
+        "value_seconds": 0.00021983683109283447,
+        "accumulator_seconds": 0.00026324810460209846,
+        "elapsed_ms": 7.2574373334646225,
+        "selected_move": [
+          18,
+          1,
+          2,
+          11
+        ],
+        "control_profile": {
+          "key_seconds": 7.28284940123558e-05,
+          "tt_seconds": 0.00012433156371116638,
+          "pack_seconds": 0.002189840190112591,
+          "kernel_seconds": 0.003562998492270708,
+          "rank_and_moves_seconds": 0.00036010751500725746,
+          "tt_entries": 1282,
+          "policy_entries": 282,
+          "leaf_entries": 993
+        }
+      },
+      "timing": [
+        {
+          "median": 0.007354546803981066,
+          "p95": 0.0073934688698500395
+        },
+        {
+          "median": 0.0072754668071866035,
+          "p95": 0.0073726143222302195
+        }
+      ]
+    },
+    {
+      "index": 80,
+      "phase": "early",
+      "baseline": {
+        "depth": 4,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            20,
+            0,
+            3,
+            2
+          ],
+          [
+            20,
+            0,
+            3,
+            3
+          ],
+          [
+            20,
+            0,
+            2,
+            3
+          ],
+          [
+            18,
+            2,
+            4,
+            2
+          ],
+          [
+            19,
+            2,
+            4,
+            2
+          ],
+          [
+            19,
+            3,
+            3,
+            3
+          ],
+          [
+            20,
+            0,
+            3,
+            4
+          ],
+          [
+            17,
+            2,
+            4,
+            2
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          -3.9510223269462585,
+          -1.37375807762146,
+          -3.969383180141449,
+          -4.697051703929901,
+          -4.725958049297333,
+          -3.699196517467499,
+          -1.8944954872131348,
+          -3.1733118891716003
+        ],
+        "completed_visited_max_ply": 4,
+        "nodes": 1463,
+        "visits": 1462,
+        "visited_max_ply": 4,
+        "cache_hits": 8,
+        "cutoffs": 158,
+        "nn_policy_calls": 296,
+        "nn_value_calls": 1159,
+        "policy_seconds": 0.04829487344250083,
+        "value_seconds": 0.00023605069145560265,
+        "accumulator_seconds": 0.00029451120644807816,
+        "elapsed_ms": 49.339483957737684,
+        "selected_move": [
+          20,
+          0,
+          3,
+          3
+        ]
+      },
+      "profile": {
+        "depth": 4,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            20,
+            0,
+            3,
+            2
+          ],
+          [
+            20,
+            0,
+            3,
+            3
+          ],
+          [
+            20,
+            0,
+            2,
+            3
+          ],
+          [
+            18,
+            2,
+            4,
+            2
+          ],
+          [
+            19,
+            2,
+            4,
+            2
+          ],
+          [
+            19,
+            3,
+            3,
+            3
+          ],
+          [
+            20,
+            0,
+            3,
+            4
+          ],
+          [
+            17,
+            2,
+            4,
+            2
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          -3.9510223269462585,
+          -1.37375807762146,
+          -3.969383180141449,
+          -4.697051703929901,
+          -4.725958049297333,
+          -3.699196517467499,
+          -1.8944954872131348,
+          -3.1733118891716003
+        ],
+        "completed_visited_max_ply": 4,
+        "nodes": 1463,
+        "visits": 1462,
+        "visited_max_ply": 4,
+        "cache_hits": 8,
+        "cutoffs": 158,
+        "nn_policy_calls": 296,
+        "nn_value_calls": 1159,
+        "policy_seconds": 0.04391489503905177,
+        "value_seconds": 0.00025699054822325706,
+        "accumulator_seconds": 0.00030945101752877235,
+        "elapsed_ms": 45.22348381578922,
+        "selected_move": [
+          20,
+          0,
+          3,
+          3
+        ],
+        "control_profile": {
+          "key_seconds": 8.602254092693329e-05,
+          "tt_seconds": 0.00015488360077142715,
+          "pack_seconds": 0.009071670472621918,
+          "kernel_seconds": 0.025036676786839962,
+          "rank_and_moves_seconds": 0.00965419551357627,
+          "tt_entries": 1462,
+          "policy_entries": 296,
+          "leaf_entries": 1159
+        }
+      },
+      "timing": [
+        {
+          "median": 0.04953588405624032,
+          "p95": 0.049731280002743
+        },
+        {
+          "median": 0.045315835159271955,
+          "p95": 0.045508934929966924
+        }
+      ]
+    },
+    {
+      "index": 96,
+      "phase": "middle",
+      "baseline": {
+        "depth": 4,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            6,
+            1,
+            4,
+            11
+          ],
+          [
+            3,
+            2,
+            4,
+            11
+          ]
+        ],
+        "root_width": 2,
+        "internal_width": 8,
+        "root_scores": [
+          -9.124175786972046,
+          -10.205430030822754
+        ],
+        "completed_visited_max_ply": 4,
+        "nodes": 107,
+        "visits": 106,
+        "visited_max_ply": 4,
+        "cache_hits": 2,
+        "cutoffs": 10,
+        "nn_policy_calls": 35,
+        "nn_value_calls": 70,
+        "policy_seconds": 0.00048132985830307007,
+        "value_seconds": 1.0108109563589096e-05,
+        "accumulator_seconds": 1.7488375306129456e-05,
+        "elapsed_ms": 0.5446607246994972,
+        "selected_move": [
+          6,
+          1,
+          4,
+          11
+        ]
+      },
+      "profile": {
+        "depth": 4,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            6,
+            1,
+            4,
+            11
+          ],
+          [
+            3,
+            2,
+            4,
+            11
+          ]
+        ],
+        "root_width": 2,
+        "internal_width": 8,
+        "root_scores": [
+          -9.124175786972046,
+          -10.205430030822754
+        ],
+        "completed_visited_max_ply": 4,
+        "nodes": 107,
+        "visits": 106,
+        "visited_max_ply": 4,
+        "cache_hits": 2,
+        "cutoffs": 10,
+        "nn_policy_calls": 35,
+        "nn_value_calls": 70,
+        "policy_seconds": 0.00047602085396647453,
+        "value_seconds": 1.0631047189235687e-05,
+        "accumulator_seconds": 1.813843846321106e-05,
+        "elapsed_ms": 0.5543618462979794,
+        "selected_move": [
+          6,
+          1,
+          4,
+          11
+        ],
+        "control_profile": {
+          "key_seconds": 5.852896720170975e-06,
+          "tt_seconds": 9.230338037014008e-06,
+          "pack_seconds": 0.00015695393085479736,
+          "kernel_seconds": 0.00028768740594387054,
+          "rank_and_moves_seconds": 5.019828677177429e-06,
+          "tt_entries": 106,
+          "policy_entries": 35,
+          "leaf_entries": 70
+        }
+      },
+      "timing": [
+        {
+          "median": 0.0005485811270773411,
+          "p95": 0.0005526727996766567
+        },
+        {
+          "median": 0.0005586319603025913,
+          "p95": 0.0005680138245224952
+        }
+      ]
+    },
+    {
+      "index": 112,
+      "phase": "early",
+      "baseline": {
+        "depth": 4,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            20,
+            0,
+            3,
+            2
+          ],
+          [
+            20,
+            0,
+            3,
+            3
+          ],
+          [
+            20,
+            0,
+            2,
+            3
+          ],
+          [
+            18,
+            2,
+            4,
+            2
+          ],
+          [
+            19,
+            2,
+            4,
+            2
+          ],
+          [
+            19,
+            3,
+            3,
+            3
+          ],
+          [
+            20,
+            0,
+            3,
+            4
+          ],
+          [
+            17,
+            2,
+            4,
+            2
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          -3.9510223269462585,
+          -1.37375807762146,
+          -3.969383180141449,
+          -4.697051703929901,
+          -4.725958049297333,
+          -3.699196517467499,
+          -1.8944954872131348,
+          -3.1733118891716003
+        ],
+        "completed_visited_max_ply": 4,
+        "nodes": 1463,
+        "visits": 1462,
+        "visited_max_ply": 4,
+        "cache_hits": 8,
+        "cutoffs": 158,
+        "nn_policy_calls": 296,
+        "nn_value_calls": 1159,
+        "policy_seconds": 0.04950559325516224,
+        "value_seconds": 0.00023793475702404976,
+        "accumulator_seconds": 0.0002976902760565281,
+        "elapsed_ms": 50.55459728464484,
+        "selected_move": [
+          20,
+          0,
+          3,
+          3
+        ]
+      },
+      "profile": {
+        "depth": 4,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            20,
+            0,
+            3,
+            2
+          ],
+          [
+            20,
+            0,
+            3,
+            3
+          ],
+          [
+            20,
+            0,
+            2,
+            3
+          ],
+          [
+            18,
+            2,
+            4,
+            2
+          ],
+          [
+            19,
+            2,
+            4,
+            2
+          ],
+          [
+            19,
+            3,
+            3,
+            3
+          ],
+          [
+            20,
+            0,
+            3,
+            4
+          ],
+          [
+            17,
+            2,
+            4,
+            2
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          -3.9510223269462585,
+          -1.37375807762146,
+          -3.969383180141449,
+          -4.697051703929901,
+          -4.725958049297333,
+          -3.699196517467499,
+          -1.8944954872131348,
+          -3.1733118891716003
+        ],
+        "completed_visited_max_ply": 4,
+        "nodes": 1463,
+        "visits": 1462,
+        "visited_max_ply": 4,
+        "cache_hits": 8,
+        "cutoffs": 158,
+        "nn_policy_calls": 296,
+        "nn_value_calls": 1159,
+        "policy_seconds": 0.04400326730683446,
+        "value_seconds": 0.00026121875271201134,
+        "accumulator_seconds": 0.00031600240617990494,
+        "elapsed_ms": 45.344365295022726,
+        "selected_move": [
+          20,
+          0,
+          3,
+          3
+        ],
+        "control_profile": {
+          "key_seconds": 8.936971426010132e-05,
+          "tt_seconds": 0.00015676021575927734,
+          "pack_seconds": 0.009122634306550026,
+          "kernel_seconds": 0.025072452146559954,
+          "rank_and_moves_seconds": 0.009653740096837282,
+          "tt_entries": 1462,
+          "policy_entries": 296,
+          "leaf_entries": 1159
+        }
+      },
+      "timing": [
+        {
+          "median": 0.05032861698418856,
+          "p95": 0.05095978388562798
+        },
+        {
+          "median": 0.04552252497524023,
+          "p95": 0.04615534767508507
+        }
+      ]
+    },
+    {
+      "index": 128,
+      "phase": "middle",
+      "baseline": {
+        "depth": 4,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            13,
+            0,
+            0,
+            1
+          ],
+          [
+            9,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            8
+          ],
+          [
+            8,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            0,
+            9,
+            8
+          ],
+          [
+            16,
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            13
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          -6.378399133682251,
+          -4.02743124961853,
+          -7.713208436965942,
+          -9.4445481300354,
+          -7.4050514698028564,
+          -6.681648433208466,
+          -7.081479072570801,
+          -6.97077202796936
+        ],
+        "completed_visited_max_ply": 4,
+        "nodes": 988,
+        "visits": 987,
+        "visited_max_ply": 4,
+        "cache_hits": 8,
+        "cutoffs": 115,
+        "nn_policy_calls": 221,
+        "nn_value_calls": 759,
+        "policy_seconds": 0.003574732691049576,
+        "value_seconds": 0.00012085353955626488,
+        "accumulator_seconds": 0.0001749829389154911,
+        "elapsed_ms": 4.178890027105808,
+        "selected_move": [
+          9,
+          0,
+          0,
+          0
+        ]
+      },
+      "profile": {
+        "depth": 4,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            13,
+            0,
+            0,
+            1
+          ],
+          [
+            9,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            8
+          ],
+          [
+            8,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            0,
+            9,
+            8
+          ],
+          [
+            16,
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            13
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          -6.378399133682251,
+          -4.02743124961853,
+          -7.713208436965942,
+          -9.4445481300354,
+          -7.4050514698028564,
+          -6.681648433208466,
+          -7.081479072570801,
+          -6.97077202796936
+        ],
+        "completed_visited_max_ply": 4,
+        "nodes": 988,
+        "visits": 987,
+        "visited_max_ply": 4,
+        "cache_hits": 8,
+        "cutoffs": 115,
+        "nn_policy_calls": 221,
+        "nn_value_calls": 759,
+        "policy_seconds": 0.0034899613820016384,
+        "value_seconds": 0.00013284292072057724,
+        "accumulator_seconds": 0.00018643448129296303,
+        "elapsed_ms": 4.260940011590719,
+        "selected_move": [
+          9,
+          0,
+          0,
+          0
+        ],
+        "control_profile": {
+          "key_seconds": 5.5820681154727936e-05,
+          "tt_seconds": 9.23345796763897e-05,
+          "pack_seconds": 0.0012990930117666721,
+          "kernel_seconds": 0.002049426082521677,
+          "rank_and_moves_seconds": 9.186659008264542e-05,
+          "tt_entries": 987,
+          "policy_entries": 221,
+          "leaf_entries": 759
+        }
+      },
+      "timing": [
+        {
+          "median": 0.004205119796097279,
+          "p95": 0.004274239717051387
+        },
+        {
+          "median": 0.0042825499549508095,
+          "p95": 0.004340318962931633
+        }
+      ]
+    },
+    {
+      "index": 144,
+      "phase": "pass",
+      "baseline": {
+        "depth": 0,
+        "stages": [],
+        "fallback": true,
+        "forced_pass": true,
+        "nodes": 0,
+        "visits": 0,
+        "visited_max_ply": 0,
+        "cache_hits": 0,
+        "cutoffs": 0,
+        "nn_policy_calls": 0,
+        "nn_value_calls": 0,
+        "policy_seconds": 1.722993329167366e-05,
+        "value_seconds": 0.0,
+        "accumulator_seconds": 9.499490261077881e-07,
+        "elapsed_ms": 0.018919818103313446,
+        "selected_move": null
+      },
+      "profile": {
+        "depth": 0,
+        "stages": [],
+        "fallback": true,
+        "forced_pass": true,
+        "nodes": 0,
+        "visits": 0,
+        "visited_max_ply": 0,
+        "cache_hits": 0,
+        "cutoffs": 0,
+        "nn_policy_calls": 0,
+        "nn_value_calls": 0,
+        "policy_seconds": 1.7609912902116776e-05,
+        "value_seconds": 0.0,
+        "accumulator_seconds": 9.601935744285583e-07,
+        "elapsed_ms": 0.019399914890527725,
+        "selected_move": null,
+        "control_profile": {
+          "key_seconds": 0.0,
+          "tt_seconds": 0.0,
+          "pack_seconds": 0.0,
+          "kernel_seconds": 0.0,
+          "rank_and_moves_seconds": 0.0,
+          "tt_entries": 0,
+          "policy_entries": 0,
+          "leaf_entries": 0
+        }
+      },
+      "timing": [
+        {
+          "median": 2.2510066628456116e-05,
+          "p95": 2.4263001978397367e-05
+        },
+        {
+          "median": 2.253009006381035e-05,
+          "p95": 2.285991795361042e-05
+        }
+      ]
+    },
+    {
+      "index": 160,
+      "phase": "middle",
+      "baseline": {
+        "depth": 4,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            20,
+            0,
+            5,
+            0
+          ],
+          [
+            11,
+            3,
+            5,
+            6
+          ],
+          [
+            16,
+            3,
+            5,
+            6
+          ],
+          [
+            16,
+            2,
+            3,
+            9
+          ],
+          [
+            15,
+            2,
+            5,
+            5
+          ],
+          [
+            11,
+            6,
+            5,
+            5
+          ],
+          [
+            11,
+            5,
+            5,
+            12
+          ],
+          [
+            11,
+            5,
+            5,
+            5
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          -0.9613940119743347,
+          3.279519557952881,
+          3.045889377593994,
+          -2.8061907291412354,
+          8.34343147277832,
+          6.474340915679932,
+          -0.40455764532089233,
+          5.30678129196167
+        ],
+        "completed_visited_max_ply": 4,
+        "nodes": 1942,
+        "visits": 1941,
+        "visited_max_ply": 4,
+        "cache_hits": 8,
+        "cutoffs": 180,
+        "nn_policy_calls": 353,
+        "nn_value_calls": 1581,
+        "policy_seconds": 0.012327040545642376,
+        "value_seconds": 0.000274470541626215,
+        "accumulator_seconds": 0.00037339748814702034,
+        "elapsed_ms": 13.606701046228409,
+        "selected_move": [
+          15,
+          2,
+          5,
+          5
+        ]
+      },
+      "profile": {
+        "depth": 4,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            20,
+            0,
+            5,
+            0
+          ],
+          [
+            11,
+            3,
+            5,
+            6
+          ],
+          [
+            16,
+            3,
+            5,
+            6
+          ],
+          [
+            16,
+            2,
+            3,
+            9
+          ],
+          [
+            15,
+            2,
+            5,
+            5
+          ],
+          [
+            11,
+            6,
+            5,
+            5
+          ],
+          [
+            11,
+            5,
+            5,
+            12
+          ],
+          [
+            11,
+            5,
+            5,
+            5
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          -0.9613940119743347,
+          3.279519557952881,
+          3.045889377593994,
+          -2.8061907291412354,
+          8.34343147277832,
+          6.474340915679932,
+          -0.40455764532089233,
+          5.30678129196167
+        ],
+        "completed_visited_max_ply": 4,
+        "nodes": 1942,
+        "visits": 1941,
+        "visited_max_ply": 4,
+        "cache_hits": 8,
+        "cutoffs": 180,
+        "nn_policy_calls": 353,
+        "nn_value_calls": 1581,
+        "policy_seconds": 0.01157910143956542,
+        "value_seconds": 0.00030227331444621086,
+        "accumulator_seconds": 0.00039928220212459564,
+        "elapsed_ms": 13.196890708059072,
+        "selected_move": [
+          15,
+          2,
+          5,
+          5
+        ],
+        "control_profile": {
+          "key_seconds": 0.0001111794263124466,
+          "tt_seconds": 0.00019513769075274467,
+          "pack_seconds": 0.003833343740552664,
+          "kernel_seconds": 0.006503694225102663,
+          "rank_and_moves_seconds": 0.0011569280177354813,
+          "tt_entries": 1941,
+          "policy_entries": 353,
+          "leaf_entries": 1581
+        }
+      },
+      "timing": [
+        {
+          "median": 0.013699010945856571,
+          "p95": 0.013759544165804983
+        },
+        {
+          "median": 0.013166640885174274,
+          "p95": 0.013269671378657222
+        }
+      ]
+    },
+    {
+      "index": 176,
+      "phase": "pass",
+      "baseline": {
+        "depth": 0,
+        "stages": [],
+        "fallback": true,
+        "forced_pass": true,
+        "nodes": 0,
+        "visits": 0,
+        "visited_max_ply": 0,
+        "cache_hits": 0,
+        "cutoffs": 0,
+        "nn_policy_calls": 0,
+        "nn_value_calls": 0,
+        "policy_seconds": 1.622084528207779e-05,
+        "value_seconds": 0.0,
+        "accumulator_seconds": 9.103678166866302e-07,
+        "elapsed_ms": 0.017900951206684113,
+        "selected_move": null
+      },
+      "profile": {
+        "depth": 0,
+        "stages": [],
+        "fallback": true,
+        "forced_pass": true,
+        "nodes": 0,
+        "visits": 0,
+        "visited_max_ply": 0,
+        "cache_hits": 0,
+        "cutoffs": 0,
+        "nn_policy_calls": 0,
+        "nn_value_calls": 0,
+        "policy_seconds": 1.635029911994934e-05,
+        "value_seconds": 0.0,
+        "accumulator_seconds": 9.19681042432785e-07,
+        "elapsed_ms": 0.018150079995393753,
+        "selected_move": null,
+        "control_profile": {
+          "key_seconds": 0.0,
+          "tt_seconds": 0.0,
+          "pack_seconds": 0.0,
+          "kernel_seconds": 0.0,
+          "rank_and_moves_seconds": 0.0,
+          "tt_entries": 0,
+          "policy_entries": 0,
+          "leaf_entries": 0
+        }
+      },
+      "timing": [
+        {
+          "median": 2.1529849618673325e-05,
+          "p95": 2.1750014275312425e-05
+        },
+        {
+          "median": 2.1620187908411026e-05,
+          "p95": 2.4013314396142958e-05
+        }
+      ]
+    },
+    {
+      "index": 192,
+      "phase": "middle",
+      "baseline": {
+        "depth": 4,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            13,
+            0,
+            0,
+            4
+          ],
+          [
+            16,
+            5,
+            0,
+            7
+          ],
+          [
+            12,
+            1,
+            0,
+            3
+          ],
+          [
+            18,
+            2,
+            1,
+            7
+          ],
+          [
+            15,
+            0,
+            1,
+            6
+          ],
+          [
+            16,
+            4,
+            0,
+            4
+          ],
+          [
+            16,
+            1,
+            0,
+            3
+          ],
+          [
+            12,
+            0,
+            0,
+            4
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          1.6785504817962646,
+          1.8422186374664307,
+          -0.157787024974823,
+          2.3086025714874268,
+          4.756567001342773,
+          3.8705568313598633,
+          4.7677788734436035,
+          0.5994958877563477
+        ],
+        "completed_visited_max_ply": 4,
+        "nodes": 1388,
+        "visits": 1387,
+        "visited_max_ply": 4,
+        "cache_hits": 8,
+        "cutoffs": 142,
+        "nn_policy_calls": 278,
+        "nn_value_calls": 1102,
+        "policy_seconds": 0.007918663788586855,
+        "value_seconds": 0.00019975285977125168,
+        "accumulator_seconds": 0.0002670693211257458,
+        "elapsed_ms": 8.826359640806913,
+        "selected_move": [
+          16,
+          1,
+          0,
+          3
+        ]
+      },
+      "profile": {
+        "depth": 4,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            13,
+            0,
+            0,
+            4
+          ],
+          [
+            16,
+            5,
+            0,
+            7
+          ],
+          [
+            12,
+            1,
+            0,
+            3
+          ],
+          [
+            18,
+            2,
+            1,
+            7
+          ],
+          [
+            15,
+            0,
+            1,
+            6
+          ],
+          [
+            16,
+            4,
+            0,
+            4
+          ],
+          [
+            16,
+            1,
+            0,
+            3
+          ],
+          [
+            12,
+            0,
+            0,
+            4
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          1.6785504817962646,
+          1.8422186374664307,
+          -0.157787024974823,
+          2.3086025714874268,
+          4.756567001342773,
+          3.8705568313598633,
+          4.7677788734436035,
+          0.5994958877563477
+        ],
+        "completed_visited_max_ply": 4,
+        "nodes": 1388,
+        "visits": 1387,
+        "visited_max_ply": 4,
+        "cache_hits": 8,
+        "cutoffs": 142,
+        "nn_policy_calls": 278,
+        "nn_value_calls": 1102,
+        "policy_seconds": 0.0074727521277964115,
+        "value_seconds": 0.00022305315360426903,
+        "accumulator_seconds": 0.00029238779097795486,
+        "elapsed_ms": 8.634820114821196,
+        "selected_move": [
+          16,
+          1,
+          0,
+          3
+        ],
+        "control_profile": {
+          "key_seconds": 7.981900125741959e-05,
+          "tt_seconds": 0.00013988744467496872,
+          "pack_seconds": 0.00242491252720356,
+          "kernel_seconds": 0.004260173998773098,
+          "rank_and_moves_seconds": 0.0006827088072896004,
+          "tt_entries": 1387,
+          "policy_entries": 278,
+          "leaf_entries": 1102
+        }
+      },
+      "timing": [
+        {
+          "median": 0.008843840099871159,
+          "p95": 0.008866820111870765
+        },
+        {
+          "median": 0.008640000130981207,
+          "p95": 0.00866993460804224
+        }
+      ]
+    },
+    {
+      "index": 208,
+      "phase": "early",
+      "baseline": {
+        "depth": 4,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            19,
+            1,
+            5,
+            3
+          ],
+          [
+            20,
+            0,
+            6,
+            4
+          ],
+          [
+            18,
+            1,
+            6,
+            5
+          ],
+          [
+            19,
+            0,
+            6,
+            4
+          ],
+          [
+            17,
+            1,
+            5,
+            3
+          ],
+          [
+            20,
+            0,
+            4,
+            1
+          ],
+          [
+            17,
+            0,
+            6,
+            4
+          ],
+          [
+            16,
+            1,
+            5,
+            2
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          -1.5161819458007812,
+          -0.43221163749694824,
+          -1.9722025394439697,
+          0.150709867477417,
+          -2.8320314288139343,
+          -1.192429780960083,
+          -0.5114803314208984,
+          -1.7029428482055664
+        ],
+        "completed_visited_max_ply": 4,
+        "nodes": 1618,
+        "visits": 1617,
+        "visited_max_ply": 4,
+        "cache_hits": 8,
+        "cutoffs": 133,
+        "nn_policy_calls": 292,
+        "nn_value_calls": 1318,
+        "policy_seconds": 0.032254711259156466,
+        "value_seconds": 0.000279412604868412,
+        "accumulator_seconds": 0.00032086437568068504,
+        "elapsed_ms": 33.40393723919988,
+        "selected_move": [
+          19,
+          0,
+          6,
+          4
+        ]
+      },
+      "profile": {
+        "depth": 4,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            19,
+            1,
+            5,
+            3
+          ],
+          [
+            20,
+            0,
+            6,
+            4
+          ],
+          [
+            18,
+            1,
+            6,
+            5
+          ],
+          [
+            19,
+            0,
+            6,
+            4
+          ],
+          [
+            17,
+            1,
+            5,
+            3
+          ],
+          [
+            20,
+            0,
+            4,
+            1
+          ],
+          [
+            17,
+            0,
+            6,
+            4
+          ],
+          [
+            16,
+            1,
+            5,
+            2
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          -1.5161819458007812,
+          -0.43221163749694824,
+          -1.9722025394439697,
+          0.150709867477417,
+          -2.8320314288139343,
+          -1.192429780960083,
+          -0.5114803314208984,
+          -1.7029428482055664
+        ],
+        "completed_visited_max_ply": 4,
+        "nodes": 1618,
+        "visits": 1617,
+        "visited_max_ply": 4,
+        "cache_hits": 8,
+        "cutoffs": 133,
+        "nn_policy_calls": 292,
+        "nn_value_calls": 1318,
+        "policy_seconds": 0.02917102398350835,
+        "value_seconds": 0.00031642382964491844,
+        "accumulator_seconds": 0.00033245980739593506,
+        "elapsed_ms": 30.62783135101199,
+        "selected_move": [
+          19,
+          0,
+          6,
+          4
+        ],
+        "control_profile": {
+          "key_seconds": 9.46754589676857e-05,
+          "tt_seconds": 0.00016628531739115715,
+          "pack_seconds": 0.0070315212942659855,
+          "kernel_seconds": 0.01617245189845562,
+          "rank_and_moves_seconds": 0.00578591413795948,
+          "tt_entries": 1617,
+          "policy_entries": 292,
+          "leaf_entries": 1318
+        }
+      },
+      "timing": [
+        {
+          "median": 0.03370376816019416,
+          "p95": 0.034192692721262574
+        },
+        {
+          "median": 0.03068444086238742,
+          "p95": 0.030886756908148526
+        }
+      ]
+    },
+    {
+      "index": 224,
+      "phase": "pass",
+      "baseline": {
+        "depth": 0,
+        "stages": [],
+        "fallback": true,
+        "forced_pass": true,
+        "nodes": 0,
+        "visits": 0,
+        "visited_max_ply": 0,
+        "cache_hits": 0,
+        "cutoffs": 0,
+        "nn_policy_calls": 0,
+        "nn_value_calls": 0,
+        "policy_seconds": 1.8650200217962265e-05,
+        "value_seconds": 0.0,
+        "accumulator_seconds": 8.796341717243195e-07,
+        "elapsed_ms": 0.02025999128818512,
+        "selected_move": null
+      },
+      "profile": {
+        "depth": 0,
+        "stages": [],
+        "fallback": true,
+        "forced_pass": true,
+        "nodes": 0,
+        "visits": 0,
+        "visited_max_ply": 0,
+        "cache_hits": 0,
+        "cutoffs": 0,
+        "nn_policy_calls": 0,
+        "nn_value_calls": 0,
+        "policy_seconds": 1.876009628176689e-05,
+        "value_seconds": 0.0,
+        "accumulator_seconds": 8.898787200450897e-07,
+        "elapsed_ms": 0.020500272512435913,
+        "selected_move": null,
+        "control_profile": {
+          "key_seconds": 0.0,
+          "tt_seconds": 0.0,
+          "pack_seconds": 0.0,
+          "kernel_seconds": 0.0,
+          "rank_and_moves_seconds": 0.0,
+          "tt_entries": 0,
+          "policy_entries": 0,
+          "leaf_entries": 0
+        }
+      },
+      "timing": [
+        {
+          "median": 2.3679807782173157e-05,
+          "p95": 2.703801728785038e-05
+        },
+        {
+          "median": 2.3870263248682022e-05,
+          "p95": 2.543632872402668e-05
+        }
+      ]
+    },
+    {
+      "index": 240,
+      "phase": "early",
+      "baseline": {
+        "depth": 4,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            20,
+            0,
+            3,
+            2
+          ],
+          [
+            20,
+            0,
+            3,
+            3
+          ],
+          [
+            20,
+            0,
+            2,
+            3
+          ],
+          [
+            18,
+            2,
+            4,
+            2
+          ],
+          [
+            19,
+            2,
+            4,
+            2
+          ],
+          [
+            19,
+            3,
+            3,
+            3
+          ],
+          [
+            20,
+            0,
+            3,
+            4
+          ],
+          [
+            17,
+            2,
+            4,
+            2
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          -3.9510223269462585,
+          -1.37375807762146,
+          -3.969383180141449,
+          -4.697051703929901,
+          -4.725958049297333,
+          -3.699196517467499,
+          -1.8944954872131348,
+          -3.1733118891716003
+        ],
+        "completed_visited_max_ply": 4,
+        "nodes": 1463,
+        "visits": 1462,
+        "visited_max_ply": 4,
+        "cache_hits": 8,
+        "cutoffs": 158,
+        "nn_policy_calls": 296,
+        "nn_value_calls": 1159,
+        "policy_seconds": 0.0490340911783278,
+        "value_seconds": 0.00023502111434936523,
+        "accumulator_seconds": 0.00029911892488598824,
+        "elapsed_ms": 50.084606278687716,
+        "selected_move": [
+          20,
+          0,
+          3,
+          3
+        ]
+      },
+      "profile": {
+        "depth": 4,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            20,
+            0,
+            3,
+            2
+          ],
+          [
+            20,
+            0,
+            3,
+            3
+          ],
+          [
+            20,
+            0,
+            2,
+            3
+          ],
+          [
+            18,
+            2,
+            4,
+            2
+          ],
+          [
+            19,
+            2,
+            4,
+            2
+          ],
+          [
+            19,
+            3,
+            3,
+            3
+          ],
+          [
+            20,
+            0,
+            3,
+            4
+          ],
+          [
+            17,
+            2,
+            4,
+            2
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          -3.9510223269462585,
+          -1.37375807762146,
+          -3.969383180141449,
+          -4.697051703929901,
+          -4.725958049297333,
+          -3.699196517467499,
+          -1.8944954872131348,
+          -3.1733118891716003
+        ],
+        "completed_visited_max_ply": 4,
+        "nodes": 1463,
+        "visits": 1462,
+        "visited_max_ply": 4,
+        "cache_hits": 8,
+        "cutoffs": 158,
+        "nn_policy_calls": 296,
+        "nn_value_calls": 1159,
+        "policy_seconds": 0.04409266961738467,
+        "value_seconds": 0.00026111677289009094,
+        "accumulator_seconds": 0.0003182520158588886,
+        "elapsed_ms": 45.53990578278899,
+        "selected_move": [
+          20,
+          0,
+          3,
+          3
+        ],
+        "control_profile": {
+          "key_seconds": 9.804684668779373e-05,
+          "tt_seconds": 0.00017174286767840385,
+          "pack_seconds": 0.009224197827279568,
+          "kernel_seconds": 0.025002119597047567,
+          "rank_and_moves_seconds": 0.009682727977633476,
+          "tt_entries": 1462,
+          "policy_entries": 296,
+          "leaf_entries": 1159
+        }
+      },
+      "timing": [
+        {
+          "median": 0.050138155929744244,
+          "p95": 0.0504419656470418
+        },
+        {
+          "median": 0.045358194038271904,
+          "p95": 0.045661146333441135
+        }
+      ]
+    },
+    {
+      "index": 256,
+      "phase": "pass",
+      "baseline": {
+        "depth": 0,
+        "stages": [],
+        "fallback": true,
+        "forced_pass": true,
+        "nodes": 0,
+        "visits": 0,
+        "visited_max_ply": 0,
+        "cache_hits": 0,
+        "cutoffs": 0,
+        "nn_policy_calls": 0,
+        "nn_value_calls": 0,
+        "policy_seconds": 1.848023384809494e-05,
+        "value_seconds": 0.0,
+        "accumulator_seconds": 8.796341717243195e-07,
+        "elapsed_ms": 0.02011982724070549,
+        "selected_move": null
+      },
+      "profile": {
+        "depth": 0,
+        "stages": [],
+        "fallback": true,
+        "forced_pass": true,
+        "nodes": 0,
+        "visits": 0,
+        "visited_max_ply": 0,
+        "cache_hits": 0,
+        "cutoffs": 0,
+        "nn_policy_calls": 0,
+        "nn_value_calls": 0,
+        "policy_seconds": 1.8650200217962265e-05,
+        "value_seconds": 0.0,
+        "accumulator_seconds": 8.898787200450897e-07,
+        "elapsed_ms": 0.020369887351989746,
+        "selected_move": null,
+        "control_profile": {
+          "key_seconds": 0.0,
+          "tt_seconds": 0.0,
+          "pack_seconds": 0.0,
+          "kernel_seconds": 0.0,
+          "rank_and_moves_seconds": 0.0,
+          "tt_entries": 0,
+          "policy_entries": 0,
+          "leaf_entries": 0
+        }
+      },
+      "timing": [
+        {
+          "median": 2.3561064153909683e-05,
+          "p95": 2.6217941194772716e-05
+        },
+        {
+          "median": 2.3830216377973557e-05,
+          "p95": 2.398933283984661e-05
+        }
+      ]
+    },
+    {
+      "index": 272,
+      "phase": "pass",
+      "baseline": {
+        "depth": 0,
+        "stages": [],
+        "fallback": true,
+        "forced_pass": true,
+        "nodes": 0,
+        "visits": 0,
+        "visited_max_ply": 0,
+        "cache_hits": 0,
+        "cutoffs": 0,
+        "nn_policy_calls": 0,
+        "nn_value_calls": 0,
+        "policy_seconds": 1.853983849287033e-05,
+        "value_seconds": 0.0,
+        "accumulator_seconds": 8.703209459781647e-07,
+        "elapsed_ms": 0.02019992098212242,
+        "selected_move": null
+      },
+      "profile": {
+        "depth": 0,
+        "stages": [],
+        "fallback": true,
+        "forced_pass": true,
+        "nodes": 0,
+        "visits": 0,
+        "visited_max_ply": 0,
+        "cache_hits": 0,
+        "cutoffs": 0,
+        "nn_policy_calls": 0,
+        "nn_value_calls": 0,
+        "policy_seconds": 1.8549617379903793e-05,
+        "value_seconds": 0.0,
+        "accumulator_seconds": 8.703209459781647e-07,
+        "elapsed_ms": 0.020289793610572815,
+        "selected_move": null,
+        "control_profile": {
+          "key_seconds": 0.0,
+          "tt_seconds": 0.0,
+          "pack_seconds": 0.0,
+          "kernel_seconds": 0.0,
+          "rank_and_moves_seconds": 0.0,
+          "tt_entries": 0,
+          "policy_entries": 0,
+          "leaf_entries": 0
+        }
+      },
+      "timing": [
+        {
+          "median": 2.3330096155405045e-05,
+          "p95": 2.3784860968589782e-05
+        },
+        {
+          "median": 2.363976091146469e-05,
+          "p95": 2.3884885013103486e-05
+        }
+      ]
+    },
+    {
+      "index": 304,
+      "phase": "middle",
+      "baseline": {
+        "depth": 4,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            3,
+            2,
+            5,
+            0
+          ],
+          [
+            1,
+            0,
+            11,
+            8
+          ],
+          [
+            1,
+            1,
+            5,
+            0
+          ],
+          [
+            1,
+            1,
+            8,
+            8
+          ],
+          [
+            1,
+            0,
+            13,
+            8
+          ]
+        ],
+        "root_width": 5,
+        "internal_width": 8,
+        "root_scores": [
+          7.0314836502075195,
+          4.664865016937256,
+          -0.0,
+          -3.0,
+          -3.0
+        ],
+        "completed_visited_max_ply": 4,
+        "nodes": 50,
+        "visits": 49,
+        "visited_max_ply": 4,
+        "cache_hits": 5,
+        "cutoffs": 8,
+        "nn_policy_calls": 25,
+        "nn_value_calls": 17,
+        "policy_seconds": 0.00036124978214502335,
+        "value_seconds": 2.70036980509758e-06,
+        "accumulator_seconds": 7.241498678922653e-06,
+        "elapsed_ms": 0.3887512721121311,
+        "selected_move": [
+          3,
+          2,
+          5,
+          0
+        ]
+      },
+      "profile": {
+        "depth": 4,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            3,
+            2,
+            5,
+            0
+          ],
+          [
+            1,
+            0,
+            11,
+            8
+          ],
+          [
+            1,
+            1,
+            5,
+            0
+          ],
+          [
+            1,
+            1,
+            8,
+            8
+          ],
+          [
+            1,
+            0,
+            13,
+            8
+          ]
+        ],
+        "root_width": 5,
+        "internal_width": 8,
+        "root_scores": [
+          7.0314836502075195,
+          4.664865016937256,
+          -0.0,
+          -3.0,
+          -3.0
+        ],
+        "completed_visited_max_ply": 4,
+        "nodes": 50,
+        "visits": 49,
+        "visited_max_ply": 4,
+        "cache_hits": 5,
+        "cutoffs": 8,
+        "nn_policy_calls": 25,
+        "nn_value_calls": 17,
+        "policy_seconds": 0.0003596106544137001,
+        "value_seconds": 2.7711503207683563e-06,
+        "accumulator_seconds": 7.500872015953064e-06,
+        "elapsed_ms": 0.39487099274992943,
+        "selected_move": [
+          3,
+          2,
+          5,
+          0
+        ],
+        "control_profile": {
+          "key_seconds": 2.7688220143318176e-06,
+          "tt_seconds": 4.391185939311981e-06,
+          "pack_seconds": 0.00012785056605935097,
+          "kernel_seconds": 0.00020241085439920425,
+          "rank_and_moves_seconds": 2.1103769540786743e-06,
+          "tt_entries": 49,
+          "policy_entries": 25,
+          "leaf_entries": 17
+        }
+      },
+      "timing": [
+        {
+          "median": 0.00039362115785479546,
+          "p95": 0.0004016420803964138
+        },
+        {
+          "median": 0.00039917975664138794,
+          "p95": 0.0004016462247818708
+        }
+      ]
+    },
+    {
+      "index": 320,
+      "phase": "early",
+      "baseline": {
+        "depth": 4,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            20,
+            0,
+            3,
+            2
+          ],
+          [
+            20,
+            0,
+            3,
+            3
+          ],
+          [
+            20,
+            0,
+            2,
+            3
+          ],
+          [
+            18,
+            2,
+            4,
+            2
+          ],
+          [
+            19,
+            2,
+            4,
+            2
+          ],
+          [
+            19,
+            3,
+            3,
+            3
+          ],
+          [
+            20,
+            0,
+            3,
+            4
+          ],
+          [
+            17,
+            2,
+            4,
+            2
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          -3.9510223269462585,
+          -1.37375807762146,
+          -3.969383180141449,
+          -4.697051703929901,
+          -4.725958049297333,
+          -3.699196517467499,
+          -1.8944954872131348,
+          -3.1733118891716003
+        ],
+        "completed_visited_max_ply": 4,
+        "nodes": 1463,
+        "visits": 1462,
+        "visited_max_ply": 4,
+        "cache_hits": 8,
+        "cutoffs": 158,
+        "nn_policy_calls": 296,
+        "nn_value_calls": 1159,
+        "policy_seconds": 0.04896930046379566,
+        "value_seconds": 0.00023473892360925674,
+        "accumulator_seconds": 0.00029568467289209366,
+        "elapsed_ms": 50.00784620642662,
+        "selected_move": [
+          20,
+          0,
+          3,
+          3
+        ]
+      },
+      "profile": {
+        "depth": 4,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            20,
+            0,
+            3,
+            2
+          ],
+          [
+            20,
+            0,
+            3,
+            3
+          ],
+          [
+            20,
+            0,
+            2,
+            3
+          ],
+          [
+            18,
+            2,
+            4,
+            2
+          ],
+          [
+            19,
+            2,
+            4,
+            2
+          ],
+          [
+            19,
+            3,
+            3,
+            3
+          ],
+          [
+            20,
+            0,
+            3,
+            4
+          ],
+          [
+            17,
+            2,
+            4,
+            2
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          -3.9510223269462585,
+          -1.37375807762146,
+          -3.969383180141449,
+          -4.697051703929901,
+          -4.725958049297333,
+          -3.699196517467499,
+          -1.8944954872131348,
+          -3.1733118891716003
+        ],
+        "completed_visited_max_ply": 4,
+        "nodes": 1463,
+        "visits": 1462,
+        "visited_max_ply": 4,
+        "cache_hits": 8,
+        "cutoffs": 158,
+        "nn_policy_calls": 296,
+        "nn_value_calls": 1159,
+        "policy_seconds": 0.044050775934010744,
+        "value_seconds": 0.0002591153606772423,
+        "accumulator_seconds": 0.0003144186921417713,
+        "elapsed_ms": 45.4102847725153,
+        "selected_move": [
+          20,
+          0,
+          3,
+          3
+        ],
+        "control_profile": {
+          "key_seconds": 9.877607226371765e-05,
+          "tt_seconds": 0.00016717426478862762,
+          "pack_seconds": 0.009133749641478062,
+          "kernel_seconds": 0.02506775688380003,
+          "rank_and_moves_seconds": 0.009690756443887949,
+          "tt_entries": 1462,
+          "policy_entries": 296,
+          "leaf_entries": 1159
+        }
+      },
+      "timing": [
+        {
+          "median": 0.0497737149707973,
+          "p95": 0.05050448910333216
+        },
+        {
+          "median": 0.04535493394359946,
+          "p95": 0.04606722639873624
+        }
+      ]
+    },
+    {
+      "index": 336,
+      "phase": "pass",
+      "baseline": {
+        "depth": 0,
+        "stages": [],
+        "fallback": true,
+        "forced_pass": true,
+        "nodes": 0,
+        "visits": 0,
+        "visited_max_ply": 0,
+        "cache_hits": 0,
+        "cutoffs": 0,
+        "nn_policy_calls": 0,
+        "nn_value_calls": 0,
+        "policy_seconds": 1.8590129911899567e-05,
+        "value_seconds": 0.0,
+        "accumulator_seconds": 8.800998330116272e-07,
+        "elapsed_ms": 0.020229723304510117,
+        "selected_move": null
+      },
+      "profile": {
+        "depth": 0,
+        "stages": [],
+        "fallback": true,
+        "forced_pass": true,
+        "nodes": 0,
+        "visits": 0,
+        "visited_max_ply": 0,
+        "cache_hits": 0,
+        "cutoffs": 0,
+        "nn_policy_calls": 0,
+        "nn_value_calls": 0,
+        "policy_seconds": 1.8840190023183823e-05,
+        "value_seconds": 0.0,
+        "accumulator_seconds": 8.600763976573944e-07,
+        "elapsed_ms": 0.02053985372185707,
+        "selected_move": null,
+        "control_profile": {
+          "key_seconds": 0.0,
+          "tt_seconds": 0.0,
+          "pack_seconds": 0.0,
+          "kernel_seconds": 0.0,
+          "rank_and_moves_seconds": 0.0,
+          "tt_entries": 0,
+          "policy_entries": 0,
+          "leaf_entries": 0
+        }
+      },
+      "timing": [
+        {
+          "median": 2.385023981332779e-05,
+          "p95": 2.401997335255146e-05
+        },
+        {
+          "median": 2.3869797587394714e-05,
+          "p95": 2.4011870846152305e-05
+        }
+      ]
+    },
+    {
+      "index": 352,
+      "phase": "late",
+      "baseline": {
+        "depth": 4,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            11,
+            4,
+            10,
+            7
+          ],
+          [
+            16,
+            4,
+            10,
+            7
+          ],
+          [
+            11,
+            7,
+            10,
+            7
+          ],
+          [
+            16,
+            7,
+            10,
+            7
+          ],
+          [
+            4,
+            0,
+            11,
+            7
+          ],
+          [
+            6,
+            2,
+            10,
+            7
+          ]
+        ],
+        "root_width": 6,
+        "internal_width": 8,
+        "root_scores": [
+          8.0,
+          15.355900764465332,
+          8.0,
+          15.102941036224365,
+          7.0,
+          7.0
+        ],
+        "completed_visited_max_ply": 4,
+        "nodes": 33,
+        "visits": 32,
+        "visited_max_ply": 4,
+        "cache_hits": 6,
+        "cutoffs": 0,
+        "nn_policy_calls": 15,
+        "nn_value_calls": 8,
+        "policy_seconds": 0.00020230142399668694,
+        "value_seconds": 2.8400681912899017e-06,
+        "accumulator_seconds": 4.6798959374427795e-06,
+        "elapsed_ms": 0.22193090990185738,
+        "selected_move": [
+          16,
+          4,
+          10,
+          7
+        ]
+      },
+      "profile": {
+        "depth": 4,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            11,
+            4,
+            10,
+            7
+          ],
+          [
+            16,
+            4,
+            10,
+            7
+          ],
+          [
+            11,
+            7,
+            10,
+            7
+          ],
+          [
+            16,
+            7,
+            10,
+            7
+          ],
+          [
+            4,
+            0,
+            11,
+            7
+          ],
+          [
+            6,
+            2,
+            10,
+            7
+          ]
+        ],
+        "root_width": 6,
+        "internal_width": 8,
+        "root_scores": [
+          8.0,
+          15.355900764465332,
+          8.0,
+          15.102941036224365,
+          7.0,
+          7.0
+        ],
+        "completed_visited_max_ply": 4,
+        "nodes": 33,
+        "visits": 32,
+        "visited_max_ply": 4,
+        "cache_hits": 6,
+        "cutoffs": 0,
+        "nn_policy_calls": 15,
+        "nn_value_calls": 8,
+        "policy_seconds": 0.00020096031948924065,
+        "value_seconds": 1.369975507259369e-06,
+        "accumulator_seconds": 5.110632628202438e-06,
+        "elapsed_ms": 0.22419961169362068,
+        "selected_move": [
+          16,
+          4,
+          10,
+          7
+        ],
+        "control_profile": {
+          "key_seconds": 1.8398277461528778e-06,
+          "tt_seconds": 2.709217369556427e-06,
+          "pack_seconds": 5.958043038845062e-05,
+          "kernel_seconds": 0.00011628866195678711,
+          "rank_and_moves_seconds": 8.419156074523926e-07,
+          "tt_entries": 32,
+          "policy_entries": 15,
+          "leaf_entries": 8
+        }
+      },
+      "timing": [
+        {
+          "median": 0.00022563105449080467,
+          "p95": 0.00022756587713956833
+        },
+        {
+          "median": 0.0002287803217768669,
+          "p95": 0.00023054685443639754
+        }
+      ]
+    }
+  ],
+  "seconds": 6.630727096926421,
+  "affinity": [
+    31
+  ],
+  "maxrss_kib": 539520,
+  "note": "Instrumented timing includes clock overhead; separately timed uninstrumented baseline; CPU distinct from 8 campaign workers; no speed selection."
+}

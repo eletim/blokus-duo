@@ -1,0 +1,29 @@
+# Native search control and policy stage (seq95)
+
+Status: implementation and correctness checks completed; common speed comparison pending completion of the unchanged preceding 1,536-game campaign. No strength claim or implementation selection yet. This is a separate finite stage, not a restart of seq82/84. `artifacts/nnue-native-control/plan.json` fixes the 24-hour local ceiling, three checkpoint identities, unchanged policy/width8/komi4 and selection gates before outcomes. No training, new NN structure, production switch or main merge.
+
+## Profile and prioritized changes
+
+A separate instrumented copy of the integrated implementation ran depth4 on 21 known development states. In its recorded timed search, policy accounted for about95%; native inference54%, packing22%, ranking/candidate construction19%, keys+TT under1%. These are instrumented shares including timer overhead, not additive uninstrumented kernel benchmarks. Baseline/instrumented sum of median search times was333.465/306.298ms: code-layout and profiling disturbance make small component differences unreliable. The result argues against expecting a large gain from TT replacement alone.
+
+Three explicit variants will be compared against both previous convolution and latest integrated on the same972policy/63depth2 conditions,3seeds,5warmup31interleaved repetitions and pinned one-thread CPU. Every legal candidate is still scored. Separate prior7.839× and1.201× ratios will not be multiplied.
+
+1. Replace recursive Python state-byte/tuple keys, TT/leaf/policy dictionaries and move lists with an exact native growable hash table and contiguous move arena. Entire88-byte position and depth/kind are compared on collisions. No eviction or lossy replacement; width is immutable for the object and caches reset per action. Map growth preserves all entries, and candidate offsets remain valid across reallocations. Native recursion, position, accumulator, policy and caches are connected without Python containers per ordinary internal node. Root fallback, output statistics and exceptional tie ordering retain Python boundaries.
+2. Replace full qsort for a narrow returned prefix with bounded descending insertion across **all** scored candidates. Unique top entries have the same order. Any tie within or across the selected threshold uses the original Torch argsort; ties strictly below a unique prefix cannot change its result. Public full-rank queries still sort all entries. This reduces rank work, not candidates, width or evaluation calls.
+3. Explicit output-channel SIMD for global/value/policy dense layers. Each lane accumulates inputs in the original order, float32, no FMA; tanh/prior and the existing convolution remain unchanged. This targets the measured inference majority. No approximate activation, quantization, weight or architecture change.
+
+`nnue_native_control.pyx`, `nnue_control_map.h`, `nnue_control_kernel.pxi`, `nnue_control_dense.h` are independent. Preceding selected source/library hashes remain untouched. Generalized unsupported settings are rejected; tiny-budget fallback and existing time-check locations remain.
+
+## Correctness and memory evidence
+
+24new complete random trajectories,83passes,3seeds: observation bytes, logits, full and top8 ranks agree with preceding convolution policy; input/output ownership, parent state, make/undo semantics, terminal komi perspective, incremental/full accumulator (8e-6) and point outputs (.002) pass.30depth4 cases preserve chosen moves, roots, nodes, visits, TT hits and cutoffs. Four additional depth6 memory workloads match all those fields and root scores exactly across convolution/integrated/native. Random/adversarial top-prefix tests cover1–4096candidates, ties above/below/at the boundary and nonfinite rejection.
+
+Native map stress covers50,000entries through resizing/three clear-and-reuse cycles. A separate forced8-bit hash build covers4,096keys with deliberate full-hash collisions and exact retrieval. The first C harness crashed because it placed allocation inside assert while zig -O2 defines NDEBUG. The harness was corrected to allocate separately and compiled with -UNDEBUG; failure and diagnosis are preserved. This was a test-harness failure, not a campaign failure. ASAN linking lacked its runtime, so no sanitizer coverage is claimed.
+
+Separate fresh processes use the same four depth6 states and one thread. Max process RSS (includes Torch/models/allocator) is573,800,448/580,706,304/546,787,328bytes for convolution/integrated/native. Max Python traced allocations are16,667,390/18,431,768/12,264bytes. Native cache allocation is separately counted, up to10,223,616bytes; tracemalloc does not see native malloc. These quantities are not added to RSS, and traced runs are not speed measurements. Native capacity is retained between actions, with contents cleared; report this tradeoff rather than calling memory zero.
+
+The test-only collision-mask hook changed debug binary bytes; a second identical final build is byte-identical. The waiting benchmark process was stopped **before any measurement**, so it cannot benchmark an older imported library. This is logged, with no old games or measurements rerun. Old validation covers the same arithmetic; final-binary depth6 memory comparison and final tests cover the hook's default full64-bit hash behavior.
+
+## Remaining work
+
+Complete/audit/archive the preceding campaign, then run the new direct common benchmark in a quiet campaign interval. Select only on development correctness/speed, freeze source and binaries, and only then evaluate fresh128opening groups×3seeds×2seats against integrated cap48 and g10cap6,768games each,500ms. Report group confidence intervals, actual completed ply, nodes/policy throughput, p95/max overshoot and memory separately from fixed-work speed. No small-edit repeated match campaigns. All prior games, training, human records, g10/main and8765 are preserved; PR6 and VPN results only.
