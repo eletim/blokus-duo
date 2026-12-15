@@ -1,0 +1,78 @@
+{
+  "seconds": 5.550090697128326,
+  "names": [
+    "previous-conv",
+    "integrated",
+    "native-map",
+    "bounded-rank",
+    "dense-simd"
+  ],
+  "sum_median_us": [
+    26928.652077913284,
+    24413.519538939,
+    25662.641040980816,
+    21719.015669077635,
+    21498.259156942368
+  ],
+  "speed_vs_integrated": [
+    0.9066001323906895,
+    1.0,
+    0.951325294226456,
+    1.1240619699767358,
+    1.1356044859592835
+  ],
+  "warmup": 5,
+  "repeats": 31,
+  "threads": 1,
+  "affinity": [
+    0
+  ],
+  "load": [
+    5.91259765625,
+    7.583984375,
+    6.70263671875
+  ],
+  "selected_mode": 3,
+  "fixed_work": [
+    {
+      "name": "previous-conv",
+      "nodes": 2538,
+      "policy_calls": 345,
+      "nodes_per_second": 94249.05460016144,
+      "policy_calls_per_wall_second": 12811.632717516035,
+      "sum_condition_p95_us": 27687.351452186704
+    },
+    {
+      "name": "integrated",
+      "nodes": 2538,
+      "policy_calls": 345,
+      "nodes_per_second": 103958.79201079339,
+      "policy_calls_per_wall_second": 14131.514280426998,
+      "sum_condition_p95_us": 24563.501123338938
+    },
+    {
+      "name": "native-map",
+      "nodes": 2538,
+      "policy_calls": 345,
+      "nodes_per_second": 98898.62839709496,
+      "policy_calls_per_wall_second": 13443.666980692578,
+      "sum_condition_p95_us": 25850.785663351417
+    },
+    {
+      "name": "bounded-rank",
+      "nodes": 2538,
+      "policy_calls": 345,
+      "nodes_per_second": 116856.12454405417,
+      "policy_calls_per_wall_second": 15884.697780811146,
+      "sum_condition_p95_us": 21905.757719650865
+    },
+    {
+      "name": "dense-simd",
+      "nodes": 2538,
+      "policy_calls": 345,
+      "nodes_per_second": 118056.07056236512,
+      "policy_calls_per_wall_second": 16047.811010250576,
+      "sum_condition_p95_us": 21671.3547706604
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Native search control and policy stage (seq95)
 
-Status: implementation and correctness checks completed; common speed comparison pending completion of the unchanged preceding 1,536-game campaign. No strength claim or implementation selection yet. This is a separate finite stage, not a restart of seq82/84. `artifacts/nnue-native-control/plan.json` fixes the 24-hour local ceiling, three checkpoint identities, unchanged policy/width8/komi4 and selection gates before outcomes. No training, new NN structure, production switch or main merge.
+Status: exact development gates passed; mode3 selected before new final results. New held-out evaluation is running. The preceding1,536game campaign completed and was audited without restart. This is a separate finite stage, not a restart of seq82/84. `artifacts/nnue-native-control/plan.json` fixes the 24-hour local ceiling, three checkpoint identities, unchanged policy/width8/komi4 and selection gates before outcomes. No training, new NN structure, production switch or main merge.
 
 ## Profile and prioritized changes
 
@@ -26,4 +26,21 @@ The test-only collision-mask hook changed debug binary bytes; a second identical
 
 ## Remaining work
 
-Complete/audit/archive the preceding campaign, then run the new direct common benchmark in a quiet campaign interval. Select only on development correctness/speed, freeze source and binaries, and only then evaluate fresh128opening groups×3seeds×2seats against integrated cap48 and g10cap6,768games each,500ms. Report group confidence intervals, actual completed ply, nodes/policy throughput, p95/max overshoot and memory separately from fixed-work speed. No small-edit repeated match campaigns. All prior games, training, human records, g10/main and8765 are preserved; PR6 and VPN results only.
+The preceding campaign audit/archive and new common benchmark/selection are complete. Finish the already-started fresh128opening groups×3seeds×2seats against integrated cap48 and g10cap6,768games each,500ms, then audit/archive it without regenerating games. Report group confidence intervals, actual completed ply, nodes/policy throughput, p95/max overshoot and memory separately from fixed-work speed. No small-edit repeated match campaigns. All prior games, training, human records, g10/main and8765 are preserved; PR6 and VPN results only.
+
+
+## Common speed result and frozen next evaluation
+
+The one-shot common comparison ran after the preceding campaign completed.972policy/63depth2 conditions already include all3seeds. Every observed logit/full rank/top8 and all fixed-work move/root order/node/visit/cache-hit/cutoff/policy-call/value-call counts agree. Sum per-condition medians/p95 (not pooled percentiles):
+
+| Variant | Median sum ms | P95 sum ms | Speed vs integrated |
+|---|---:|---:|---:|
+| Previous convolution |26.929|27.687|0.907|
+| Integrated |24.414|24.564|1.000|
+| Native map only |25.663|25.851|0.951|
+| Plus bounded rank |21.719|21.906|1.124|
+| Plus dense SIMD (selected) |21.498|21.671|1.136|
+
+The larger cache restructuring alone regresses4.9%; its memory reduction does not imply speed improvement. Bounded rank supplies the useful speed gain. Explicit dense SIMD adds only about1.0%over bounded rank; do not claim a large or universal advantage. Selected mode3 clears the preregistered1.05gate. Same-work2,538evaluation entries/345policy calls give integrated/selected NPS103,959/118,056 and policy calls per full-search second14,132/16,048. These are evaluator-entry counts, not unique nodes or pure policy throughput. Public API median-of-state-medians full/bounded rank1.450/1.340us; prepared kernel old/dense15.200/15.100us; their p951.555/1.410 and15.560/15.210us. These Python-boundary microbenchmarks are separate from native internal ranking and cannot be summed to explain search time.
+
+`implementation-selection.json` fixes source/library hashes and mode3 before new outcomes.128new starts have zero overlap against4,395,897known states, including all preceding games and complete development trajectories. New one-shot service `blokus-nnue-control` evaluates768games each against integrated cap48 and g10cap6; both500ms,width8,komi4,candidate cap48,8workers×1thread. No new training. Source/binary changes and restart are prohibited while it runs. Final strength/tails/audit remain pending; old integrated result does not select this implementation.

@@ -1,6 +1,6 @@
 # CPU NNUE integration stage (seq82 / seq84)
 
-Status: implementation selected before outcomes; new held-out matches running. Existing 7.839× common-set result and all prior games remain immutable. No training, model replacement, production change or main merge. Research PR6 only.
+Status: all1,536held-out games completed and audited; results fixed. Existing 7.839× common-set result and all prior games remain immutable. No training, model replacement, production change or main merge. Research PR6 only.
 
 ## Scope and finite plan
 
@@ -43,6 +43,24 @@ New holdout generation, profiling, development and measurement are completed and
 
 ## Delivery and remaining work
 
-VPN8766 read-only page retains all previous stages and adds current progress. Final match results, whole-game audit, archive verification and final browser checks remain pending. Model learning updates0. Production8765, g10/gen4, human game DB and main remain untouched. Sources/build receipt and host library snapshots are preserved in `reproduction/`; restore data from archives rather than rerunning campaigns.
+VPN8766 read-only page retains all previous stages and adds current progress. Final match results and whole-game audit are saved. Archive and browser verification receipts accompany the completed stage. The separate seq95 native-control stage continues; see NNUE_NATIVE_CONTROL.md. Model learning updates0. Production8765, g10/gen4, human game DB and main remain untouched. Sources/build receipt and host library snapshots are preserved in `reproduction/`; restore data from archives rather than rerunning campaigns.
 
 Exposed-API diagnostics on the new development set (`components.json`,5warmup31interleaved samples): previous/selected pack11.280/8.480us, unchanged prepared-input policy kernel12.260us; previous/selected evaluator refresh1.630/1.520us and delta+head.950/.900us. Both delta APIs include transition. These small evaluator differences are code-layout/timing effects, not a new evaluator algorithm. Public packing still includes Python State conversion and candidate objects; the selected interior path bypasses both. These microseconds must not be summed or substituted for whole-search timing. Per-state p95 and phase labels are saved.
+
+
+## Final held-out result (fixed implementation)
+
+Each row is768games in128opening clusters,3seeds and both seats,500ms. Cluster bootstrap10,000resamples retains all seeds/seats; intervals are95%.
+
+| Opponent | W/D/L | Win rate [CI] | Draw-half score [CI] | Mean point margin [CI] |
+|---|---:|---:|---:|---:|
+| Previous convolution, cap48 |385/30/353|50.13% [48.57,51.69]|52.08% [50.72,53.58]|+0.348 [+0.137,+0.556]|
+| g10 frozen, cap6 |309/34/425|40.23% [37.11,43.36]|42.45% [39.39,45.51]|−1.648 [−2.249,−1.046]|
+
+The score-rate interval supports a small gain against the preceding implementation; raw win-rate is not draw-adjusted. It remains worse than g10. Earlier stages used different opening groups, so their g10 percentages are not paired improvement estimates. No model/implementation reselection, training or production adoption.
+
+Against previous convolution, integrated/previous mean action301.208/311.103ms, p95500.032/500.047ms, max503.722/594.543ms;525ms overruns0/10,006 versus159/9,985. Completed actual visited-ply mean7.303 (n8656)/6.886 (n8592), maximum18both. Nominal48completed includes terminal returns and does not mean48actual plies. Evaluation-entry NPS186,373/110,400 reflects different searched paths, distinct from the1.201×same-work benchmark. Policy mean244.864/273.415ms accounts for81.3/87.9%of action time.
+
+Against g10, candidate mean309.641ms, p95500.032ms, max505.048ms,525ms overruns0/9,991; completed actual-ply mean7.248(n8552), max19; NPS187,656. g10 mean341.200ms,p95500.211,max599.157,525ms overruns171/10,058. NNUE policy mean249.479ms remains80.6%of action time. No hard deadline guarantee: one candidate action exceeded505ms and most timed-out actions slightly exceed500ms.
+
+All1,536games replay legally with task/seed/seat/model/source/library/g10/komi checks; known4,360,137states have zero start or poststart overlap.57duplicate trajectory groups remain clustered rather than counted as independent evidence. Audit10.953s. Campaign1,659.256s,8workers×1thread,training0. Full per-seed/seat and timing details in results.json; raw games/source/RNG in the archive. Seq95 uses a newly held-out comparison, not a rerun of these games.
