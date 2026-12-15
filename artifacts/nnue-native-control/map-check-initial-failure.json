@@ -1,0 +1,1 @@
+{"cause":"Test harness invoked move allocation inside assert; zig cc -O2 defines NDEBUG, removing allocation. gdb main line9 verified; not a search runtime failure.","correction":"Allocation outside assertion; compile stress harness -UNDEBUG to retain all checks.","asan":"Unavailable runtime (link errors); do not claim ASAN coverage."}

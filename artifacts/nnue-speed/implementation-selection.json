@@ -1,0 +1,21 @@
+{
+  "at": 1797215738.7761927,
+  "selected": "fast clone + native float NNUE + exact TorchScript + single-state cache/packing",
+  "fixed_depth2_speedup": 1.3441134718693029,
+  "old_sum_median_seconds": 0.6705758445896208,
+  "fast_sum_median_seconds": 0.49889823934063315,
+  "gate": "72 development states x3 seeds; nonterminal root scores tolerance .002, moves/order/nodes identical; 5warmup31 repeats interleaved",
+  "rejected": [
+    "factorized policy changes seed1751402 ranking",
+    "integer Q12 is diagnostic only; approximate points"
+  ],
+  "files": {
+    "blokus/nnue_fast.py": "fdd25ef93ffad3ea4b0e341ba5f83d968927e1e573a83a04dc32045316e7ec3c",
+    "blokus/nnue_native.c": "7e50d0188e03d38c536978bc13cb45ece2c9d05603283d53b72012b61d8c0372",
+    "blokus/nnue_speed_search.py": "e90b2d59d529b3d28cb7bc9df4467082b515e30551d823e8c4a25c4e0c6798b5",
+    "blokus/nnue_speed_reference.py": "67d94fec7e22e845595e821a15ce0d26ba59b0b22d1a69143de67c9c25f1b943",
+    "blokus/nnue_policy_fast.py": "60339f4c2f43385c61272e87f6d83f0bfcf8e09c626c97a2f5cf5feb7b907c2a",
+    "scripts/nnue_speed_campaign.py": "9a36b14df9849bbb49fc541f2a0579bc0792234c5a06dc8c5302d8ed979c020b"
+  },
+  "library_sha256": "b3cf3106c5d6f260938e56bd079ebc9e662bb98c34606b1fbbd3cb24100810bc"
+}

@@ -1,0 +1,2206 @@
+{
+  "policy_gates": [
+    {
+      "seed": 1751401,
+      "exact_rank": {
+        "jit": true,
+        "factored": true
+      },
+      "max_logit_error": {
+        "jit": 0.0,
+        "factored": 3.814697265625e-06
+      }
+    },
+    {
+      "seed": 1751402,
+      "exact_rank": {
+        "jit": true,
+        "factored": false
+      },
+      "max_logit_error": {
+        "jit": 0.0,
+        "factored": 3.814697265625e-06
+      }
+    },
+    {
+      "seed": 1751403,
+      "exact_rank": {
+        "jit": true,
+        "factored": true
+      },
+      "max_logit_error": {
+        "jit": 0.0,
+        "factored": 3.814697265625e-06
+      }
+    }
+  ],
+  "rows": [
+    {
+      "index": 0,
+      "phase": "early",
+      "variants": {
+        "old": {
+          "median_seconds": 0.005487619899213314,
+          "p95_seconds": 0.005778546212241054,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.004966799169778824,
+          "p95_seconds": 0.005117404041811824,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.004776368848979473,
+          "p95_seconds": 0.0049693339969962835,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.004410528112202883,
+          "p95_seconds": 0.004564188653603196,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.004098587203770876,
+          "p95_seconds": 0.004242032067850232,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 1,
+      "phase": "early",
+      "variants": {
+        "old": {
+          "median_seconds": 0.005952050909399986,
+          "p95_seconds": 0.006154736736789346,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.005453399382531643,
+          "p95_seconds": 0.0057528403121978045,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.005300149787217379,
+          "p95_seconds": 0.00545270461589098,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.004888348747044802,
+          "p95_seconds": 0.005039973882958293,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.004548508208245039,
+          "p95_seconds": 0.00469036353752017,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 2,
+      "phase": "early",
+      "variants": {
+        "old": {
+          "median_seconds": 0.006052341312170029,
+          "p95_seconds": 0.0062318609561771154,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.005533790215849876,
+          "p95_seconds": 0.005722320405766368,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.005395990330725908,
+          "p95_seconds": 0.005537259858101606,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.005010468885302544,
+          "p95_seconds": 0.005158079555258155,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.004654109012335539,
+          "p95_seconds": 0.004796358523890376,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 3,
+      "phase": "early",
+      "variants": {
+        "old": {
+          "median_seconds": 0.006285390816628933,
+          "p95_seconds": 0.006463472032919526,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.005801421124488115,
+          "p95_seconds": 0.00590471038594842,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.005630640313029289,
+          "p95_seconds": 0.005748585565015674,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.005210699047893286,
+          "p95_seconds": 0.005423230119049549,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.0048326789401471615,
+          "p95_seconds": 0.004969683941453695,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 4,
+      "phase": "early",
+      "variants": {
+        "old": {
+          "median_seconds": 0.006279570981860161,
+          "p95_seconds": 0.006515257293358445,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.005793251097202301,
+          "p95_seconds": 0.0059456960298120975,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.005636599846184254,
+          "p95_seconds": 0.005767375463619828,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.005241608712822199,
+          "p95_seconds": 0.005371525185182691,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.004829488694667816,
+          "p95_seconds": 0.005007264204323292,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 5,
+      "phase": "early",
+      "variants": {
+        "old": {
+          "median_seconds": 0.006121522281318903,
+          "p95_seconds": 0.0063750664703547955,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.005662969779223204,
+          "p95_seconds": 0.00589616596698761,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.005483589600771666,
+          "p95_seconds": 0.005624699871987104,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.005049609113484621,
+          "p95_seconds": 0.005295688984915614,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.0047297789715230465,
+          "p95_seconds": 0.0049823138397186995,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 6,
+      "phase": "early",
+      "variants": {
+        "old": {
+          "median_seconds": 0.006008961237967014,
+          "p95_seconds": 0.006293261423707008,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.005517530255019665,
+          "p95_seconds": 0.005646925652399659,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.005344419274479151,
+          "p95_seconds": 0.005502974847331643,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.004949098918586969,
+          "p95_seconds": 0.005179258994758129,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.004636677913367748,
+          "p95_seconds": 0.004820793634280562,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 7,
+      "phase": "early",
+      "variants": {
+        "old": {
+          "median_seconds": 0.006004160735756159,
+          "p95_seconds": 0.006105875829234719,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.005472919903695583,
+          "p95_seconds": 0.005640580086037517,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.00532130990177393,
+          "p95_seconds": 0.005467489827424288,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.004894379060715437,
+          "p95_seconds": 0.005074470303952694,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.004615278914570808,
+          "p95_seconds": 0.004775048699229956,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 8,
+      "phase": "early",
+      "variants": {
+        "old": {
+          "median_seconds": 0.005639431066811085,
+          "p95_seconds": 0.005738695152103901,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.005209928844124079,
+          "p95_seconds": 0.006429321598261595,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.0050594387575984,
+          "p95_seconds": 0.005583960562944412,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.004610768053680658,
+          "p95_seconds": 0.00479197409003973,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.004315078258514404,
+          "p95_seconds": 0.004507383098825812,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 9,
+      "phase": "early",
+      "variants": {
+        "old": {
+          "median_seconds": 0.005584340076893568,
+          "p95_seconds": 0.00575789506547153,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.005073948763310909,
+          "p95_seconds": 0.005317379487678409,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.004869779106229544,
+          "p95_seconds": 0.005054469686001539,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.004490437917411327,
+          "p95_seconds": 0.004687303444370627,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.00423396797850728,
+          "p95_seconds": 0.0043830182403326035,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 10,
+      "phase": "early",
+      "variants": {
+        "old": {
+          "median_seconds": 0.005181330256164074,
+          "p95_seconds": 0.00541589455679059,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.004795738961547613,
+          "p95_seconds": 0.005309443920850754,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.00459141843020916,
+          "p95_seconds": 0.004856108920648694,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.0041490779258310795,
+          "p95_seconds": 0.004272092366591096,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.0039446079172194,
+          "p95_seconds": 0.004127362510189414,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 11,
+      "phase": "early",
+      "variants": {
+        "old": {
+          "median_seconds": 0.005135928746312857,
+          "p95_seconds": 0.005269354907795787,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.004632807802408934,
+          "p95_seconds": 0.00484957848675549,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.004478767979890108,
+          "p95_seconds": 0.004693398252129555,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.0040837679989635944,
+          "p95_seconds": 0.004336972953751683,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.0039118872955441475,
+          "p95_seconds": 0.004112477181479335,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 12,
+      "phase": "middle",
+      "variants": {
+        "old": {
+          "median_seconds": 0.004941459279507399,
+          "p95_seconds": 0.005079363938421011,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.0044480180367827415,
+          "p95_seconds": 0.004662433406338096,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.00426879758015275,
+          "p95_seconds": 0.004471908090636134,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.003892206586897373,
+          "p95_seconds": 0.004041436826810241,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.0037528369575738907,
+          "p95_seconds": 0.003892722073942423,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 13,
+      "phase": "middle",
+      "variants": {
+        "old": {
+          "median_seconds": 0.0045525990426540375,
+          "p95_seconds": 0.0047599137760698795,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.004064998123794794,
+          "p95_seconds": 0.00424619298428297,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.0038894666358828545,
+          "p95_seconds": 0.004053407581523061,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.0035358769819140434,
+          "p95_seconds": 0.0037041364703327417,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.003455896396189928,
+          "p95_seconds": 0.0036676565650850534,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 14,
+      "phase": "middle",
+      "variants": {
+        "old": {
+          "median_seconds": 0.0045762392692267895,
+          "p95_seconds": 0.00476960395462811,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.00406247703358531,
+          "p95_seconds": 0.004269378026947379,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.003925736993551254,
+          "p95_seconds": 0.004073037765920162,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.003517596051096916,
+          "p95_seconds": 0.003696172032505274,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.003414376173168421,
+          "p95_seconds": 0.0036972719244658947,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 15,
+      "phase": "middle",
+      "variants": {
+        "old": {
+          "median_seconds": 0.004336397163569927,
+          "p95_seconds": 0.004533014027401805,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.003824876621365547,
+          "p95_seconds": 0.004039837513118982,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.0036751367151737213,
+          "p95_seconds": 0.0039062313735485077,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.003297516144812107,
+          "p95_seconds": 0.003498741425573826,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.003297565970569849,
+          "p95_seconds": 0.0034843310713768005,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 16,
+      "phase": "middle",
+      "variants": {
+        "old": {
+          "median_seconds": 0.004358356818556786,
+          "p95_seconds": 0.0045453584752976894,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.003874307032674551,
+          "p95_seconds": 0.004064496839419007,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.0037118569016456604,
+          "p95_seconds": 0.003912866814061999,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.0033502760343253613,
+          "p95_seconds": 0.003527857130393386,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.0032685059122741222,
+          "p95_seconds": 0.0034551508724689484,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 17,
+      "phase": "middle",
+      "variants": {
+        "old": {
+          "median_seconds": 0.004342698026448488,
+          "p95_seconds": 0.0044874337036162615,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.0038558165542781353,
+          "p95_seconds": 0.004022392211481929,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.003679797053337097,
+          "p95_seconds": 0.003870692104101181,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.003313066903501749,
+          "p95_seconds": 0.003491557203233242,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.0032958555966615677,
+          "p95_seconds": 0.0034661907702684402,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 18,
+      "phase": "middle",
+      "variants": {
+        "old": {
+          "median_seconds": 0.004254527855664492,
+          "p95_seconds": 0.004405263112857938,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.0037590470165014267,
+          "p95_seconds": 0.003922237083315849,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.003599845804274082,
+          "p95_seconds": 0.0038348969537764788,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.0032516559585928917,
+          "p95_seconds": 0.003430885961279273,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.003197215963155031,
+          "p95_seconds": 0.0033895811066031456,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 19,
+      "phase": "middle",
+      "variants": {
+        "old": {
+          "median_seconds": 0.004130316898226738,
+          "p95_seconds": 0.0043201379012316465,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.0036137858405709267,
+          "p95_seconds": 0.0037956919986754656,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.0034907059744000435,
+          "p95_seconds": 0.003678356995806098,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.003122085239738226,
+          "p95_seconds": 0.0033351159654557705,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.0031079049222171307,
+          "p95_seconds": 0.0032965410500764847,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 20,
+      "phase": "middle",
+      "variants": {
+        "old": {
+          "median_seconds": 0.003987877629697323,
+          "p95_seconds": 0.004203522112220526,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.00351683609187603,
+          "p95_seconds": 0.003731191623955965,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.0033910959027707577,
+          "p95_seconds": 0.00358969671651721,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.002996894996613264,
+          "p95_seconds": 0.003191390773281455,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.002982916310429573,
+          "p95_seconds": 0.0031835611443966627,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 21,
+      "phase": "middle",
+      "variants": {
+        "old": {
+          "median_seconds": 0.004030128009617329,
+          "p95_seconds": 0.004221037961542606,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.003538966178894043,
+          "p95_seconds": 0.003739131847396493,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.003404586110264063,
+          "p95_seconds": 0.0035811562556773424,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.0030388645827770233,
+          "p95_seconds": 0.003275665221735835,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.0030432958155870438,
+          "p95_seconds": 0.0032528352458029985,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 22,
+      "phase": "middle",
+      "variants": {
+        "old": {
+          "median_seconds": 0.0039559779688715935,
+          "p95_seconds": 0.00421698740683496,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.0034499061293900013,
+          "p95_seconds": 0.0036209309473633766,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.0033211149275302887,
+          "p95_seconds": 0.003517001634463668,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.0029633049853146076,
+          "p95_seconds": 0.003170615993440151,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.0029485649429261684,
+          "p95_seconds": 0.003173320321366191,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 23,
+      "phase": "middle",
+      "variants": {
+        "old": {
+          "median_seconds": 0.003910226747393608,
+          "p95_seconds": 0.004088297486305237,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.003387895878404379,
+          "p95_seconds": 0.0035968467127531767,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.003291095606982708,
+          "p95_seconds": 0.0035139911342412233,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.002936015836894512,
+          "p95_seconds": 0.0031013605184853077,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.002928314730525017,
+          "p95_seconds": 0.0030941907316446304,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 24,
+      "phase": "late",
+      "variants": {
+        "old": {
+          "median_seconds": 0.0037405467592179775,
+          "p95_seconds": 0.00397092686034739,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.0032782461494207382,
+          "p95_seconds": 0.0034734513610601425,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.0031784549355506897,
+          "p95_seconds": 0.0033466315362602472,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.0027801860123872757,
+          "p95_seconds": 0.0029954148922115564,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.0027932152152061462,
+          "p95_seconds": 0.003015185473486781,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 25,
+      "phase": "late",
+      "variants": {
+        "old": {
+          "median_seconds": 0.0037247268483042717,
+          "p95_seconds": 0.003908062120899558,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.003246435895562172,
+          "p95_seconds": 0.0034612759482115507,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.003142666071653366,
+          "p95_seconds": 0.0033644966315478086,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.002772415056824684,
+          "p95_seconds": 0.002987985499203205,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.0027702851220965385,
+          "p95_seconds": 0.002977865980938077,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 26,
+      "phase": "late",
+      "variants": {
+        "old": {
+          "median_seconds": 0.0037478371523320675,
+          "p95_seconds": 0.0039752924349159,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.003297296352684498,
+          "p95_seconds": 0.0034866314381361008,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.003168446011841297,
+          "p95_seconds": 0.0033532262314110994,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.0028112451545894146,
+          "p95_seconds": 0.003021830692887306,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.002814785111695528,
+          "p95_seconds": 0.0030395204667001963,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 27,
+      "phase": "late",
+      "variants": {
+        "old": {
+          "median_seconds": 0.0025423849001526833,
+          "p95_seconds": 0.0026658151764422655,
+          "nodes": 17,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.0023825950920581818,
+          "p95_seconds": 0.0025672547053545713,
+          "nodes": 17,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.0022823037579655647,
+          "p95_seconds": 0.0023750190157443285,
+          "nodes": 17,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.001938752830028534,
+          "p95_seconds": 0.002073888899758458,
+          "nodes": 17,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.0019526127725839615,
+          "p95_seconds": 0.0020704485941678286,
+          "nodes": 17,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 28,
+      "phase": "late",
+      "variants": {
+        "old": {
+          "median_seconds": 0.0009126118384301662,
+          "p95_seconds": 0.0009820067789405584,
+          "nodes": 3,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.0008732420392334461,
+          "p95_seconds": 0.0008862568065524101,
+          "nodes": 3,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.000843921210616827,
+          "p95_seconds": 0.0008525713346898556,
+          "nodes": 3,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.0007382621988654137,
+          "p95_seconds": 0.0007672465872019529,
+          "nodes": 3,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.0007415111176669598,
+          "p95_seconds": 0.0007557310163974762,
+          "nodes": 3,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 29,
+      "phase": "late",
+      "variants": {
+        "old": {
+          "median_seconds": 0.002546283882111311,
+          "p95_seconds": 0.0027632948476821184,
+          "nodes": 31,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.002299163956195116,
+          "p95_seconds": 0.002529439516365528,
+          "nodes": 31,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.002211623825132847,
+          "p95_seconds": 0.002426689490675926,
+          "nodes": 31,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.0019276831299066544,
+          "p95_seconds": 0.0021917286794632673,
+          "nodes": 31,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.0019521042704582214,
+          "p95_seconds": 0.0020536540541797876,
+          "nodes": 31,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 30,
+      "phase": "late",
+      "variants": {
+        "old": {
+          "median_seconds": 0.0015925928018987179,
+          "p95_seconds": 0.0016571532469242811,
+          "nodes": 9,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.0014936630614101887,
+          "p95_seconds": 0.0015671479050070047,
+          "nodes": 9,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.0014197630807757378,
+          "p95_seconds": 0.0015072624664753675,
+          "nodes": 9,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.0012285932898521423,
+          "p95_seconds": 0.001341942697763443,
+          "nodes": 9,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.0012261620722711086,
+          "p95_seconds": 0.001303406897932291,
+          "nodes": 9,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 31,
+      "phase": "late",
+      "variants": {
+        "old": {
+          "median_seconds": 0.0010196221992373466,
+          "p95_seconds": 0.0010836618021130562,
+          "nodes": 6,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.0009629419073462486,
+          "p95_seconds": 0.0009732020553201437,
+          "nodes": 6,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.0009329020977020264,
+          "p95_seconds": 0.0010155218187719584,
+          "nodes": 6,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.000829791184514761,
+          "p95_seconds": 0.0008412166498601437,
+          "nodes": 6,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.0008293706923723221,
+          "p95_seconds": 0.0008967816829681396,
+          "nodes": 6,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 32,
+      "phase": "late",
+      "variants": {
+        "old": {
+          "median_seconds": 0.0015399027615785599,
+          "p95_seconds": 0.001633907901123166,
+          "nodes": 9,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.0014486731961369514,
+          "p95_seconds": 0.0015361777041107416,
+          "nodes": 9,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.0013940022327005863,
+          "p95_seconds": 0.0014795232564210892,
+          "nodes": 9,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.0011795121245086193,
+          "p95_seconds": 0.0012076019775122404,
+          "nodes": 9,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.0011924519203603268,
+          "p95_seconds": 0.0012058375868946314,
+          "nodes": 9,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 33,
+      "phase": "late",
+      "variants": {
+        "old": {
+          "median_seconds": 0.0008870209567248821,
+          "p95_seconds": 0.000902111642062664,
+          "nodes": 3,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.0008499613031744957,
+          "p95_seconds": 0.000857136445119977,
+          "nodes": 3,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.0008149822242558002,
+          "p95_seconds": 0.0008881459943950176,
+          "nodes": 3,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.0007092920131981373,
+          "p95_seconds": 0.0007182713598012924,
+          "nodes": 3,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.0007170122116804123,
+          "p95_seconds": 0.0007520460058003664,
+          "nodes": 3,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 34,
+      "phase": "late",
+      "variants": {
+        "old": {
+          "median_seconds": 0.0018530827946960926,
+          "p95_seconds": 0.0018873491790145636,
+          "nodes": 11,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.0017506428994238377,
+          "p95_seconds": 0.0018533077090978622,
+          "nodes": 11,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.0016748127527534962,
+          "p95_seconds": 0.001776847755536437,
+          "nodes": 11,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.0014366530813276768,
+          "p95_seconds": 0.0015319681260734797,
+          "nodes": 11,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.0014518126845359802,
+          "p95_seconds": 0.0015436080284416676,
+          "nodes": 11,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 35,
+      "phase": "late",
+      "variants": {
+        "old": {
+          "median_seconds": 0.0023279436863958836,
+          "p95_seconds": 0.0025108344852924347,
+          "nodes": 31,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.0020875539630651474,
+          "p95_seconds": 0.002300054067745805,
+          "nodes": 31,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.002000052947551012,
+          "p95_seconds": 0.0022164639085531235,
+          "nodes": 31,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.0017619533464312553,
+          "p95_seconds": 0.0019517387263476849,
+          "nodes": 31,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.0017739832401275635,
+          "p95_seconds": 0.0019821934401988983,
+          "nodes": 31,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 36,
+      "phase": "pass",
+      "variants": {
+        "old": {
+          "median_seconds": 0.0004303012974560261,
+          "p95_seconds": 0.0004526509437710047,
+          "nodes": 0,
+          "depth": 0
+        },
+        "clone": {
+          "median_seconds": 0.0004185396246612072,
+          "p95_seconds": 0.00042585120536386967,
+          "nodes": 0,
+          "depth": 0
+        },
+        "native": {
+          "median_seconds": 0.00040684081614017487,
+          "p95_seconds": 0.0004139204975217581,
+          "nodes": 0,
+          "depth": 0
+        },
+        "jit": {
+          "median_seconds": 0.0003639310598373413,
+          "p95_seconds": 0.0003783812280744314,
+          "nodes": 0,
+          "depth": 0
+        },
+        "factored": {
+          "median_seconds": 0.0003653806634247303,
+          "p95_seconds": 0.0003824953455477953,
+          "nodes": 0,
+          "depth": 0
+        }
+      }
+    },
+    {
+      "index": 37,
+      "phase": "pass",
+      "variants": {
+        "old": {
+          "median_seconds": 0.0004196707159280777,
+          "p95_seconds": 0.0004295359831303358,
+          "nodes": 0,
+          "depth": 0
+        },
+        "clone": {
+          "median_seconds": 0.0004201210103929043,
+          "p95_seconds": 0.00043747550807893276,
+          "nodes": 0,
+          "depth": 0
+        },
+        "native": {
+          "median_seconds": 0.000405231025069952,
+          "p95_seconds": 0.0004135610070079565,
+          "nodes": 0,
+          "depth": 0
+        },
+        "jit": {
+          "median_seconds": 0.00035991985350847244,
+          "p95_seconds": 0.00037053111009299755,
+          "nodes": 0,
+          "depth": 0
+        },
+        "factored": {
+          "median_seconds": 0.000365501269698143,
+          "p95_seconds": 0.00037679122760891914,
+          "nodes": 0,
+          "depth": 0
+        }
+      }
+    },
+    {
+      "index": 38,
+      "phase": "pass",
+      "variants": {
+        "old": {
+          "median_seconds": 0.00036493130028247833,
+          "p95_seconds": 0.00038674590177834034,
+          "nodes": 0,
+          "depth": 0
+        },
+        "clone": {
+          "median_seconds": 0.00036081112921237946,
+          "p95_seconds": 0.0003695704508572817,
+          "nodes": 0,
+          "depth": 0
+        },
+        "native": {
+          "median_seconds": 0.00034750066697597504,
+          "p95_seconds": 0.0003544855862855911,
+          "nodes": 0,
+          "depth": 0
+        },
+        "jit": {
+          "median_seconds": 0.0003047008067369461,
+          "p95_seconds": 0.00031261052936315536,
+          "nodes": 0,
+          "depth": 0
+        },
+        "factored": {
+          "median_seconds": 0.00030792970210313797,
+          "p95_seconds": 0.0003152459394186735,
+          "nodes": 0,
+          "depth": 0
+        }
+      }
+    },
+    {
+      "index": 39,
+      "phase": "pass",
+      "variants": {
+        "old": {
+          "median_seconds": 0.0003996402956545353,
+          "p95_seconds": 0.000416395952925086,
+          "nodes": 0,
+          "depth": 0
+        },
+        "clone": {
+          "median_seconds": 0.0003957608714699745,
+          "p95_seconds": 0.00041151605546474457,
+          "nodes": 0,
+          "depth": 0
+        },
+        "native": {
+          "median_seconds": 0.00037600984796881676,
+          "p95_seconds": 0.0003831160720437765,
+          "nodes": 0,
+          "depth": 0
+        },
+        "jit": {
+          "median_seconds": 0.0003331196494400501,
+          "p95_seconds": 0.000342000974342227,
+          "nodes": 0,
+          "depth": 0
+        },
+        "factored": {
+          "median_seconds": 0.0003330809995532036,
+          "p95_seconds": 0.0003429753705859184,
+          "nodes": 0,
+          "depth": 0
+        }
+      }
+    },
+    {
+      "index": 40,
+      "phase": "pass",
+      "variants": {
+        "old": {
+          "median_seconds": 0.0003938712179660797,
+          "p95_seconds": 0.00041329069063067436,
+          "nodes": 0,
+          "depth": 0
+        },
+        "clone": {
+          "median_seconds": 0.00039564119651913643,
+          "p95_seconds": 0.00040365057066082954,
+          "nodes": 0,
+          "depth": 0
+        },
+        "native": {
+          "median_seconds": 0.0003767809830605984,
+          "p95_seconds": 0.0003880660515278578,
+          "nodes": 0,
+          "depth": 0
+        },
+        "jit": {
+          "median_seconds": 0.00033540092408657074,
+          "p95_seconds": 0.0003508755471557379,
+          "nodes": 0,
+          "depth": 0
+        },
+        "factored": {
+          "median_seconds": 0.0003402912989258766,
+          "p95_seconds": 0.0003505907952785492,
+          "nodes": 0,
+          "depth": 0
+        }
+      }
+    },
+    {
+      "index": 41,
+      "phase": "pass",
+      "variants": {
+        "old": {
+          "median_seconds": 0.0003667408600449562,
+          "p95_seconds": 0.00039146561175584793,
+          "nodes": 0,
+          "depth": 0
+        },
+        "clone": {
+          "median_seconds": 0.00036551104858517647,
+          "p95_seconds": 0.00037413998506963253,
+          "nodes": 0,
+          "depth": 0
+        },
+        "native": {
+          "median_seconds": 0.0003507598303258419,
+          "p95_seconds": 0.00036609615199267864,
+          "nodes": 0,
+          "depth": 0
+        },
+        "jit": {
+          "median_seconds": 0.0003079511225223541,
+          "p95_seconds": 0.00031970092095434666,
+          "nodes": 0,
+          "depth": 0
+        },
+        "factored": {
+          "median_seconds": 0.00031140120700001717,
+          "p95_seconds": 0.0003216599579900503,
+          "nodes": 0,
+          "depth": 0
+        }
+      }
+    },
+    {
+      "index": 42,
+      "phase": "pass",
+      "variants": {
+        "old": {
+          "median_seconds": 0.00037120142951607704,
+          "p95_seconds": 0.00039089610800147057,
+          "nodes": 0,
+          "depth": 0
+        },
+        "clone": {
+          "median_seconds": 0.00036394037306308746,
+          "p95_seconds": 0.0003749406896531582,
+          "nodes": 0,
+          "depth": 0
+        },
+        "native": {
+          "median_seconds": 0.00035185040906071663,
+          "p95_seconds": 0.00035887560807168484,
+          "nodes": 0,
+          "depth": 0
+        },
+        "jit": {
+          "median_seconds": 0.0003114407882094383,
+          "p95_seconds": 0.00032281549647450447,
+          "nodes": 0,
+          "depth": 0
+        },
+        "factored": {
+          "median_seconds": 0.0003119097091257572,
+          "p95_seconds": 0.0003245854750275612,
+          "nodes": 0,
+          "depth": 0
+        }
+      }
+    },
+    {
+      "index": 43,
+      "phase": "pass",
+      "variants": {
+        "old": {
+          "median_seconds": 0.0003405301831662655,
+          "p95_seconds": 0.0003597110044211149,
+          "nodes": 0,
+          "depth": 0
+        },
+        "clone": {
+          "median_seconds": 0.0003386600874364376,
+          "p95_seconds": 0.0003500855527818203,
+          "nodes": 0,
+          "depth": 0
+        },
+        "native": {
+          "median_seconds": 0.000319870188832283,
+          "p95_seconds": 0.00032852054573595524,
+          "nodes": 0,
+          "depth": 0
+        },
+        "jit": {
+          "median_seconds": 0.00028010085225105286,
+          "p95_seconds": 0.00028782058507204056,
+          "nodes": 0,
+          "depth": 0
+        },
+        "factored": {
+          "median_seconds": 0.0002814210020005703,
+          "p95_seconds": 0.0002911759074777365,
+          "nodes": 0,
+          "depth": 0
+        }
+      }
+    },
+    {
+      "index": 44,
+      "phase": "pass",
+      "variants": {
+        "old": {
+          "median_seconds": 0.0003353497013449669,
+          "p95_seconds": 0.0003464999608695507,
+          "nodes": 0,
+          "depth": 0
+        },
+        "clone": {
+          "median_seconds": 0.0003383900038897991,
+          "p95_seconds": 0.00035249628126621246,
+          "nodes": 0,
+          "depth": 0
+        },
+        "native": {
+          "median_seconds": 0.0003241710364818573,
+          "p95_seconds": 0.0003355005756020546,
+          "nodes": 0,
+          "depth": 0
+        },
+        "jit": {
+          "median_seconds": 0.0002817097119987011,
+          "p95_seconds": 0.00028760056011378765,
+          "nodes": 0,
+          "depth": 0
+        },
+        "factored": {
+          "median_seconds": 0.00028527993708848953,
+          "p95_seconds": 0.0003003752790391445,
+          "nodes": 0,
+          "depth": 0
+        }
+      }
+    },
+    {
+      "index": 45,
+      "phase": "pass",
+      "variants": {
+        "old": {
+          "median_seconds": 0.00033702002838253975,
+          "p95_seconds": 0.00034781103022396564,
+          "nodes": 0,
+          "depth": 0
+        },
+        "clone": {
+          "median_seconds": 0.0003392007201910019,
+          "p95_seconds": 0.0003469905350357294,
+          "nodes": 0,
+          "depth": 0
+        },
+        "native": {
+          "median_seconds": 0.0003256406635046005,
+          "p95_seconds": 0.00033073057420551777,
+          "nodes": 0,
+          "depth": 0
+        },
+        "jit": {
+          "median_seconds": 0.00028410134837031364,
+          "p95_seconds": 0.00029147020541131496,
+          "nodes": 0,
+          "depth": 0
+        },
+        "factored": {
+          "median_seconds": 0.0002851709723472595,
+          "p95_seconds": 0.00029568071477115154,
+          "nodes": 0,
+          "depth": 0
+        }
+      }
+    },
+    {
+      "index": 46,
+      "phase": "pass",
+      "variants": {
+        "old": {
+          "median_seconds": 0.00032632099464535713,
+          "p95_seconds": 0.00034120073541998863,
+          "nodes": 0,
+          "depth": 0
+        },
+        "clone": {
+          "median_seconds": 0.0003244103863835335,
+          "p95_seconds": 0.00033431057818233967,
+          "nodes": 0,
+          "depth": 0
+        },
+        "native": {
+          "median_seconds": 0.0003104405477643013,
+          "p95_seconds": 0.0003262010868638754,
+          "nodes": 0,
+          "depth": 0
+        },
+        "jit": {
+          "median_seconds": 0.0002693808637559414,
+          "p95_seconds": 0.00027888105250895023,
+          "nodes": 0,
+          "depth": 0
+        },
+        "factored": {
+          "median_seconds": 0.00027294037863612175,
+          "p95_seconds": 0.00027925032190978527,
+          "nodes": 0,
+          "depth": 0
+        }
+      }
+    },
+    {
+      "index": 47,
+      "phase": "pass",
+      "variants": {
+        "old": {
+          "median_seconds": 0.0004223710857331753,
+          "p95_seconds": 0.00043898122385144234,
+          "nodes": 0,
+          "depth": 0
+        },
+        "clone": {
+          "median_seconds": 0.00043031107634305954,
+          "p95_seconds": 0.0004576961509883404,
+          "nodes": 0,
+          "depth": 0
+        },
+        "native": {
+          "median_seconds": 0.0004007602110505104,
+          "p95_seconds": 0.00041946093551814556,
+          "nodes": 0,
+          "depth": 0
+        },
+        "jit": {
+          "median_seconds": 0.00035587092861533165,
+          "p95_seconds": 0.0003627156838774681,
+          "nodes": 0,
+          "depth": 0
+        },
+        "factored": {
+          "median_seconds": 0.0003566513769328594,
+          "p95_seconds": 0.00036766589619219303,
+          "nodes": 0,
+          "depth": 0
+        }
+      }
+    },
+    {
+      "index": 60,
+      "phase": "many",
+      "variants": {
+        "old": {
+          "median_seconds": 0.005150668788701296,
+          "p95_seconds": 0.005308949388563633,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.004665808752179146,
+          "p95_seconds": 0.00481165898963809,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.004482007585465908,
+          "p95_seconds": 0.004655268508940935,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.00409845681861043,
+          "p95_seconds": 0.004226197954267263,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.003914996981620789,
+          "p95_seconds": 0.004098352277651429,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 61,
+      "phase": "many",
+      "variants": {
+        "old": {
+          "median_seconds": 0.004883599001914263,
+          "p95_seconds": 0.0051032244227826595,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.004379868041723967,
+          "p95_seconds": 0.004537488566711545,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.004204116761684418,
+          "p95_seconds": 0.0043477630242705345,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.0038120970129966736,
+          "p95_seconds": 0.0039547469932585955,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.0036994670517742634,
+          "p95_seconds": 0.003915536915883422,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 62,
+      "phase": "many",
+      "variants": {
+        "old": {
+          "median_seconds": 0.005650950130075216,
+          "p95_seconds": 0.005809260066598654,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.0051837801001966,
+          "p95_seconds": 0.005316734313964844,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.005015148781239986,
+          "p95_seconds": 0.005159734515473247,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.004631428048014641,
+          "p95_seconds": 0.004789047874510288,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.004320178180932999,
+          "p95_seconds": 0.004459602991119027,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 63,
+      "phase": "many",
+      "variants": {
+        "old": {
+          "median_seconds": 0.006500991061329842,
+          "p95_seconds": 0.006638772552832961,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.00599987106397748,
+          "p95_seconds": 0.006165530998259783,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.005847111344337463,
+          "p95_seconds": 0.005973991006612778,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.005420580040663481,
+          "p95_seconds": 0.005583985010161996,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.004985918756574392,
+          "p95_seconds": 0.005173889687284827,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 64,
+      "phase": "many",
+      "variants": {
+        "old": {
+          "median_seconds": 0.006244631018489599,
+          "p95_seconds": 0.006410956149920821,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.005772360134869814,
+          "p95_seconds": 0.005901326192542911,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.005586850922554731,
+          "p95_seconds": 0.005798971280455589,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.005192180164158344,
+          "p95_seconds": 0.005349064944311976,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.004823489114642143,
+          "p95_seconds": 0.0049824642483145,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 65,
+      "phase": "many",
+      "variants": {
+        "old": {
+          "median_seconds": 0.006149760913103819,
+          "p95_seconds": 0.006354480981826782,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.005668130703270435,
+          "p95_seconds": 0.005822560982778668,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.005507399793714285,
+          "p95_seconds": 0.005670915357768536,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.005089008715003729,
+          "p95_seconds": 0.005300519522279501,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.004730818793177605,
+          "p95_seconds": 0.004931989125907421,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 66,
+      "phase": "many",
+      "variants": {
+        "old": {
+          "median_seconds": 0.005556640215218067,
+          "p95_seconds": 0.0057128851767629385,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.0050742896273732185,
+          "p95_seconds": 0.005204228917136788,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.0049156188033521175,
+          "p95_seconds": 0.005113349063321948,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.004491207655519247,
+          "p95_seconds": 0.0046366683673113585,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.004254368133842945,
+          "p95_seconds": 0.004421468125656247,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 67,
+      "phase": "many",
+      "variants": {
+        "old": {
+          "median_seconds": 0.006457692012190819,
+          "p95_seconds": 0.006637561833485961,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.005989610217511654,
+          "p95_seconds": 0.0061123608611524105,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.005832009948790073,
+          "p95_seconds": 0.005961350630968809,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.005399660207331181,
+          "p95_seconds": 0.005570240085944533,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.004959919024258852,
+          "p95_seconds": 0.0051400987431406975,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 68,
+      "phase": "many",
+      "variants": {
+        "old": {
+          "median_seconds": 0.005299699958413839,
+          "p95_seconds": 0.005455889971926808,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.004840658977627754,
+          "p95_seconds": 0.004964968888089061,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.0046746679581701756,
+          "p95_seconds": 0.004853663733229041,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.004273178055882454,
+          "p95_seconds": 0.004395133117213845,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.004086637869477272,
+          "p95_seconds": 0.004249967401847243,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 69,
+      "phase": "many",
+      "variants": {
+        "old": {
+          "median_seconds": 0.005743701010942459,
+          "p95_seconds": 0.005889905383810401,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.005238349083811045,
+          "p95_seconds": 0.005402554990723729,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.00506571913138032,
+          "p95_seconds": 0.005224149441346526,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.0046897390857338905,
+          "p95_seconds": 0.004880374064669013,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.004385088104754686,
+          "p95_seconds": 0.004535577958449721,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 70,
+      "phase": "many",
+      "variants": {
+        "old": {
+          "median_seconds": 0.005144909955561161,
+          "p95_seconds": 0.005315494490787387,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.004652987699955702,
+          "p95_seconds": 0.00480311899445951,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.004482868127524853,
+          "p95_seconds": 0.004640383645892143,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.004094768315553665,
+          "p95_seconds": 0.004248187178745866,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.003973676823079586,
+          "p95_seconds": 0.004135048016905785,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    },
+    {
+      "index": 71,
+      "phase": "many",
+      "variants": {
+        "old": {
+          "median_seconds": 0.00540282903239131,
+          "p95_seconds": 0.0055485505145043135,
+          "nodes": 73,
+          "depth": 2
+        },
+        "clone": {
+          "median_seconds": 0.004910578951239586,
+          "p95_seconds": 0.005060194060206413,
+          "nodes": 73,
+          "depth": 2
+        },
+        "native": {
+          "median_seconds": 0.004738928284496069,
+          "p95_seconds": 0.004884878871962428,
+          "nodes": 73,
+          "depth": 2
+        },
+        "jit": {
+          "median_seconds": 0.004344868008047342,
+          "p95_seconds": 0.004505807999521494,
+          "nodes": 73,
+          "depth": 2
+        },
+        "factored": {
+          "median_seconds": 0.004099428188055754,
+          "p95_seconds": 0.004256997723132372,
+          "nodes": 73,
+          "depth": 2
+        }
+      }
+    }
+  ],
+  "warmup": 5,
+  "repeats": 31,
+  "depth": 2,
+  "threads": 1,
+  "affinity": [
+    0
+  ]
+}

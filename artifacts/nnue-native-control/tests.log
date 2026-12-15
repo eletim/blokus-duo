@@ -1,0 +1,8 @@
+..                                                                       [100%]
+=============================== warnings summary ===============================
+tests/test_nnue_native_control.py::test_native_control_timeout_and_terminal
+  /home/eletim/blokus-duo-ai/.venv/lib/python3.12/site-packages/torch/nn/functional.py:2529: TracerWarning: Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+    assert padding_idx < weight.size(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+2 passed, 1 warning in 0.89s

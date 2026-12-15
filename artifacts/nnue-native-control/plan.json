@@ -1,0 +1,66 @@
+{
+  "start": 1797348821.7195451,
+  "deadline": 1797435221.7195454,
+  "baseline": "d34ea216",
+  "models": {
+    "1751401": {
+      "path": "artifacts/cpu-nnue/models/g5-1751401.pt",
+      "sha256": "bb9567d6c8da4de2200e2216c7186b3e97558fde9ebf8c1c100731ff6e4e060d"
+    },
+    "1751402": {
+      "path": "artifacts/cpu-nnue/models/g0-1751402.pt",
+      "sha256": "752907da4a2e6aac383eae8843cb632ba15c6f0d4efbbb63e3bf6bb917592a35"
+    },
+    "1751403": {
+      "path": "artifacts/cpu-nnue/models/g5-1751403.pt",
+      "sha256": "b01b6d58138f55d25a7b41c8b4af3bfa9e151e92585ccb0e2178b493a9012356"
+    }
+  },
+  "stages": [
+    "profile node control/cache allocations and policy components",
+    "native exact collision-safe TT/leaf/policy cache and contiguous move arena",
+    "native recursion/ranking boundaries and measured dominant path",
+    "fixed-work correctness/selection then unused final conditions"
+  ],
+  "gates": {
+    "logit_max_abs": 0.0002,
+    "top8_set_change_fraction": 0.01,
+    "top8_order_change_fraction": 0.02,
+    "move_change_fraction": 0.02,
+    "minimum_speedup": 1.05,
+    "rule": "Exact previous integrated logits/rank/moves/nodes/TT behavior. No approximate variant selected in this stage. Speed selection before final outcomes; report regressions."
+  },
+  "measurement": {
+    "warmup": 5,
+    "repeats": 31,
+    "threads": 1,
+    "depth": 2,
+    "extra_depth4": true
+  },
+  "final": {
+    "groups": 128,
+    "seeds": [
+      1751401,
+      1751402,
+      1751403
+    ],
+    "seats": [
+      0,
+      1
+    ],
+    "ms": 500,
+    "width": 8,
+    "candidate_cap": 48,
+    "previous_cap": 48,
+    "g10_cap": 6,
+    "opponents": [
+      "previous-integrated",
+      "g10"
+    ],
+    "komi_second": 4,
+    "opening_rng": 951216128
+  },
+  "training_updates": 0,
+  "resource_limit": "24h absolute; <=8 single-thread workers; existing integrated campaign unchanged; profiling on separate CPU until it ends; final comparative benchmark after existing campaign quiet.",
+  "expectation": "Python keys/dicts/tuples/lists removed from recursive hot path; benefit must be measured, policy arithmetic can remain dominant. Exact maps grow without eviction and compare entire keys."
+}

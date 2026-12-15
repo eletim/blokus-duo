@@ -1,0 +1,59 @@
+{
+  "start": 1797215380.3573515,
+  "deadline": 1797301780.357352,
+  "models": {
+    "1751401": {
+      "path": "artifacts/cpu-nnue/models/g5-1751401.pt",
+      "sha256": "bb9567d6c8da4de2200e2216c7186b3e97558fde9ebf8c1c100731ff6e4e060d"
+    },
+    "1751402": {
+      "path": "artifacts/cpu-nnue/models/g0-1751402.pt",
+      "sha256": "752907da4a2e6aac383eae8843cb632ba15c6f0d4efbbb63e3bf6bb917592a35"
+    },
+    "1751403": {
+      "path": "artifacts/cpu-nnue/models/g5-1751403.pt",
+      "sha256": "b01b6d58138f55d25a7b41c8b4af3bfa9e151e92585ccb0e2178b493a9012356"
+    }
+  },
+  "baseline_commit": "691573a750cb0d1e65c7b8164a90d33982dd8e17",
+  "stages": [
+    "fixed multi-state profile and exact baseline",
+    "cheap state clone and native float accumulator/head",
+    "same-policy inference factorization and allocation reduction",
+    "independent quantized evaluator diagnostic",
+    "freeze selected implementation then 128 held-out groups x3 seeds x2 seats against old NNUE and g10"
+  ],
+  "selection": "Correctness first; lowest median fixed-depth wall time across fixed development positions. Quantized variant diagnostic only, not main final candidate.",
+  "micro": {
+    "warmup": 5,
+    "repeats": 31,
+    "seed": 751214,
+    "threads": 1,
+    "states": 72
+  },
+  "final": {
+    "groups": 128,
+    "seeds": [
+      1751401,
+      1751402,
+      1751403
+    ],
+    "seats": [
+      0,
+      1
+    ],
+    "opponents": [
+      "old-nnue",
+      "g10"
+    ],
+    "budget_ms": 500,
+    "width": 8,
+    "max_depth": 6,
+    "komi_second": 4
+  },
+  "depth_diagnostic": {
+    "max_depth": 48,
+    "not_main": true
+  },
+  "new_training_games": 0
+}

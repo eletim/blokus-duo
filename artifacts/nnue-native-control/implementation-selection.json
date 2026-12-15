@@ -1,0 +1,52 @@
+{
+  "at": 1797350140.760454,
+  "control_mode": 3,
+  "integration_mode": 4,
+  "files": {
+    "blokus/nnue_policy_conv.pyx": "558c1f08574d41dd4f379f14a69472e55d2f670973b8b24b040a0942d891f107",
+    "blokus/nnue_conv_kernels.h": "a9490077b1dbd8576fa175498f065da7b4d149567904ffb1b47d0da6c28d7789",
+    "blokus/nnue_policy_conv.cpython-312-x86_64-linux-gnu.so": "c9e4cd29ada475d7b159c1f507f3e132412909095c089329d4fac18f17902a8e",
+    "blokus/nnue_conv_adapter.py": "58e1c4b9aa84cac540d430ca077d3dcf3c6095165ed008a00252f05701c1f140",
+    "scripts/build_nnue_policy_conv.py": "e08dadd53c362f7eb2c974acc977183a5a7a8fdf6a5de043a864629153eb4edc",
+    "scripts/nnue_conv_campaign.py": "1cc26bc9310dbc0f7c37cc6161224ce24642b592d6ac3765f64fe31bbfe05363",
+    "blokus/nnue_policy_adapter.py": "04ff9d19b31ad60840db7b050483756a85b6992639ecfc54c8122af80208bafc",
+    "blokus/nnue_policy_native.cpython-312-x86_64-linux-gnu.so": "11ae55120ebbc279a65fb50715c9214ac0c948e8a719fcaf2d63e130a91e99ec",
+    "blokus/nnue_fused.pyx": "f2f9f3d7bbae0c7cb96c02739e80e8b83a785f062628fb9e1d0782f1350ef8bc",
+    "blokus/nnue_fused.cpython-312-x86_64-linux-gnu.so": "db851996ef44bee254e82eda7525e8a1f569ff4eb119cfe0ddca01f16e32e0d7",
+    "blokus/nnue_fast.py": "fdd25ef93ffad3ea4b0e341ba5f83d968927e1e573a83a04dc32045316e7ec3c",
+    "blokus/nnue_policy_fast.py": "60339f4c2f43385c61272e87f6d83f0bfcf8e09c626c97a2f5cf5feb7b907c2a",
+    "/lib/x86_64-linux-gnu/libmvec.so.1": "56fe78235bcea3fc33079f7efc496840a878488a58d1d572834d3dfc0956daea",
+    "blokus/nnue_integrated.pyx": "df1b1b9e135c932faa6d848f9851897e47168ee4602bdde194bd3b315d52c9a7",
+    "blokus/nnue_integrated_kernel.pxi": "9168100110ae1f60dfe927847e3c93f99b711aad6079e39c4b17bc4fe2e07729",
+    "blokus/nnue_integrated_scan.h": "5a5fced9a31c628fcd41e113e8c386c9165cd5225310de1cb28c43aecfc75c56",
+    "blokus/nnue_integrated.cpython-312-x86_64-linux-gnu.so": "c7b604b1a8bb799457aac4b5b42d42f6b57f3ee2558b74b0cdfc4b7b92a67ac0",
+    "scripts/build_nnue_integrated.py": "0f4665fc57da4e4f9597068a0fadab633b596e03e8153819f7f704c603a65729",
+    "scripts/nnue_integrated_campaign.py": "7b33b716abeba7c0aaf89fa3ef4ff83b4c542860ce7cb7783649430b222cb36d",
+    "blokus/nnue_native.c": "7e50d0188e03d38c536978bc13cb45ece2c9d05603283d53b72012b61d8c0372",
+    "blokus/ppo_native.c": "fa8b7ae882360f8eab19bb390339d5505e7bc32de45106ae13b9fb2fc8c0beba",
+    "blokus/nnue_native_control.pyx": "dc548bdb651926cee703cbe282ffc5305f7dee05e2c977b34275fdc16b99414f",
+    "blokus/nnue_control_map.h": "b9598fa6b8d2c16e5288cc1722450b3191ded4715df184884fdf8dda402846b7",
+    "blokus/nnue_control_dense.h": "ab39fbd1799a9a7fbf5f93b6e5657c4b596579ab3305bb66cebdf17bce1a1a49",
+    "blokus/nnue_control_kernel.pxi": "ca9d7ffc5ead07ad63ec7a2a8ffe636f75534e8e3b4d1df9825de2191c2e39a7",
+    "blokus/nnue_native_control.cpython-312-x86_64-linux-gnu.so": "81ce6fbb9be9a031713f55934cde2b9d425bc5da0d918725730790359cbe8ebf",
+    "scripts/build_nnue_native_control.py": "f84321b65456769893cd2eb3f134ce2bd07f86d602cea05113faf972d4ac07b5",
+    "scripts/nnue_control_campaign.py": "df353babd18b6ca5fb3390cb46610dd9dee7bb98538fb73e212f28f693d1c427"
+  },
+  "models": {
+    "1751401": {
+      "path": "artifacts/cpu-nnue/models/g5-1751401.pt",
+      "sha256": "bb9567d6c8da4de2200e2216c7186b3e97558fde9ebf8c1c100731ff6e4e060d"
+    },
+    "1751402": {
+      "path": "artifacts/cpu-nnue/models/g0-1751402.pt",
+      "sha256": "752907da4a2e6aac383eae8843cb632ba15c6f0d4efbbb63e3bf6bb917592a35"
+    },
+    "1751403": {
+      "path": "artifacts/cpu-nnue/models/g5-1751403.pt",
+      "sha256": "b01b6d58138f55d25a7b41c8b4af3bfa9e151e92585ccb0e2178b493a9012356"
+    }
+  },
+  "development_speedup": 1.1356044859592835,
+  "final_seen": false,
+  "reason": "Pass exact gates and predeclared >=1.05 speed gate. Map-only is slower and retained as negative ablation. SIMD adds about1% over bounded ranking, not universal superiority."
+}

@@ -1,0 +1,21 @@
+{
+  "search_median_sum_us": {
+    "old": 682173.8099679351,
+    "fast": 509105.87748512626,
+    "fused": 246545.13457790017
+  },
+  "old_to_fused": 2.7669327611589534,
+  "fast_to_fused": 2.064960147588171,
+  "median_of_position_medians_us": {
+    "old_refresh_head": 21.00481651723385,
+    "fast_refresh_head": 17.61503517627716,
+    "old_delta_head": 8.735107257962227,
+    "fast_delta_head": 8.764909580349922,
+    "fused_boundary_probe": 5.595153197646141,
+    "old_observation": 44.31488923728466,
+    "fused_observation": 11.475058272480965,
+    "native_internal_refresh_head_us": 1.143377972766757,
+    "native_internal_delta_head_us": 0.21366565488278866
+  },
+  "source_note": "Validation helpers/terminal guard added after timing; search/packing kernels unchanged."
+}

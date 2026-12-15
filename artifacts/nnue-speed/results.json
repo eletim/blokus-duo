@@ -1,0 +1,603 @@
+{
+  "opponents": {
+    "old-nnue": {
+      "games": 768,
+      "groups": 128,
+      "wins": 383,
+      "draws": 18,
+      "losses": 367,
+      "win_rate": 0.4986979166666667,
+      "score_rate": 0.5104166666666666,
+      "mean_margin": 0.39453125,
+      "cluster95": {
+        "win_rate": [
+          0.48828125000000017,
+          0.5078125
+        ],
+        "score_rate": [
+          0.5026041666666667,
+          0.5182291666666667
+        ],
+        "mean_margin": [
+          0.25260416666666663,
+          0.5469075520833331
+        ]
+      },
+      "ci_note": "Opening clusters retain all seeds/seats. Standard-start repetitions are descriptive only.",
+      "costs": {
+        "optimized": {
+          "moves": 9965,
+          "elapsed_ms": {
+            "n": 9965,
+            "mean": 298.4042719599071,
+            "median": 469.65761203318834,
+            "p95": 500.1651991158724,
+            "max": 593.2434238493443
+          },
+          "nodes": {
+            "n": 9965,
+            "mean": 4517.43171098846,
+            "median": 6031.0,
+            "p95": 8770.8,
+            "max": 10843.0
+          },
+          "depth": {
+            "n": 9965,
+            "mean": 4.132062217762168,
+            "median": 4.0,
+            "p95": 6.0,
+            "max": 6.0
+          },
+          "visits": {
+            "n": 8482,
+            "mean": 5599.460858288139,
+            "median": 7161.5,
+            "p95": 9395.95,
+            "max": 11322.0
+          },
+          "visited_max_ply": {
+            "n": 8482,
+            "mean": 5.7948597029002595,
+            "median": 6.0,
+            "p95": 6.0,
+            "max": 6.0
+          },
+          "completed_visited_max_ply": {
+            "n": 8482,
+            "mean": 4.649375147370903,
+            "median": 4.0,
+            "p95": 6.0,
+            "max": 6.0
+          },
+          "policy_seconds": {
+            "n": 9965,
+            "mean": 0.21778386201316044,
+            "median": 0.30933929653838277,
+            "p95": 0.38718295516446233,
+            "max": 0.4572144285775721
+          },
+          "value_seconds": {
+            "n": 9965,
+            "mean": 0.017201441582395123,
+            "median": 0.01961443806067109,
+            "p95": 0.03374118208885193,
+            "max": 0.1319849300198257
+          },
+          "accumulator_seconds": {
+            "n": 9965,
+            "mean": 0.036006614663374154,
+            "median": 0.048351991921663284,
+            "p95": 0.06791811417788265,
+            "max": 0.15394253144040704
+          },
+          "overrun_counts": {
+            "500": 4858,
+            "505": 142,
+            "525": 96,
+            "550": 35,
+            "1000": 0
+          },
+          "completed_depth6": 3624,
+          "nodes_per_wall_second": 15138.629488506154
+        },
+        "opponent": {
+          "moves": 9955,
+          "elapsed_ms": {
+            "n": 9955,
+            "mean": 313.4689935979806,
+            "median": 500.0097728334367,
+            "p95": 500.21479381248355,
+            "max": 584.985766094178
+          },
+          "nodes": {
+            "n": 9955,
+            "mean": 3524.6018081366146,
+            "median": 4824.0,
+            "p95": 6544.0,
+            "max": 7899.0
+          },
+          "depth": {
+            "n": 9955,
+            "mean": 3.984731290808639,
+            "median": 4.0,
+            "p95": 6.0,
+            "max": 6.0
+          },
+          "visits": {
+            "n": 8416,
+            "mean": 4377.8513545627375,
+            "median": 5506.5,
+            "p95": 6976.25,
+            "max": 8201.0
+          },
+          "visited_max_ply": {
+            "n": 8416,
+            "mean": 5.803350760456274,
+            "median": 6.0,
+            "p95": 6.0,
+            "max": 6.0
+          },
+          "completed_visited_max_ply": {
+            "n": 8416,
+            "mean": 4.516753802281369,
+            "median": 4.0,
+            "p95": 6.0,
+            "max": 6.0
+          },
+          "policy_seconds": {
+            "n": 9955,
+            "mean": 0.22565954733847643,
+            "median": 0.3402129327878356,
+            "p95": 0.38186366986483333,
+            "max": 0.456219794228673
+          },
+          "value_seconds": {
+            "n": 9955,
+            "mean": 0.019963110137463276,
+            "median": 0.025993815157562494,
+            "p95": 0.03819274576380848,
+            "max": 0.14229119196534157
+          },
+          "accumulator_seconds": {
+            "n": 9955,
+            "mean": 0.025535434817344264,
+            "median": 0.03556940192356706,
+            "p95": 0.04681637911126017,
+            "max": 0.055863894522190094
+          },
+          "overrun_counts": {
+            "500": 5414,
+            "505": 123,
+            "525": 81,
+            "550": 37,
+            "1000": 0
+          },
+          "completed_depth6": 3002,
+          "nodes_per_wall_second": 11243.861052033953
+        }
+      },
+      "by_seed": {
+        "1751401": {
+          "games": 256,
+          "groups": 128,
+          "wins": 127,
+          "draws": 8,
+          "losses": 121,
+          "win_rate": 0.49609375,
+          "score_rate": 0.51171875,
+          "mean_margin": 0.4453125,
+          "cluster95": {
+            "win_rate": [
+              0.48046875,
+              0.51171875
+            ],
+            "score_rate": [
+              0.49609375,
+              0.529296875
+            ],
+            "mean_margin": [
+              0.17578125,
+              0.73046875
+            ]
+          },
+          "ci_note": "Opening clusters retain all seeds/seats. Standard-start repetitions are descriptive only."
+        },
+        "1751402": {
+          "games": 256,
+          "groups": 128,
+          "wins": 130,
+          "draws": 4,
+          "losses": 122,
+          "win_rate": 0.5078125,
+          "score_rate": 0.515625,
+          "mean_margin": 0.390625,
+          "cluster95": {
+            "win_rate": [
+              0.48828125,
+              0.52734375
+            ],
+            "score_rate": [
+              0.501953125,
+              0.533203125
+            ],
+            "mean_margin": [
+              0.12109375,
+              0.69140625
+            ]
+          },
+          "ci_note": "Opening clusters retain all seeds/seats. Standard-start repetitions are descriptive only."
+        },
+        "1751403": {
+          "games": 256,
+          "groups": 128,
+          "wins": 126,
+          "draws": 6,
+          "losses": 124,
+          "win_rate": 0.4921875,
+          "score_rate": 0.50390625,
+          "mean_margin": 0.34765625,
+          "cluster95": {
+            "win_rate": [
+              0.4765625,
+              0.5078125
+            ],
+            "score_rate": [
+              0.5,
+              0.51171875
+            ],
+            "mean_margin": [
+              0.1171875,
+              0.58984375
+            ]
+          },
+          "ci_note": "Opening clusters retain all seeds/seats. Standard-start repetitions are descriptive only."
+        }
+      },
+      "by_seat": {
+        "0": {
+          "games": 384,
+          "groups": 128,
+          "wins": 193,
+          "draws": 10,
+          "losses": 181,
+          "win_rate": 0.5026041666666666,
+          "score_rate": 0.515625,
+          "mean_margin": 1.1380208333333333,
+          "cluster95": {
+            "win_rate": [
+              0.43749999999999983,
+              0.5677083333333334
+            ],
+            "score_rate": [
+              0.45052083333333326,
+              0.5807291666666666
+            ],
+            "mean_margin": [
+              -0.8072916666666661,
+              3.0885416666666665
+            ]
+          },
+          "ci_note": "Opening clusters retain all seeds/seats. Standard-start repetitions are descriptive only."
+        },
+        "1": {
+          "games": 384,
+          "groups": 128,
+          "wins": 190,
+          "draws": 8,
+          "losses": 186,
+          "win_rate": 0.4947916666666667,
+          "score_rate": 0.5052083333333334,
+          "mean_margin": -0.3489583333333333,
+          "cluster95": {
+            "win_rate": [
+              0.4322916666666665,
+              0.559895833333333
+            ],
+            "score_rate": [
+              0.44010416666666685,
+              0.5690104166666666
+            ],
+            "mean_margin": [
+              -2.289127604166666,
+              1.5807942708333327
+            ]
+          },
+          "ci_note": "Opening clusters retain all seeds/seats. Standard-start repetitions are descriptive only."
+        }
+      }
+    },
+    "g10": {
+      "games": 768,
+      "groups": 128,
+      "wins": 210,
+      "draws": 28,
+      "losses": 530,
+      "win_rate": 0.2734375,
+      "score_rate": 0.2916666666666667,
+      "mean_margin": -6.303385416666667,
+      "cluster95": {
+        "win_rate": [
+          0.24218750000000008,
+          0.3033854166666667
+        ],
+        "score_rate": [
+          0.26106770833333326,
+          0.3216145833333333
+        ],
+        "mean_margin": [
+          -6.949251302083331,
+          -5.674479166666669
+        ]
+      },
+      "ci_note": "Opening clusters retain all seeds/seats. Standard-start repetitions are descriptive only.",
+      "costs": {
+        "optimized": {
+          "moves": 10048,
+          "elapsed_ms": {
+            "n": 10048,
+            "mean": 301.13993681041126,
+            "median": 483.9956189971417,
+            "p95": 500.16787447966635,
+            "max": 584.232569206506
+          },
+          "nodes": {
+            "n": 10048,
+            "mean": 4651.901671974522,
+            "median": 6420.5,
+            "p95": 8836.0,
+            "max": 10641.0
+          },
+          "depth": {
+            "n": 10048,
+            "mean": 3.8184713375796178,
+            "median": 4.0,
+            "p95": 6.0,
+            "max": 6.0
+          },
+          "visits": {
+            "n": 8041,
+            "mean": 6177.475935828877,
+            "median": 7517.0,
+            "p95": 9551.0,
+            "max": 11111.0
+          },
+          "visited_max_ply": {
+            "n": 8041,
+            "mean": 5.8701654023131455,
+            "median": 6.0,
+            "p95": 6.0,
+            "max": 6.0
+          },
+          "completed_visited_max_ply": {
+            "n": 8041,
+            "mean": 4.641711229946524,
+            "median": 4.0,
+            "p95": 6.0,
+            "max": 6.0
+          },
+          "policy_seconds": {
+            "n": 10048,
+            "mean": 0.2176911709181817,
+            "median": 0.3092277355026454,
+            "p95": 0.38480807025916874,
+            "max": 0.46162763237953186
+          },
+          "value_seconds": {
+            "n": 10048,
+            "mean": 0.018037692691018927,
+            "median": 0.02244575833901763,
+            "p95": 0.033975923410616816,
+            "max": 0.1304842373356223
+          },
+          "accumulator_seconds": {
+            "n": 10048,
+            "mean": 0.03739725148291764,
+            "median": 0.050555350026115775,
+            "p95": 0.06882984300609678,
+            "max": 0.15185191901400685
+          },
+          "overrun_counts": {
+            "500": 4939,
+            "505": 149,
+            "525": 107,
+            "550": 51,
+            "1000": 0
+          },
+          "completed_depth6": 3102,
+          "nodes_per_wall_second": 15447.641124077212
+        },
+        "opponent": {
+          "moves": 10216,
+          "elapsed_ms": {
+            "n": 10216,
+            "mean": 329.38995628900125,
+            "median": 500.02587982453406,
+            "p95": 500.1863937359303,
+            "max": 580.0394359976053
+          },
+          "nodes": {
+            "n": 10216,
+            "mean": 1650.9528191072827,
+            "median": 2294.0,
+            "p95": 2658.25,
+            "max": 3213.0
+          },
+          "depth": {
+            "n": 10216,
+            "mean": 4.181480031323415,
+            "median": 4.0,
+            "p95": 6.0,
+            "max": 6.0
+          },
+          "overrun_counts": {
+            "500": 6054,
+            "505": 65,
+            "525": 38,
+            "550": 14,
+            "1000": 0
+          },
+          "completed_depth6": 3095,
+          "nodes_per_wall_second": 5012.152883188594
+        }
+      },
+      "by_seed": {
+        "1751401": {
+          "games": 256,
+          "groups": 128,
+          "wins": 61,
+          "draws": 11,
+          "losses": 184,
+          "win_rate": 0.23828125,
+          "score_rate": 0.259765625,
+          "mean_margin": -7.22265625,
+          "cluster95": {
+            "win_rate": [
+              0.1953125,
+              0.28515625
+            ],
+            "score_rate": [
+              0.21484375,
+              0.3046875
+            ],
+            "mean_margin": [
+              -8.1484375,
+              -6.28515625
+            ]
+          },
+          "ci_note": "Opening clusters retain all seeds/seats. Standard-start repetitions are descriptive only."
+        },
+        "1751402": {
+          "games": 256,
+          "groups": 128,
+          "wins": 80,
+          "draws": 10,
+          "losses": 166,
+          "win_rate": 0.3125,
+          "score_rate": 0.33203125,
+          "mean_margin": -4.859375,
+          "cluster95": {
+            "win_rate": [
+              0.265625,
+              0.35546875
+            ],
+            "score_rate": [
+              0.2890625,
+              0.3730957031249993
+            ],
+            "mean_margin": [
+              -5.859375,
+              -3.890625
+            ]
+          },
+          "ci_note": "Opening clusters retain all seeds/seats. Standard-start repetitions are descriptive only."
+        },
+        "1751403": {
+          "games": 256,
+          "groups": 128,
+          "wins": 69,
+          "draws": 7,
+          "losses": 180,
+          "win_rate": 0.26953125,
+          "score_rate": 0.283203125,
+          "mean_margin": -6.828125,
+          "cluster95": {
+            "win_rate": [
+              0.2265625,
+              0.3125
+            ],
+            "score_rate": [
+              0.23828125,
+              0.328125
+            ],
+            "mean_margin": [
+              -7.89072265625,
+              -5.816308593750001
+            ]
+          },
+          "ci_note": "Opening clusters retain all seeds/seats. Standard-start repetitions are descriptive only."
+        }
+      },
+      "by_seat": {
+        "0": {
+          "games": 384,
+          "groups": 128,
+          "wins": 118,
+          "draws": 10,
+          "losses": 256,
+          "win_rate": 0.3072916666666667,
+          "score_rate": 0.3203125,
+          "mean_margin": -5.609375,
+          "cluster95": {
+            "win_rate": [
+              0.24479166666666663,
+              0.3723958333333333
+            ],
+            "score_rate": [
+              0.25781249999999994,
+              0.3854166666666667
+            ],
+            "mean_margin": [
+              -7.486979166666666,
+              -3.702994791666668
+            ]
+          },
+          "ci_note": "Opening clusters retain all seeds/seats. Standard-start repetitions are descriptive only."
+        },
+        "1": {
+          "games": 384,
+          "groups": 128,
+          "wins": 92,
+          "draws": 18,
+          "losses": 274,
+          "win_rate": 0.23958333333333334,
+          "score_rate": 0.2630208333333333,
+          "mean_margin": -6.997395833333333,
+          "cluster95": {
+            "win_rate": [
+              0.18749999999999994,
+              0.2968749999999999
+            ],
+            "score_rate": [
+              0.20833333333333331,
+              0.32161458333333326
+            ],
+            "mean_margin": [
+              -8.697981770833334,
+              -5.341145833333332
+            ]
+          },
+          "ci_note": "Opening clusters retain all seeds/seats. Standard-start repetitions are descriptive only."
+        }
+      }
+    }
+  },
+  "seconds": 1.0449690679088235,
+  "selection": {
+    "at": 1797215738.7761927,
+    "selected": "fast clone + native float NNUE + exact TorchScript + single-state cache/packing",
+    "fixed_depth2_speedup": 1.3441134718693029,
+    "old_sum_median_seconds": 0.6705758445896208,
+    "fast_sum_median_seconds": 0.49889823934063315,
+    "gate": "72 development states x3 seeds; nonterminal root scores tolerance .002, moves/order/nodes identical; 5warmup31 repeats interleaved",
+    "rejected": [
+      "factorized policy changes seed1751402 ranking",
+      "integer Q12 is diagnostic only; approximate points"
+    ],
+    "files": {
+      "blokus/nnue_fast.py": "fdd25ef93ffad3ea4b0e341ba5f83d968927e1e573a83a04dc32045316e7ec3c",
+      "blokus/nnue_native.c": "7e50d0188e03d38c536978bc13cb45ece2c9d05603283d53b72012b61d8c0372",
+      "blokus/nnue_speed_search.py": "e90b2d59d529b3d28cb7bc9df4467082b515e30551d823e8c4a25c4e0c6798b5",
+      "blokus/nnue_speed_reference.py": "67d94fec7e22e845595e821a15ce0d26ba59b0b22d1a69143de67c9c25f1b943",
+      "blokus/nnue_policy_fast.py": "60339f4c2f43385c61272e87f6d83f0bfcf8e09c626c97a2f5cf5feb7b907c2a",
+      "scripts/nnue_speed_campaign.py": "9a36b14df9849bbb49fc541f2a0579bc0792234c5a06dc8c5302d8ed979c020b"
+    },
+    "library_sha256": "b3cf3106c5d6f260938e56bd079ebc9e662bb98c34606b1fbbd3cb24100810bc"
+  },
+  "limitations": [
+    "Shared host; soft500ms limits, report tails.",
+    "Nodes count evaluator entries, not unique positions.",
+    "g10 has no measured actual visited ply; do not invent it.",
+    "Fixed-depth2 speed ratio does not imply identical wall-clock depth or strength.",
+    "Quantized diagnostic not used; factored-policy rank mismatch rejected."
+  ]
+}

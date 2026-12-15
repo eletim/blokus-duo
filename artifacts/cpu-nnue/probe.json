@@ -1,0 +1,358 @@
+{
+  "rows": [
+    {
+      "occupied": 26,
+      "g10_full_us": 168.01815014332533,
+      "nnue_full_us": 14.601717703044415,
+      "g10_search": {
+        "depth": 4,
+        "nodes": 2048,
+        "nn_policy_calls": 457,
+        "nn_value_calls": 1573,
+        "cache_hits": 18,
+        "cutoffs": 275,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            10,
+            7,
+            2,
+            5
+          ],
+          [
+            9,
+            0,
+            3,
+            5
+          ],
+          [
+            16,
+            7,
+            2,
+            5
+          ],
+          [
+            19,
+            2,
+            7,
+            2
+          ],
+          [
+            14,
+            3,
+            1,
+            5
+          ],
+          [
+            19,
+            0,
+            1,
+            4
+          ],
+          [
+            10,
+            4,
+            2,
+            5
+          ],
+          [
+            18,
+            3,
+            1,
+            5
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          -1.5818207263946533,
+          -3.426865339279175,
+          -2.2529962062835693,
+          -3.479294538497925,
+          0.3720107078552246,
+          0.4024660587310791,
+          -1.088927984237671,
+          0.10535454750061035
+        ],
+        "selected_move": [
+          19,
+          0,
+          1,
+          4
+        ],
+        "elapsed_ms": 500.1609274186194
+      },
+      "nnue_search": {
+        "depth": 4,
+        "nodes": 4444,
+        "nn_policy_calls": 1127,
+        "nn_value_calls": 3195,
+        "cache_hits": 202,
+        "cutoffs": 779,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "policy_seconds": 0.39791091438382864,
+        "value_seconds": 0.023600122891366482,
+        "accumulator_seconds": 0.03092998079955578,
+        "root_moves": [
+          [
+            10,
+            7,
+            2,
+            5
+          ],
+          [
+            9,
+            0,
+            3,
+            5
+          ],
+          [
+            16,
+            7,
+            2,
+            5
+          ],
+          [
+            19,
+            2,
+            7,
+            2
+          ],
+          [
+            14,
+            3,
+            1,
+            5
+          ],
+          [
+            19,
+            0,
+            1,
+            4
+          ],
+          [
+            10,
+            4,
+            2,
+            5
+          ],
+          [
+            18,
+            3,
+            1,
+            5
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "selected_move": [
+          10,
+          7,
+          2,
+          5
+        ],
+        "elapsed_ms": 500.2879174426198
+      }
+    },
+    {
+      "occupied": 63,
+      "g10_full_us": 155.713832937181,
+      "nnue_full_us": 17.356430180370808,
+      "g10_search": {
+        "depth": 4,
+        "nodes": 2731,
+        "nn_policy_calls": 586,
+        "nn_value_calls": 2125,
+        "cache_hits": 20,
+        "cutoffs": 354,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "root_moves": [
+          [
+            20,
+            0,
+            6,
+            10
+          ],
+          [
+            15,
+            3,
+            7,
+            11
+          ],
+          [
+            18,
+            3,
+            6,
+            11
+          ],
+          [
+            17,
+            2,
+            6,
+            10
+          ],
+          [
+            20,
+            0,
+            7,
+            11
+          ],
+          [
+            17,
+            5,
+            6,
+            10
+          ],
+          [
+            17,
+            7,
+            7,
+            11
+          ],
+          [
+            17,
+            4,
+            7,
+            11
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          -0.9213581085205078,
+          -5.899626731872559,
+          -6.296303749084473,
+          -3.4481289386749268,
+          -2.1835310459136963,
+          -6.411746025085449,
+          -4.635828018188477,
+          -4.057657718658447
+        ],
+        "selected_move": [
+          20,
+          0,
+          6,
+          10
+        ],
+        "elapsed_ms": 500.155296176672
+      },
+      "nnue_search": {
+        "depth": 4,
+        "nodes": 6200,
+        "nn_policy_calls": 1813,
+        "nn_value_calls": 4261,
+        "cache_hits": 502,
+        "cutoffs": 1370,
+        "stages": [
+          2,
+          4
+        ],
+        "fallback": false,
+        "forced_pass": false,
+        "policy_seconds": 0.3601717255078256,
+        "value_seconds": 0.03285076143220067,
+        "accumulator_seconds": 0.041899784468114376,
+        "root_moves": [
+          [
+            20,
+            0,
+            6,
+            10
+          ],
+          [
+            15,
+            3,
+            7,
+            11
+          ],
+          [
+            18,
+            3,
+            6,
+            11
+          ],
+          [
+            17,
+            2,
+            6,
+            10
+          ],
+          [
+            20,
+            0,
+            7,
+            11
+          ],
+          [
+            17,
+            5,
+            6,
+            10
+          ],
+          [
+            17,
+            7,
+            7,
+            11
+          ],
+          [
+            17,
+            4,
+            7,
+            11
+          ]
+        ],
+        "root_width": 8,
+        "internal_width": 8,
+        "root_scores": [
+          -5.0,
+          -5.0,
+          -5.0,
+          -5.0,
+          -5.0,
+          -5.0,
+          -4.0,
+          -5.0
+        ],
+        "selected_move": [
+          17,
+          7,
+          7,
+          11
+        ],
+        "elapsed_ms": 500.0602058134973
+      }
+    }
+  ],
+  "train_100_updates_1024_seconds": 0.26432123500853777,
+  "parameters": 66113,
+  "dtype": "float32",
+  "cpu_threads": 1,
+  "probe_teacher_games": 0,
+  "description": "untrained NNUE performance only, no strength conclusion; synthetic updates discarded"
+}

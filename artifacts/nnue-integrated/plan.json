@@ -1,0 +1,63 @@
+{
+  "start": 1797347722.9047081,
+  "deadline": 1797434122.9047086,
+  "baseline": "d0e3f2085d3fc0a7efd68f5a9ba88b594e2dd4e4",
+  "models": {
+    "1751401": {
+      "path": "artifacts/cpu-nnue/models/g5-1751401.pt",
+      "sha256": "bb9567d6c8da4de2200e2216c7186b3e97558fde9ebf8c1c100731ff6e4e060d"
+    },
+    "1751402": {
+      "path": "artifacts/cpu-nnue/models/g0-1751402.pt",
+      "sha256": "752907da4a2e6aac383eae8843cb632ba15c6f0d4efbbb63e3bf6bb917592a35"
+    },
+    "1751403": {
+      "path": "artifacts/cpu-nnue/models/g5-1751403.pt",
+      "sha256": "b01b6d58138f55d25a7b41c8b4af3bfa9e151e92585ccb0e2178b493a9012356"
+    }
+  },
+  "stages": [
+    "profile current bridge/packing/inference/rank/cache",
+    "native rank adapter ablation",
+    "integrated native position packing policy and candidate selection",
+    "correctness fixed work selection then independent final"
+  ],
+  "gates": {
+    "logit_max_abs": 0.0002,
+    "top8_set_change_fraction": 0.01,
+    "top8_order_change_fraction": 0.02,
+    "move_change_fraction": 0.02,
+    "minimum_speedup": 1.05,
+    "rule": "Prefer exact latest-policy/logit/rank/move equivalence; main optimizations must preserve all fixed-work nodes/order/moves. Approximate changes separate and existing gates never relaxed. Select before final outcomes."
+  },
+  "measurement": {
+    "warmup": 5,
+    "repeats": 31,
+    "threads": 1,
+    "depth": 2
+  },
+  "final": {
+    "groups": 128,
+    "seeds": [
+      1751401,
+      1751402,
+      1751403
+    ],
+    "seats": [
+      0,
+      1
+    ],
+    "ms": 500,
+    "width": 8,
+    "candidate_cap": 48,
+    "previous_cap": 48,
+    "g10_cap": 6,
+    "opponents": [
+      "previous-conv",
+      "g10"
+    ],
+    "komi_second": 4,
+    "opening_rng": 821216128
+  },
+  "training_updates": 0
+}

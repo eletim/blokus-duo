@@ -1,0 +1,65 @@
+{
+  "at": 1797348135.0430295,
+  "integration_mode": 4,
+  "files": {
+    "blokus/nnue_policy_conv.pyx": "558c1f08574d41dd4f379f14a69472e55d2f670973b8b24b040a0942d891f107",
+    "blokus/nnue_conv_kernels.h": "a9490077b1dbd8576fa175498f065da7b4d149567904ffb1b47d0da6c28d7789",
+    "blokus/nnue_policy_conv.cpython-312-x86_64-linux-gnu.so": "c9e4cd29ada475d7b159c1f507f3e132412909095c089329d4fac18f17902a8e",
+    "blokus/nnue_conv_adapter.py": "58e1c4b9aa84cac540d430ca077d3dcf3c6095165ed008a00252f05701c1f140",
+    "scripts/build_nnue_policy_conv.py": "e08dadd53c362f7eb2c974acc977183a5a7a8fdf6a5de043a864629153eb4edc",
+    "scripts/nnue_conv_campaign.py": "1cc26bc9310dbc0f7c37cc6161224ce24642b592d6ac3765f64fe31bbfe05363",
+    "blokus/nnue_policy_adapter.py": "04ff9d19b31ad60840db7b050483756a85b6992639ecfc54c8122af80208bafc",
+    "blokus/nnue_policy_native.cpython-312-x86_64-linux-gnu.so": "11ae55120ebbc279a65fb50715c9214ac0c948e8a719fcaf2d63e130a91e99ec",
+    "blokus/nnue_fused.pyx": "f2f9f3d7bbae0c7cb96c02739e80e8b83a785f062628fb9e1d0782f1350ef8bc",
+    "blokus/nnue_fused.cpython-312-x86_64-linux-gnu.so": "db851996ef44bee254e82eda7525e8a1f569ff4eb119cfe0ddca01f16e32e0d7",
+    "blokus/nnue_fast.py": "fdd25ef93ffad3ea4b0e341ba5f83d968927e1e573a83a04dc32045316e7ec3c",
+    "blokus/nnue_policy_fast.py": "60339f4c2f43385c61272e87f6d83f0bfcf8e09c626c97a2f5cf5feb7b907c2a",
+    "/lib/x86_64-linux-gnu/libmvec.so.1": "56fe78235bcea3fc33079f7efc496840a878488a58d1d572834d3dfc0956daea",
+    "blokus/nnue_integrated.pyx": "df1b1b9e135c932faa6d848f9851897e47168ee4602bdde194bd3b315d52c9a7",
+    "blokus/nnue_integrated_kernel.pxi": "9168100110ae1f60dfe927847e3c93f99b711aad6079e39c4b17bc4fe2e07729",
+    "blokus/nnue_integrated_scan.h": "5a5fced9a31c628fcd41e113e8c386c9165cd5225310de1cb28c43aecfc75c56",
+    "blokus/nnue_integrated.cpython-312-x86_64-linux-gnu.so": "c7b604b1a8bb799457aac4b5b42d42f6b57f3ee2558b74b0cdfc4b7b92a67ac0",
+    "scripts/build_nnue_integrated.py": "0f4665fc57da4e4f9597068a0fadab633b596e03e8153819f7f704c603a65729",
+    "scripts/nnue_integrated_campaign.py": "7b33b716abeba7c0aaf89fa3ef4ff83b4c542860ce7cb7783649430b222cb36d",
+    "blokus/nnue_native.c": "7e50d0188e03d38c536978bc13cb45ece2c9d05603283d53b72012b61d8c0372",
+    "blokus/ppo_native.c": "fa8b7ae882360f8eab19bb390339d5505e7bc32de45106ae13b9fb2fc8c0beba"
+  },
+  "basis": {
+    "names": [
+      "previous-conv",
+      "native-rank",
+      "integrated",
+      "adjacency",
+      "grouped"
+    ],
+    "sum_median_us": [
+      28175.372164696455,
+      27943.90683993697,
+      25340.4313698411,
+      24485.88516563177,
+      23464.045021682978
+    ],
+    "speedup_vs_previous": [
+      1.0,
+      1.0082832127263135,
+      1.11187421214263,
+      1.1506781141097249,
+      1.200789213396913
+    ],
+    "selected_mode": 4,
+    "policy_conditions": 972,
+    "search_conditions": 63,
+    "logits_rank_nodes_moves_equal": true,
+    "previous_stage1": {
+      "speedups": [
+        1,
+        1.01694855,
+        1.09012741
+      ]
+    },
+    "not_cumulative_with_old_7_839": true
+  },
+  "final_seen": false,
+  "exact_relative_to_previous_on_development": true,
+  "inherited_rounding_relative_to_torch": true
+}

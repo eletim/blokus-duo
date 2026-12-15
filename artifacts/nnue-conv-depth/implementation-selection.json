@@ -1,0 +1,70 @@
+{
+  "at": 1797222813.3720233,
+  "variant": 1,
+  "mode": 3,
+  "files": {
+    "blokus/nnue_policy_conv.pyx": "558c1f08574d41dd4f379f14a69472e55d2f670973b8b24b040a0942d891f107",
+    "blokus/nnue_conv_kernels.h": "a9490077b1dbd8576fa175498f065da7b4d149567904ffb1b47d0da6c28d7789",
+    "blokus/nnue_policy_conv.cpython-312-x86_64-linux-gnu.so": "c9e4cd29ada475d7b159c1f507f3e132412909095c089329d4fac18f17902a8e",
+    "blokus/nnue_conv_adapter.py": "58e1c4b9aa84cac540d430ca077d3dcf3c6095165ed008a00252f05701c1f140",
+    "scripts/build_nnue_policy_conv.py": "e08dadd53c362f7eb2c974acc977183a5a7a8fdf6a5de043a864629153eb4edc",
+    "scripts/nnue_conv_campaign.py": "1cc26bc9310dbc0f7c37cc6161224ce24642b592d6ac3765f64fe31bbfe05363",
+    "blokus/nnue_policy_adapter.py": "04ff9d19b31ad60840db7b050483756a85b6992639ecfc54c8122af80208bafc",
+    "blokus/nnue_policy_native.cpython-312-x86_64-linux-gnu.so": "11ae55120ebbc279a65fb50715c9214ac0c948e8a719fcaf2d63e130a91e99ec",
+    "blokus/nnue_fused.pyx": "f2f9f3d7bbae0c7cb96c02739e80e8b83a785f062628fb9e1d0782f1350ef8bc",
+    "blokus/nnue_fused.cpython-312-x86_64-linux-gnu.so": "db851996ef44bee254e82eda7525e8a1f569ff4eb119cfe0ddca01f16e32e0d7",
+    "blokus/nnue_fast.py": "fdd25ef93ffad3ea4b0e341ba5f83d968927e1e573a83a04dc32045316e7ec3c",
+    "blokus/nnue_policy_fast.py": "60339f4c2f43385c61272e87f6d83f0bfcf8e09c626c97a2f5cf5feb7b907c2a",
+    "/lib/x86_64-linux-gnu/libmvec.so.1": "56fe78235bcea3fc33079f7efc496840a878488a58d1d572834d3dfc0956daea"
+  },
+  "basis": {
+    "names": [
+      "original-python",
+      "fast",
+      "fused",
+      "policy-native",
+      "conv-output-simd",
+      "conv-spatial-simd"
+    ],
+    "sum_median_us": [
+      212488.01238834858,
+      154339.43131938577,
+      73595.23698687553,
+      45400.90216323733,
+      27244.736440479755,
+      27106.305118650198
+    ],
+    "speedup_vs_original": [
+      1.0,
+      1.3767577771401254,
+      2.887252233812933,
+      4.680259692293238,
+      7.799231710409853,
+      7.839062220330004
+    ],
+    "speedup_vs_previous": 1.6749203539363886,
+    "selected_conv_variant": 1,
+    "common_policy_conditions": 1002,
+    "common_search_conditions": 60,
+    "max_logit_error_vs_torch": 1.52587890625e-05,
+    "exact_latest_policy_conditions": 1002,
+    "torch_rank_differences": 4,
+    "policy_median_us": {
+      "torch": 61.37974560260773,
+      "latest": 32.839830964803696,
+      "output": 11.879950761795044,
+      "spatial": 12.800097465515137
+    },
+    "evaluator_medians_us": {
+      "original_refresh": 19.63484100997448,
+      "original_delta": 8.82497988641262,
+      "fast_refresh": 16.489997506141663,
+      "fast_delta": 8.729984983801842,
+      "fused_refresh": 1.3848766684532166,
+      "fused_delta": 0.8400529623031616
+    },
+    "note": "Direct common comparison; not product of stage speed ratios. Spatial selected lowest fixed-work median; output/spatial only0.5% apart, no universal superiority claim."
+  },
+  "final_seen": false,
+  "rounded_relative_to_torch": true
+}
