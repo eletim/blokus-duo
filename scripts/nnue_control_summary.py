@@ -12,7 +12,8 @@ def costs(ds,side):
   v=np.array([r[key] for r in rows if key in r]);
   if len(v):out[key]={'n':len(v),'mean':float(v.mean()),'median':float(np.median(v)),'p95':float(np.percentile(v,95)),'max':float(v.max())}
  out['overrun_counts']={str(x):sum(r['elapsed_ms']>x for r in rows) for x in [500,505,525,550,1000]};out['completed_depth48']=sum(r['depth']==48 for r in rows);out['completed_depth6']=sum(r['depth']==6 for r in rows);out['nodes_per_wall_second']=sum(r['nodes'] for r in rows)/(sum(r['elapsed_ms'] for r in rows)/1000)
- out['policy_calls_per_policy_second']=sum(r.get('nn_policy_calls',0) for r in rows)/max(1e-12,sum(r.get('policy_seconds',0) for r in rows))
+ policy_time=sum(r.get('policy_seconds',0) for r in rows)
+ out['policy_calls_per_policy_second']=sum(r.get('nn_policy_calls',0) for r in rows)/policy_time if policy_time>0 and all('policy_seconds' in r for r in rows) else None
  return out
 def main():
  assert read(R/'audit.json')['success'];assert not (R/'results.json').exists();start=time.perf_counter();ds=[read(p) for p in sorted((R/'games').glob('*.json.gz'))];out={}

@@ -1,6 +1,6 @@
 # Native search control and policy stage (seq95)
 
-Status: exact development gates passed; mode3 selected before new final results. New held-out evaluation is running. The preceding1,536game campaign completed and was audited without restart. This is a separate finite stage, not a restart of seq82/84. `artifacts/nnue-native-control/plan.json` fixes the 24-hour local ceiling, three checkpoint identities, unchanged policy/width8/komi4 and selection gates before outcomes. No training, new NN structure, production switch or main merge.
+Status: this finite seq95 stage is complete; mode3 stayed fixed before and throughout all1,536new held-out games, now audited. The preceding1,536game campaign completed and was audited without restart. This is a separate finite stage, not a restart of seq82/84. `artifacts/nnue-native-control/plan.json` fixes the 24-hour local ceiling, three checkpoint identities, unchanged policy/width8/komi4 and selection gates before outcomes. No training, new NN structure, production switch or main merge.
 
 ## Profile and prioritized changes
 
@@ -24,9 +24,9 @@ Separate fresh processes use the same four depth6 states and one thread. Max pro
 
 The test-only collision-mask hook changed debug binary bytes; a second identical final build is byte-identical. The waiting benchmark process was stopped **before any measurement**, so it cannot benchmark an older imported library. This is logged, with no old games or measurements rerun. Old validation covers the same arithmetic; final-binary depth6 memory comparison and final tests cover the hook's default full64-bit hash behavior.
 
-## Remaining work
+## Completion scope
 
-The preceding campaign audit/archive and new common benchmark/selection are complete. Finish the already-started fresh128opening groups×3seeds×2seats against integrated cap48 and g10cap6,768games each,500ms, then audit/archive it without regenerating games. Report group confidence intervals, actual completed ply, nodes/policy throughput, p95/max overshoot and memory separately from fixed-work speed. No small-edit repeated match campaigns. All prior games, training, human records, g10/main and8765 are preserved; PR6 and VPN results only.
+The preceding campaign and this new128opening groups×3seeds×2seats comparison are complete, including audit and archival verification. No further games or training are pending within this finite stage. Report group confidence intervals, actual completed ply, nodes/policy throughput, p95/max overshoot and memory separately from fixed-work speed. No small-edit repeated match campaigns. All prior games, training, human records, g10/main and8765 are preserved; PR6 and VPN results only.
 
 
 ## Common speed result and frozen next evaluation
@@ -43,4 +43,41 @@ The one-shot common comparison ran after the preceding campaign completed.972pol
 
 The larger cache restructuring alone regresses4.9%; its memory reduction does not imply speed improvement. Bounded rank supplies the useful speed gain. Explicit dense SIMD adds only about1.0%over bounded rank; do not claim a large or universal advantage. Selected mode3 clears the preregistered1.05gate. Same-work2,538evaluation entries/345policy calls give integrated/selected NPS103,959/118,056 and policy calls per full-search second14,132/16,048. These are evaluator-entry counts, not unique nodes or pure policy throughput. Public API median-of-state-medians full/bounded rank1.450/1.340us; prepared kernel old/dense15.200/15.100us; their p951.555/1.410 and15.560/15.210us. These Python-boundary microbenchmarks are separate from native internal ranking and cannot be summed to explain search time.
 
-`implementation-selection.json` fixes source/library hashes and mode3 before new outcomes.128new starts have zero overlap against4,395,897known states, including all preceding games and complete development trajectories. New one-shot service `blokus-nnue-control` evaluates768games each against integrated cap48 and g10cap6; both500ms,width8,komi4,candidate cap48,8workers×1thread. No new training. Source/binary changes and restart are prohibited while it runs. Final strength/tails/audit remain pending; old integrated result does not select this implementation.
+`implementation-selection.json` fixes source/library hashes and mode3 before new outcomes.128new starts have zero overlap against4,395,897known states, including all preceding games and complete development trajectories. New one-shot service `blokus-nnue-control` evaluates768games each against integrated cap48 and g10cap6; both500ms,width8,komi4,candidate cap48,8workers×1thread. No new training. Source/binary changes and restart are prohibited while it runs. Final strength/tails/audit are below; the old integrated result did not select this implementation.
+
+
+## Final held-out strength and timing
+
+Same500ms,width8,second-player komi4; candidate and previous integrated cap48, g10 cap6. Each row128freshopening groups×3seeds×2seats=768games.95%intervals resample opening groups10,000times, retaining seed/seat pairing. Models and implementation were not reselected.
+
+| Opponent | W/D/L | Win rate [95%CI] | Draw-half score [95%CI] | Mean points [95%CI] |
+|---|---:|---:|---:|---:|
+| Previous integrated |377/28/363|49.09% [47.66,50.39]|50.91% [49.93,51.95]|+0.090 [−0.066,+0.249]|
+| g10 frozen |310/33/425|40.36% [37.37,43.36]|42.51% [39.45,45.44]|−1.290 [−1.802,−0.776]|
+
+The direct score and point intervals cross equal performance: **this sample does not establish a strength gain**, despite the measured1.136×fixed-work speed gain. The candidate still loses to g10. Older g10 percentages use different groups and cannot establish a paired improvement. No adoption or production change.
+
+| Cost versus previous integrated | Native candidate | Integrated opponent |
+|---|---:|---:|
+| Measured actions |10,022|10,021|
+| Mean / p95 / max action ms |292.517 /500.031 /504.152|299.462 /500.030 /502.952|
+| >505ms / >525ms actions |0 /0|0 /0|
+| Completed actual visited ply mean (n) |7.461 (8625)|7.356 (8613)|
+| Maximum actual visited ply |18|18|
+| Evaluator-entry NPS |223,774|190,348|
+| Policy calls / measured policy second |57,483|53,061|
+| Policy mean ms / fraction of action |256.816 /87.8%|245.858 /82.1%|
+
+These match NPS values contain different paths and workloads; they are not the1.136×same-node benchmark. Policy timing includes its boundary/packing/ranking work and initial fallback; call counters exclude that fallback, so this ratio is not pure neural-kernel throughput. Policy remains the dominant cost even after Python recursive containers are removed. Native map-only remains slower in the fixed-work ablation. Explicit SIMD over the compiler's existing vectorization adds little here; these results do not demonstrate a hardware limit.
+
+Against g10 the candidate takes mean298.076ms,p95500.031,max503.951,zero505/525ms overshoots in10,037actions. Completed actual-ply mean7.392(n8548),maximum19; evaluator-entry NPS226,411,policy57,510calls/measured policy second,mean261.988ms (87.9%). g10mean335.449ms,p95500.199,max593.828;525ms overshoots44/10,088. g10 lacks policy_seconds and actual visited-ply instrumentation; its policy throughput is null, not fabricated. A reporting denominator bug initially divided the missing policy time by epsilon; results and summary source were corrected before publication/archival, with a correction receipt. No games, CIs or benchmark results changed.
+
+Nominal cap48 and repeated terminal returns are not48actual plies. Across both matchups the candidate has20,059measured actions,none over505ms; many exceed500ms slightly. No hard500ms guarantee or absence of future OS/kernel delays is inferred.
+
+## Memory, preservation and conclusion
+
+In500ms games native table capacity is retained between actions. Allocated native cache capacity averages49.31MB (versus integrated)/49.85MB (versus g10),p9580.74MB,maximum160.43MB per search object, up to660,874entries. This is **not** the10.22MB maximum of the separate fixed-depth6 memory experiment, and not process RSS. More nodes and allocation-capacity retention explain why the shallow experiment cannot bound match memory. Peak whole-worker RSS during matches was not instrumented; no claim is made that every real-match process uses less memory than the predecessor.
+
+All1,536games pass legal replay/task/model/seedseat/source/library/g10/komi checks.4,395,897known states have zero start and poststart overlap.261duplicate trajectory groups stay clustered; they are not independent extra evidence. Audit11.801s. Eight single-thread workers on local AMD Ryzen9 9950X3D (16physical cores/32logical CPUs),pinned logical CPUs0–7; benchmark CPU0,1thread. Campaign1,602.909s,training0. The absolute24h plan was met. Per-seed/seat, point/score intervals, complete timing statistics, RNG/task records, sources and compatible host binaries are archived and hash-verified. Existing g10/gen4/main/8765 and29human records remain unchanged.
+
+This finite stage answers the requested large structural experiment: recursive state/evaluator/policy/TT/cache are connected natively, memory allocations and exact rank work were reduced, a regression was retained, and speed improved1.136×with no established strength gain. Remaining policy cost and real-game memory retention are documented. Further architecture/training, production adoption or main merge are outside this delivery.
